@@ -1,0 +1,25 @@
+Direct 03 electrical screen. All values below are estimates. No instrument data.
+TLV758P and AP2127 divider corners. VDD 2.912..3.105 V, bias source 3.658..3.929 V.
+USB falling threshold 4.102..4.432 V, upper rising estimate 4.565 V.
+An input below the rising threshold may leave the OLED disabled. Verify at the pad.
+U4 feed-forward pole 6822..8506 Hz.
+U5 feed-forward pole 3830..4776 Hz.
+U10 ON 0.000 V low estimate, 2.27 V high minimum estimate.
+U7 input high 2.712 V low-case estimate. High load 0.671 mA. High-Z default 0.198 V.
+U11 switched I2C pull-up load with both low 1.341 mA.
+DS1 reset logic margins 0.337 V high, 0.179 V low.
+U10 and U9 turn-on with +10 percent caps and typical slew constants 44.0 and 4.2 ms.
+R25 upper estimate 42.74 mA, 0.235 W. Reservoir 660 uF. Slow RC 104.0 ms.
+Minimum passive loads U4 0.112 mA, U5 1.880 mA. R30 maximum 1.992 mA.
+Modelled VKEEP draw 2.612 mA before loss and 0.905 mA after reset.
+U4 headroom over max setpoint plus 200 mV at 5.000 V on U1.14 846.0 mV at 3 mA.
+At 5.000 V, VKEEP starts at 4.166 V minimum estimate. Hold to 3.0 V 410.5 ms, 2.65 V 533.7 ms.
+Hold to 3.0 V at the estimated loads 709.9 ms.
+U4 headroom over max setpoint plus 200 mV at 4.400 V on U1.14 246.0 mV at 3 mA.
+At 4.400 V, VKEEP starts at 3.566 V minimum estimate. Hold to 3.0 V 199.3 ms, 2.65 V 322.5 ms.
+Hold to 3.0 V at the estimated loads 359.9 ms.
+U4 headroom over max setpoint plus 200 mV at 4.102 V on U1.14 -51.9 mV at 3 mA.
+At 4.102 V, VKEEP starts at 3.268 V minimum estimate. Hold to 3.0 V 94.4 ms, 2.65 V 217.6 ms.
+Hold to 3.0 V at the estimated loads 186.2 ms.
+Single selected bank, three channels. Nominal peak 7.35 mA/channel. Sum 22.05 mA.
+PASS declared assumptions. Bench-check light-load VDD and VRAW regulation, MR, actual USB current and inrush, power removal and OLED discharge.

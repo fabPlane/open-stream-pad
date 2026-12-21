@@ -1,0 +1,2 @@
+PASS 768 timed button cases. All banks, locked and unlocked, 0.801 ms start offset.
+Injected 0, 0.500, 1.075 and 2.173 ms expander transactions. Short tap, lock, no-op and refresh, with and without release bounce.

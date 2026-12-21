@@ -740,7 +740,7 @@
       {
         "filename": "board.kicad_sch",
         "name": "board",
-        "uuid": "a1b26304-a57b-4281-b272-84e330397b46"
+        "uuid": "04d46e7b-bfa1-4e18-a231-a6e57b7d5f92"
       }
     ],
     "used_designators": "",
@@ -748,7 +748,7 @@
   },
   "sheets": [
     [
-      "a1b26304-a57b-4281-b272-84e330397b46",
+      "04d46e7b-bfa1-4e18-a231-a6e57b7d5f92",
       "board"
     ]
   ],

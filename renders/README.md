@@ -1,15 +1,9 @@
-# Renders
+# Direct 03 preview
 
-[Download the 14-second demo](demo.mp4) · [Full-size product render](open-stream-pad.png)
+[14-second video](demo.mp4) · [Round GLB](Direct-03.glb) · [Square GLB](Direct-03-square.glb)
 
-![Open Stream Pad](open-stream-pad.png)
+![Round keys](open-stream-pad.jpg)
 
-The demo simulates key presses, mode changes and volume control. The enlarged OLED, waveform and key highlights make the actions easier to see. The physical pad has one shared display and three RGB mode switches.
+[Board top](top.jpg) · [Board underside](bottom.jpg) · [Exploded view](assembly.jpg) · [USB port](port.jpg) · [Square keys](square.jpg)
 
-## Direct 02 PCB
-
-| Component side | Underside |
-| --- | --- |
-| ![Top copper and pads](top.png) | ![Bottom copper and pads](bottom.png) |
-
-Both bare-board images were rendered from the [routed PCB](../hardware/board.kicad_pcb).
+The video is a fixed-camera simulation with a magnified OLED inset. The models combine the printable meshes, board layout and simplified component shapes. Colors and reflections are illustrative. Use [the actual STL or 3MF files](../enclosure/) to print.

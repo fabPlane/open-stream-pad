@@ -1,0 +1,10 @@
+6 mount centers, X 130 mm, Y 96 mm with a mid-point at 48 mm. Nominal PCB holes 3.30 mm.
+Main cap center span 92 x 42 mm. Mode buttons on 16 mm centers, total span 32 mm.
+01-Tray nut, nominal path gap 0.1542 mm, remaining radial budget 0.0201 mm.
+01-Tray screw, nominal path gap 0.2691 mm, remaining radial budget 0.1365 mm.
+02-Direct-round screw, nominal path gap 0.2110 mm, remaining radial budget 0.0785 mm.
+Alt-OLED-square screw, nominal path gap 0.2110 mm, remaining radial budget 0.0785 mm.
+PASS centered +/-0.10 percent scale on each axis. 64 lid/tray/thickness combinations.
+0.05 mm radial gauge allowance. Centered nominal screws, fixed PCB datum. Shifted outline checked separately.
+Detected screw interference with a simulated 0.8 percent undersized cover.
+Measure all six holes, pocket fit and straight screw insertion. Printer distortion and actual screw fit remain unverified.

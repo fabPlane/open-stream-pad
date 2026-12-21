@@ -7,7 +7,7 @@
   "raw": {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-21T19:30:58",
+    "date": "2026-12-22T04:14:46",
     "ignored_checks": [
       {
         "description": "Global label only appears once in the schematic",
@@ -35,14 +35,14 @@
     "sheets": [
       {
         "path": "/",
-        "uuid_path": "/a1b26304-a57b-4281-b272-84e330397b46",
+        "uuid_path": "/04d46e7b-bfa1-4e18-a231-a6e57b7d5f92",
         "violations": []
       }
     ],
     "source": "board.kicad_sch"
   },
   "projectDependencies": {
-    "revision": "79ef661758aa03848e7a0afc1b75ad20b0f046bcb373f9b368df267ba0af423a",
+    "revision": "d593059541487d07340f7e7cc57082f462d618782ea417533348afa01aad118b",
     "files": [
       {
         "path": "board.kicad_dru",
@@ -50,15 +50,15 @@
       },
       {
         "path": "board.kicad_pro",
-        "sha256": "a3497fc935cf5237408f6cd6a2949056f7e6b214962b7b3856baeb466b2cef50"
+        "sha256": "9a5df50a60a01d914257db6e001f2b22ae84d2c36e10c45fe21f2554d96397d7"
       },
       {
         "path": "board.kicad_sch",
-        "sha256": "cc9d8c38f1d9e7dfc2541472daa400b2e4a364beecd5f27c3df03b3f5c611fcd"
+        "sha256": "70274e085ceb148a3308240cc2ecc85df33fe31b09930f41c2e3aa3f9d61b77b"
       },
       {
         "path": "circuit.netlist.json",
-        "sha256": "c9be6b3c049645c38879eb66a6f464e108cb117d5f36982d09930f4b80356152"
+        "sha256": "bc2053926565ff8bdb602a80c34a266115a9d5a8db0406e809c17cb35cdfe311"
       },
       {
         "path": "fp-lib-table",
@@ -66,75 +66,75 @@
       },
       {
         "path": "One.kicad_sym",
-        "sha256": "36840e94c17c356056cb71d23d06752433382c89699fc7aa0dce79d96ceab40f"
+        "sha256": "e12dadb9195bb83fdbe93638b95346341dfe1ebafd8c84ea9a49da1a9af8f335"
       },
       {
         "path": "One.pretty/Al_6x5.kicad_mod",
-        "sha256": "e4c2e2e2cf8da9688a27a371545e74669598378667d678b79a94708678c2edfe"
+        "sha256": "bf82fa09acb1006184c6beda88a86ae8dee2ed0c18ea4d605ff9fccc8c1a014c"
       },
       {
         "path": "One.pretty/AND_DBV.kicad_mod",
-        "sha256": "cf3a2ee9809b8c2fc08b293168263e36cca6270d4f567a42d84fecf22d61ef74"
+        "sha256": "38bd7c7ff91f88c6c3d03124d181c7a9b111ba9dc1d51fc657a3ef271bce4e81"
       },
       {
         "path": "One.pretty/B3F_4055.kicad_mod",
-        "sha256": "2f5c9f4227f6dd17d1df1bc8876565b53964edecbbf9bad7767b9b49c1174049"
+        "sha256": "788ea98b8a6559120c2a9c56acec2a87d746b59533ff05976961a4c9eda20b75"
       },
       {
         "path": "One.pretty/Cap_0603.kicad_mod",
-        "sha256": "c47cf49450839cba7398f0da505b1ad4f83471fc8ee516cff2da10c2fad51a9d"
+        "sha256": "21bb038bda24757d2aee23df48dca8c5c5f968dfbc9c4fee225b0bc45a176c6e"
       },
       {
         "path": "One.pretty/Cap0805.kicad_mod",
-        "sha256": "7a081a50ae8dfdf4538e2cd6c75e5d022c15f9282adf18d89a20ecae09b2f154"
+        "sha256": "d3a01e25e7bfcd59259704c22808c423374672664f611eba23545bbee72452c2"
       },
       {
         "path": "One.pretty/EC11N.kicad_mod",
-        "sha256": "9b0b108ea91563830105835a71fd45ccf5efff1ad63b515533b6c3a318ad301c"
+        "sha256": "8cd946ee200ca7fd34d0b1d29cd3232b09151fadc759b1ef3a3e4874649c0044"
       },
       {
         "path": "One.pretty/PW0024A.kicad_mod",
-        "sha256": "743de94b467ee56ded21b404111455458b8d9fcb57c5679087926ae25c151a4e"
+        "sha256": "15f0287510d819195eed0bdec25d0951d5ef5e95acc4bd5c2381addd0defd3d4"
       },
       {
         "path": "One.pretty/Res_0603.kicad_mod",
-        "sha256": "8f5ede7ba4c129a55a075c2750c7bb271ed625ed48edaba6738c91b7f41476b7"
+        "sha256": "36af32b5630eec0e9c7a8027c254e02e03d4960b5bbe8bbed831c4ea3becf793"
       },
       {
         "path": "One.pretty/Res_1206.kicad_mod",
-        "sha256": "fe6634ff6b71833ab4d496853919b6fffd4f0bcb97131d194ab053f9ab43c78a"
+        "sha256": "c7e3f199b8f8f223ca0fc7769c3b888006a244c5a18591b9ed2734b10d0ae533"
       },
       {
         "path": "One.pretty/SOD123.kicad_mod",
-        "sha256": "92f1eb2f090301c96a0a194a35b51144a2049880a579f9e69da12fc5dceab8ef"
+        "sha256": "71c05897343c65cd74c85c351f579a711cd271017dd73b4a0bf6a1df5c082435"
       },
       {
         "path": "One.pretty/SOT23_5.kicad_mod",
-        "sha256": "7aaa77296bea005b7a58188c6be677be4e336efab56fa4554c452fd39a92a3be"
-      },
-      {
-        "path": "One.pretty/SOT23.kicad_mod",
-        "sha256": "4762d23bad9fed0b7e15dcc534210cfab3d21300b5fb7c296668a0a9d85ab7f8"
+        "sha256": "c4e93ce0fd4a5ab018124d64fb42a2a3dd8167e1db984683d272b047662adff5"
       },
       {
         "path": "One.pretty/TCA9555PW.kicad_mod",
-        "sha256": "2bcfa69c7f2c759e65ce91e062095ffe6ddc8da116380ac289523be2925eb56e"
+        "sha256": "28a065be5556c80e5a9daf73065c86e6d77fd44e815b461a2dc81b0ec545a34a"
+      },
+      {
+        "path": "One.pretty/TPS22917_DBV.kicad_mod",
+        "sha256": "415a1b6e654e318f4c61ede19540289b9e4321e70a50ce10b5012c5197c0d48d"
       },
       {
         "path": "One.pretty/TPS3808_DBV.kicad_mod",
-        "sha256": "f85d1f546130662f25c1370d3035732a0762d160b8dc60d61192f09191242f96"
+        "sha256": "cc9dd04d653f2778cbb2fc8e1ceed61db38f3a5fa41288c4507a5d0ff1a8306b"
       },
       {
         "path": "One.pretty/TSL06151_RGB.kicad_mod",
-        "sha256": "c2918681ea3519bbac1f5f3668ee2f6bd208a7749e13142f5f2d5109ac87033e"
+        "sha256": "89617d4c323932911a3c8dd6d41ff451dcb1ca9e3ecfd7092cafb770bc619e19"
       },
       {
         "path": "One.pretty/X096_H30.kicad_mod",
-        "sha256": "1e7cd9cf7c5dd0f1d51129f2775fa4836a176b0166842e6ded76e82d33b12aed"
+        "sha256": "f6ac3d6094364df5bc127458bb19b1fb30c806a92baf4fe5573de0a06feb34cb"
       },
       {
         "path": "One.pretty/XIAO_NRF52840.kicad_mod",
-        "sha256": "16e0e3a1a64c9ec6ab27545e4bbb09c47c93c3036899eca77a6aae710ed4e202"
+        "sha256": "8d23923325b4b6fa0bcfc52eaa2e4883e5c347347ae96863c6a8fa28c3f11bea"
       },
       {
         "path": "sym-lib-table",
@@ -149,10 +149,10 @@
     "source": "packaged-kicad-cli",
     "scope": "complete saved hierarchy",
     "applicability": true,
-    "checkedRevision": "e79fb2d4f59bf532cb44834bc0abf355911dad81a42cd62c56acd574ef7dec46",
-    "currentRevision": "e79fb2d4f59bf532cb44834bc0abf355911dad81a42cd62c56acd574ef7dec46",
+    "checkedRevision": "525f93c926637f9bbe2516d69952a8123793de8a3d07cc863eb565c99ade7d73",
+    "currentRevision": "525f93c926637f9bbe2516d69952a8123793de8a3d07cc863eb565c99ade7d73",
     "revisionStable": true,
-    "capturedAt": "2026-12-21T12:30:58.949Z",
+    "capturedAt": "2026-12-21T21:14:46.739Z",
     "kicadCli": {
       "path": "kicad-cli",
       "version": "10.99.0"
@@ -160,8 +160,8 @@
     "hierarchy": {
       "rootFile": "board.kicad_sch",
       "counts": {
-        "components": 76,
-        "nets": 67,
+        "components": 97,
+        "nets": 78,
         "sheets": 1
       },
       "referencedSheetCount": 1,
@@ -174,7 +174,7 @@
         {
           "hierarchyPath": "/",
           "nativePath": "board.kicad_sch",
-          "identity": "a1b26304-a57b-4281-b272-84e330397b46"
+          "identity": "04d46e7b-bfa1-4e18-a231-a6e57b7d5f92"
         }
       ]
     }

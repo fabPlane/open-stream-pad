@@ -1,0 +1,7 @@
+PASS 150 RGB bank-transfer cuts. No two groups enabled, invalid settings rejected, full-white bounded.
+PASS OLED at all 133 transfer positions, before acceptance and after lost ACK, including sleep.
+PASS 1,751 one-millisecond suspend and wake offsets through startup and the first frame.
+PASS retry edge holds, dispatch recheck for queued keyboard and media, direct hold timing, held resume and double shutdown NACK.
+PASS RGB interlock on NACK, lost ACK and corrupt registers. Direct OLED restart during U3 failure. Slow standby within drain.
+PASS HID loss and release retries, unplug with queued chord, simultaneous bank+key, stuck inputs, expander and OLED recovery, high-rate encoder.
+Virtual elapsed 24.03 hours. Seed 53509 {'key-init': 2, 'key': 8417, 'scans': 22399007, 'rgb': 7683, 'checks': 251595, 'oled-init': 1, 'chunks': 3154128, 'awake': 10503, 'down-before': 7939, 'down': 218830, 'down-after': 7787, 'up': 218830, 'release-before': 8008, 'release-after': 1, 'off': 13540, 'rgb-lost': 7976, 'readback': 7957, 'after-color': 4, 'off-lost': 4, 'standby': 14983, 'oled': 7627}

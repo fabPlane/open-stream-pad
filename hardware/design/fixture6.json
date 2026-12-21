@@ -2,6 +2,246 @@
   "drc": false,
   "pinChecks": [
     {
+      "pad": "SW1.3",
+      "net": "GND",
+      "position": {
+        "x": 30.25,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW1.4",
+      "net": "GND",
+      "position": {
+        "x": 17.75,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW2.1",
+      "net": "KEY02",
+      "position": {
+        "x": 53.25,
+        "y": 53.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW2.2",
+      "net": "KEY02",
+      "position": {
+        "x": 40.75,
+        "y": 53.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW2.3",
+      "net": "GND",
+      "position": {
+        "x": 53.25,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW2.4",
+      "net": "GND",
+      "position": {
+        "x": 40.75,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW3.1",
+      "net": "KEY03",
+      "position": {
+        "x": 76.25,
+        "y": 53.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW3.2",
+      "net": "KEY03",
+      "position": {
+        "x": 63.75,
+        "y": 53.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW3.3",
+      "net": "GND",
+      "position": {
+        "x": 76.25,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW3.4",
+      "net": "GND",
+      "position": {
+        "x": 63.75,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW4.1",
+      "net": "KEY04",
+      "position": {
+        "x": 99.25,
+        "y": 53.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW4.2",
+      "net": "KEY04",
+      "position": {
+        "x": 86.75,
+        "y": 53.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW4.3",
+      "net": "GND",
+      "position": {
+        "x": 99.25,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW4.4",
+      "net": "GND",
+      "position": {
+        "x": 86.75,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW5.1",
+      "net": "KEY05",
+      "position": {
+        "x": 122.25,
+        "y": 53.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW5.2",
+      "net": "KEY05",
+      "position": {
+        "x": 109.75,
+        "y": 53.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW5.3",
+      "net": "GND",
+      "position": {
+        "x": 122.25,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW5.4",
+      "net": "GND",
+      "position": {
+        "x": 109.75,
+        "y": 48.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW6.1",
+      "net": "KEY06",
+      "position": {
+        "x": 30.25,
+        "y": 74.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW6.2",
+      "net": "KEY06",
+      "position": {
+        "x": 17.75,
+        "y": 74.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW6.3",
+      "net": "GND",
+      "position": {
+        "x": 30.25,
+        "y": 69.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW6.4",
+      "net": "GND",
+      "position": {
+        "x": 17.75,
+        "y": 69.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW7.1",
+      "net": "KEY07",
+      "position": {
+        "x": 53.25,
+        "y": 74.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW7.2",
+      "net": "KEY07",
+      "position": {
+        "x": 40.75,
+        "y": 74.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
       "pad": "SW7.3",
       "net": "GND",
       "position": {
@@ -40,394 +280,142 @@
         "side": "F.Cu",
         "toleranceMm": 0.015
       }
-    },
-    {
-      "pad": "SW8.3",
-      "net": "GND",
-      "position": {
-        "x": 76.25,
-        "y": 69.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW8.4",
-      "net": "GND",
-      "position": {
-        "x": 63.75,
-        "y": 69.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW9.1",
-      "net": "KEY09",
-      "position": {
-        "x": 99.25,
-        "y": 74.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW9.2",
-      "net": "KEY09",
-      "position": {
-        "x": 86.75,
-        "y": 74.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW9.3",
-      "net": "GND",
-      "position": {
-        "x": 99.25,
-        "y": 69.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW9.4",
-      "net": "GND",
-      "position": {
-        "x": 86.75,
-        "y": 69.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW10.1",
-      "net": "KEY10",
-      "position": {
-        "x": 122.25,
-        "y": 74.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW10.2",
-      "net": "KEY10",
-      "position": {
-        "x": 109.75,
-        "y": 74.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW10.3",
-      "net": "GND",
-      "position": {
-        "x": 122.25,
-        "y": 69.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW10.4",
-      "net": "GND",
-      "position": {
-        "x": 109.75,
-        "y": 69.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW11.1",
-      "net": "KEY11",
-      "position": {
-        "x": 30.25,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW11.2",
-      "net": "KEY11",
-      "position": {
-        "x": 17.75,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW11.3",
-      "net": "GND",
-      "position": {
-        "x": 30.25,
-        "y": 90.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW11.4",
-      "net": "GND",
-      "position": {
-        "x": 17.75,
-        "y": 90.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW12.1",
-      "net": "KEY12",
-      "position": {
-        "x": 53.25,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW12.2",
-      "net": "KEY12",
-      "position": {
-        "x": 40.75,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW12.3",
-      "net": "GND",
-      "position": {
-        "x": 53.25,
-        "y": 90.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW12.4",
-      "net": "GND",
-      "position": {
-        "x": 40.75,
-        "y": 90.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW13.1",
-      "net": "KEY13",
-      "position": {
-        "x": 76.25,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW13.2",
-      "net": "KEY13",
-      "position": {
-        "x": 63.75,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW13.3",
-      "net": "GND",
-      "position": {
-        "x": 76.25,
-        "y": 90.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW13.4",
-      "net": "GND",
-      "position": {
-        "x": 63.75,
-        "y": 90.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW14.1",
-      "net": "KEY14",
-      "position": {
-        "x": 99.25,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW14.2",
-      "net": "KEY14",
-      "position": {
-        "x": 86.75,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW14.3",
-      "net": "GND",
-      "position": {
-        "x": 99.25,
-        "y": 90.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW14.4",
-      "net": "GND",
-      "position": {
-        "x": 86.75,
-        "y": 90.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW15.1",
-      "net": "KEY15",
-      "position": {
-        "x": 122.25,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "SW15.2",
-      "net": "KEY15",
-      "position": {
-        "x": 109.75,
-        "y": 95.5,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
     }
   ],
   "mating": [
     {
-      "ref": "SW10",
+      "ref": "C28",
       "side": "F.Cu",
       "toleranceMm": 0.01,
       "pads": [
         {
           "pad": "1",
-          "x": 122.25,
-          "y": 74.5
+          "x": 105.74,
+          "y": 26.95
         },
         {
           "pad": "2",
-          "x": 109.75,
-          "y": 74.5
-        },
-        {
-          "pad": "3",
-          "x": 122.25,
-          "y": 69.5
-        },
-        {
-          "pad": "4",
-          "x": 109.75,
-          "y": 69.5
+          "x": 107.46,
+          "y": 26.95
         }
       ]
     },
     {
-      "ref": "SW11",
+      "ref": "C29",
       "side": "F.Cu",
       "toleranceMm": 0.01,
       "pads": [
         {
           "pad": "1",
-          "x": 30.25,
-          "y": 95.5
+          "x": 112.69000000000001,
+          "y": 30.05
         },
         {
           "pad": "2",
-          "x": 17.75,
-          "y": 95.5
-        },
-        {
-          "pad": "3",
-          "x": 30.25,
-          "y": 90.5
-        },
-        {
-          "pad": "4",
-          "x": 17.75,
-          "y": 90.5
+          "x": 114.61,
+          "y": 30.05
         }
       ]
     },
     {
-      "ref": "SW12",
+      "ref": "C30",
       "side": "F.Cu",
       "toleranceMm": 0.01,
       "pads": [
         {
           "pad": "1",
-          "x": 53.25,
-          "y": 95.5
+          "x": 108.09,
+          "y": 34.7
         },
         {
           "pad": "2",
-          "x": 40.75,
-          "y": 95.5
-        },
-        {
-          "pad": "3",
-          "x": 53.25,
-          "y": 90.5
-        },
-        {
-          "pad": "4",
-          "x": 40.75,
-          "y": 90.5
+          "x": 109.81,
+          "y": 34.7
         }
       ]
     },
     {
-      "ref": "SW13",
+      "ref": "R28",
       "side": "F.Cu",
       "toleranceMm": 0.01,
       "pads": [
         {
           "pad": "1",
-          "x": 76.25,
-          "y": 95.5
+          "x": 88.29,
+          "y": 39.1
         },
         {
           "pad": "2",
-          "x": 63.75,
-          "y": 95.5
+          "x": 90.01,
+          "y": 39.1
+        }
+      ]
+    },
+    {
+      "ref": "R29",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 92.79,
+          "y": 41.25
         },
         {
-          "pad": "3",
-          "x": 76.25,
-          "y": 90.5
+          "pad": "2",
+          "x": 94.51,
+          "y": 41.25
+        }
+      ]
+    },
+    {
+      "ref": "R30",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 48.59,
+          "y": 10.55
         },
         {
-          "pad": "4",
-          "x": 63.75,
-          "y": 90.5
+          "pad": "2",
+          "x": 50.31,
+          "y": 10.55
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 118.14,
+          "y": 34
+        },
+        {
+          "pad": "2",
+          "x": 119.86,
+          "y": 34
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 123.14,
+          "y": 34
+        },
+        {
+          "pad": "2",
+          "x": 124.86,
+          "y": 34
         }
       ]
     }

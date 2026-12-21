@@ -21,15 +21,12 @@ class Panel:
             self.address=0x3c
             self.buf=bytearray(1025)
             self.buf[0]=64
-            self.offset=1024
+            self.offset=0
             self.on=False
             # Page mode. Wisevision 4.4.2, reduced contrast.
             self.cmd(0xae,0x20,2,0x00,0x10,0x40,0xb0,0x81,0x45,0xa1,0xa4,
                      0xa6,0xa8,63,0xc8,0xd3,0,0xd5,0x90,0xd9,0x22,0xda,18,0xdb,0x30)
-            for page in range(8):
-                self.cmd(0xb0+page,0,0x10)
-                self.bus.writeto(self.address,b'\x40'+bytes(128))
-            self.cmd(0x8d,0x14)
+            # Clear display RAM in small bursts in the main loop, with the pump off.
         finally:
             bus.unlock()
 
@@ -52,91 +49,138 @@ class Panel:
                                 self.point(x+col*scale+i,y+row*scale+j)
             x+=6*scale
 
+    def enable(self, display_on):
+        if not self.bus.try_lock():
+            raise OSError('OLED bus busy')
+        try:
+            if display_on:
+                self.cmd(0xaf)
+                self.on=True
+            else:
+                self.cmd(0x8d,0x14)
+        finally:
+            self.bus.unlock()
+
+    def check_bus(self):
+        # SSD1315 1.2.21. NOP leaves a working panel and its RAM untouched.
+        # A missing ACK during a supervisor reset enters the normal retry path.
+        # ACK alone cannot tell us whether the OLED is actually illuminated.
+        if not self.bus.try_lock():
+            raise OSError('OLED bus busy')
+        try:
+            self.cmd(0xe3)
+        finally:
+            self.bus.unlock()
+
     def shutdown(self):
         # SSD1315 §6.9.2, internal pump. The caller retains VBAT for 120 ms.
         if not self.bus.try_lock():
             raise OSError('OLED bus busy')
         try:
-            self.cmd(0xae)
-            self.cmd(0x8d,0x10)
+            try:
+                self.cmd(0xae)
+            finally:
+                # A lost acknowledgement of display-off must not prevent
+                # an independent attempt to turn off the charge pump.
+                self.cmd(0x8d,0x10)
             self.offset=1024
             self.on=False
         finally:
             self.bus.unlock()
 
     def draw(self,bank,word):
-        if not self.bus.try_lock():
-            return
-        try:
-            self.buf[1:]=bytes(1024)
-            for j in range(3):
-                for x in range(5+j*15,16+j*15):
-                    for y in range(7,13):
-                        if j==bank or x in (5+j*15,15+j*15) or y in (7,12):
-                            self.point(x,y)
-            self.text('0'+str(bank+1)+' / 03',81,6,1)
-            for x in range(5,123):self.point(x,20)
-            size=3 if len(word)<=7 else 2
-            self.text(word,(128-(6*len(word)-1)*size)//2,42-7*size//2,size)
-            self.offset=0
-        finally:
-            self.bus.unlock()
+        self.buf[1:]=bytes(1024)
+        for j in range(3):
+            for x in range(5+j*15,16+j*15):
+                for y in range(7,13):
+                    if j==bank or x in (5+j*15,15+j*15) or y in (7,12):
+                        self.point(x,y)
+        self.text('0'+str(bank+1)+' / 03',81,6,1)
+        for x in range(5,123):self.point(x,20)
+        size=3 if len(word)<=7 else 2
+        self.text(word,(128-(6*len(word)-1)*size)//2,42-7*size//2,size)
+        self.offset=0
 
     def service(self):
         # One short 32-byte burst per poll, even while a large label is changing.
-        if self.offset>=1024 or not self.bus.try_lock():
+        if self.offset>=1024:
             return
+        if not self.bus.try_lock():
+            raise OSError('OLED bus busy')
         try:
             i=self.offset
             col=i%128
             self.cmd(0xb0+i//128,col&15,0x10+(col>>4))
             self.bus.writeto(self.address,b'\x40'+self.buf[i+1:i+33])
             self.offset+=32
-            if self.offset==1024 and not self.on:
-                self.cmd(0xaf)
-                self.on=True
         finally:
             self.bus.unlock()
 
 
 class DisplayPower:
     """Keep scanning keys throughout rail settling, shutdown and rapid wake requests."""
-    def __init__(self, reset, power, open_bus):
-        self.reset=reset
+    def __init__(self, power, open_bus):
         self.power=power
         self.open_bus=open_bus
         self.bus=self.panel=self.visible=None
         self.phase='off'
+        # Add one tick to minimum rail delays. The clock is floored to ms.
         self.deadline=0
         self.fault=False
+        self.failures=0
+        self.retry=0
+        self.check_at=0
 
     def cut_power(self):
-        # Release the peripheral before U7 drops the pull-ups.
+        # Release the peripheral before U11 opens the pull-up supply and U9 opens.
         if self.bus is not None:
             self.bus.deinit()
             self.bus=None
         self.power.value=False
-        self.reset.value=False
         self.panel=self.visible=None
-        self.phase='off'
-        self.deadline=time.monotonic()+.12
+        # U9 is now open. Keep U10 and the display logic powered for 120 ms
+        # more before allowing the host to drop the shared D2 supply.
+        self.phase='hold_logic'
+        self.deadline=time.monotonic_ns()//1000000+121
+
+    def restart(self):
+        # Explicit recovery for a silent reset between transfers. The serial
+        # interface has no display-status read. Complete both off delays even
+        # when a fresh frame is requested immediately after the button release.
+        self.update(None)
+
+    def can_sleep(self):
+        # Only the host power manager releases D2, which also feeds the key circuit.
+        return self.phase=='off'
 
     def update(self, state):
-        now=time.monotonic()
+        now=time.monotonic_ns()//1000000
         if state is None:
             self.fault=False
+            self.failures=0
+        if self.fault and self.failures<3 and now>=self.retry:
+            self.fault=False
         try:
+            if self.phase=='hold_logic':
+                if now>=self.deadline:
+                    self.phase='off'
+                    self.deadline=time.monotonic_ns()//1000000+121
+                return
             if self.phase=='drain':
                 # Finish shutdown even if the host has already resumed.
                 if now>=self.deadline:
                     self.cut_power()
                 return
             if state is None:
+                if self.phase=='armed':
+                    # Bias never rose and any prior logic hold is complete.
+                    self.phase='off'
+                    self.deadline=0
                 if self.phase=='off':
                     return
                 if self.panel is not None:
                     self.panel.shutdown()
-                    self.deadline=time.monotonic()+.12
+                    self.deadline=time.monotonic_ns()//1000000+121
                     self.phase='drain'
                 else:
                     # The internal converter has never been enabled.
@@ -145,26 +189,58 @@ class DisplayPower:
             if self.fault or now<self.deadline:
                 return
             if self.phase=='off':
-                self.reset.value=True
-                self.phase='release'
-                self.deadline=now+.05  # U6 open CT, maximum specified delay 28 ms
-            elif self.phase=='release':
+                self.phase='armed'
+                # D2 is already high. Allow for R25, U4 and U6 settling.
+                # The rest of the keyboard is live throughout this delay.
+                self.deadline=time.monotonic_ns()//1000000+751
+            elif self.phase=='armed':
                 self.power.value=True
+                # U8 holds RES# low until after actual VBAT and PUMP_EN.
+                # CT to VDD via R27 gives 180..420 ms. Allow 100 ms extra.
                 self.phase='bias'
-                self.deadline=now+.12
+                self.deadline=time.monotonic_ns()//1000000+521
             elif self.phase=='bias':
                 self.bus=self.open_bus()
                 self.panel=Panel(self.bus)
+                self.phase='clear'
+            elif self.phase=='clear':
+                self.panel.service()
+                if self.panel.offset==1024:
+                    self.panel.enable(False)
+                    self.phase='pump'
+                    self.deadline=time.monotonic_ns()//1000000+121
+            elif self.phase=='pump':
+                self.panel.enable(True)
                 self.phase='ready'
-                self.deadline=time.monotonic()+.12
+                self.deadline=time.monotonic_ns()//1000000+121
             elif self.phase=='ready':
                 if state!=self.visible:
                     self.panel.draw(*state)
                     self.visible=state
-                self.panel.service()
+                if self.panel.offset<1024:
+                    self.panel.service()
+                    self.check_at=now+80
+                elif now>=self.check_at:
+                    self.panel.check_bus()
+                    self.check_at=now+80
+                if self.panel.offset==1024:
+                    self.failures=0
         except (OSError,ValueError,RuntimeError) as err:
             # A missing or failed display must leave the keyboard usable. Hold
-            # reset on a failed transaction and retry only after sleep/resume.
-            self.cut_power()
+            # reset on a failed transaction. Allow at most two powered retries
+            # until a successful frame or a sleep/resume cycle.
+            if self.panel is not None:
+                # A lost ACK does not prove the last command failed. Try to send
+                # AE and pump-off, then wait before cutting VBAT even on a NACK.
+                try:
+                    self.panel.shutdown()
+                except (OSError,ValueError,RuntimeError):
+                    pass
+                self.phase='drain'
+                self.deadline=time.monotonic_ns()//1000000+121
+            else:
+                self.cut_power()
             self.fault=True
+            self.failures+=1
+            self.retry=time.monotonic_ns()//1000000+3000
             print('Check OLED and power',err)

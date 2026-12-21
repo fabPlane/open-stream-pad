@@ -1,10 +1,14 @@
 {
   "schema": 1,
-  "id": "prj_mxx5a11zbc8fb8fdf9",
-  "name": "Open Stream Pad Direct",
-  "createdAt": "2026-12-21T10:41:17.015Z",
-  "updatedAt": "2026-12-21T10:41:17.015Z",
-  "board": {},
-  "agent": {},
-  "allowedDrcWarnings": []
+  "id": "prj_mxxhaho793ee1bba05",
+  "name": "Open Stream Pad Direct 03",
+  "createdAt": "2026-12-21T16:17:33.945Z",
+  "updatedAt": "2026-12-21T21:26:57.102Z",
+  "board": {
+    "layers": 4,
+    "widthMm": 140,
+    "heightMm": 106
+  },
+  "allowedDrcWarnings": [],
+  "agent": {}
 }

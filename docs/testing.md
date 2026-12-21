@@ -1,32 +1,47 @@
-# Direct 02 • test one assembly first
+# Direct 03 first article
 
-Keep the lid off. Do not connect a visibly damaged board. An electronics technician should inspect the 30 flex joints, glass retention, XIAO seating, polarity, switch joints and dial tabs. Check for power-to-ground shorts with power disconnected. Never probe adjacent flex contacts with a live, uninsulated tip.
+**Pending physical tests.** Keep production on hold until a technician checks a real sample. Use the [record sheet](fit-and-test.pdf). Record the assembly lot, board ID, firmware hashes, cable, host, instruments and results. Keep the cover off for electrical testing. Do not connect a damaged assembly.
 
-Check that the D1 stripe and both electrolytic positive pads face left with USB at the rear. Allow C18/C19 to discharge before handling the board. Measure residual voltage at C11 pad 2. Avoid shorting charged capacitors.
+## 1. Inspect without power
 
-## Load the firmware over USB
+- Compare the [assembly drawing](assembly-review.pdf) with the actual board. Check all 97 positions. Inspect the OLED contact side, pin 1, all 30 joints, insulation, retention and glass height under magnification. No flex creasing or panel pressure.
+- Inspect U1 flush seating, 14 castellated joints, isolated underside and USB shell clearance. Check D1 cathode, positive capacitor terminals, IC pin 1 marks, RGB common anodes, R25 C17914 and the two soldered encoder tabs. Check supply-to-ground resistance for shorts. Account for the reservoir charging.
+- Plan probe access on the component pads with power off. Use high-impedance probes and a short ground reference. Avoid probing the OLED flex.
 
-1. Use a current-limited USB data test setup. Connect a data-capable USB-C cable. Check the 3.3 V module supply and screen logic rail near 3.04 V. Stop on unexpected heating, a short or unstable power.
-2. Double-tap the XIAO reset button to enter its UF2 bootloader. Verify the actual device and bootloader before copying anything. See [Seeed’s instructions](https://wiki.seeedstudio.com/XIAO-BLE_CircutPython/). The [CircuitPython build](https://circuitpython.org/board/Seeed_XIAO_nRF52840_Sense/) uses the family name **Sense**. The purchased board is the standard XIAO nRF52840. Confirm compatibility with the shipped revision. Do not install the old Waveshare UF2.
-3. Copy [XIAO.uf2](../firmware/runtime/XIAO.uf2) to the boot drive. Wait for CIRCUITPY. Copy all files from [firmware](../firmware/CIRCUITPY/) to its root, with code.py last. Safely eject. Use the matching Direct 02 files. Older firmware releases reset too briefly for U6.
-4. Hold down the volume dial while reconnecting USB. Release when **TEST MODE** appears. This mode suppresses keyboard and media reports until the next boot. Press keys 01–15, row by row. Check all three bank lights, the matching screen indicator, both turn directions and the dial click. The screen should sleep after 60 seconds. Reconnect without pressing the dial to leave test mode.
-5. Verify USB enumeration and all 45 shortcuts in a safe test application with no live stream or recording active. A bank tap selects it. Holding the active bank for at least 0.75 seconds and releasing toggles bank lock. Turning controls host volume and pressing toggles host audio mute. A shortcut such as F13 needs a corresponding app binding.
-6. Measure the switched OLED supply at C7 after startup. Target roughly 3.79 V, within 3.5–4.2 V. Check OLED reset, pump startup, image retention, both USB-C orientations, maximum current, inrush, reconnect, unplug, suspend and resume. Verify actual USB current limits and every mechanical fit before accepting additional boards. A screen that stays blank is a failed test even if the keyboard works.
+## 2. Measure complete USB input current
 
-Keep a record for each unit. The expected commands are in [banks.json](../firmware/CIRCUITPY/banks.json). The screen reports the command sent, not the state of the host app.
+Use a protected, current-monitored USB data connection. Keep the host clear of live recording or streaming shortcuts. Capture plug-in, enumeration, display startup, all banks, simultaneous held inputs, steady use, host suspend, rapid resume and disconnect. Repeat for both USB-C orientations and a low-voltage cable. Record voltage at U1 pin 14.
 
-## Record the display sequence
+| Quantity | Model or target | Measurement needed |
+|---|---|---|
+| USB configuration | 100 mA in the supplied UF2 template | Read the live descriptor and measure total draw including XIAO, LEDs, charger and transient loads. |
+| Active carrier | 68.69 mA average, 80.92 mA peak in the model | Only 19.08 mA remains against the template at that peak. Check the XIAO and combined load. |
+| Suspend entry | R30 and held dial push alone draw an estimated 3.546 mA while D2 stays high | Time the host suspend indication, actual load and D2 drop. Repeat with the dial held and with the RGB bus unavailable. |
+| After D2 falls | About 0.067 mA from the modeled carrier | Measure the whole device against the applicable [USB suspend requirements](https://compliance.usb.org/index.asp?UpdateFile=Electrical), including the 2.5 mA target. |
 
-Use high-impedance probes on component pads referenced to board ground. Connect them while unpowered. Do not probe the flex directly.
+The initial transition exceeds the instantaneous design target in the held-dial model. A steady reading after shutdown cannot clear this issue. If the complete device fails, keep the board on hold. Do not shorten the OLED delays to obtain a lower reading.
 
-| Point | Expected behavior |
+## 3. Capture the rails
+
+| Probe | Check |
 |---|---|
-| C11 pad 2 | VKEEP charges through R25 and D1. Verify it stays above 3.0 V for at least 100 ms after pump cutoff, and record actual panel discharge. |
-| C6 pad 1 and R22 pad 1 | OLED logic near 3.04 V. Reset stays low through boot, then reaches at least 0.8 × logic voltage. Low must be at most 0.2 × logic voltage. |
-| C7 pad 1 and C8 pad 1 | VBAT near 3.79 V when enabled. Capture both VBAT and generated VCC collapsing after pump disable. The panel must discharge before loss of VDD. |
-| R6 and R7 pad 1 | Check I²C levels and rise times during operation. Look for backfeeding on power loss. |
+| U1.3 and U12.6 | D2 enables the key supply only after host configuration. Check settle, discharge and backfeed on both buses. |
+| C18 positive and U4.5 | Check reservoir startup, display logic and loss of USB. The modeled logic range is 2.912–3.105 V. |
+| U1.4, C7.1, U8.1 | D3 requests bias after at least 750 ms. Check actual VBAT in the panel operating range, the reset edge and time before the first OLED command. |
+| C8.1, C7.1 and U4.5 | Check display-off and pump-off, then at least 120 ms to bias removal and another 120 ms before releasing D2 when shutting down from active. Capture actual discharge. |
+| R6.1, R7.1, R16.1 and R17.1 | Confirm bus logic levels, ACK, overshoot, rise times and absence of backfeed with power removed. Test actual U2 register readback. |
 
-1. Capture power-up and a 60-second idle transition. Decode AE followed by 8D 10 at address 0x3C, then verify at least 120 ms before the switch turns off. Check wake on the next action.
-2. Suspend and resume the host in normal and test modes. Verify that the screen and lamps stay off throughout extended suspension and the first press after resume works. Check rapid transitions and a key held across resume.
-3. With the panel active, unplug USB and repeat with a controlled slow voltage ramp. Trigger on falling reset. Check cut-off, logic hold-up, residual VCC/VBAT, replug behavior and reset timing. The hardware trip is nominally 4.265 V. Try a weak cable and record the minimum reliable restart voltage.
-4. Confirm current at insertion, enumeration, worst-case operation, idle and USB suspension. The new branch alone can briefly draw up to about 41 mA under the 5.25 V model. Check the actual host descriptor and USB limits. Hold release if any waveform, operation or mechanical check fails.
+The [power model](../hardware/checks/power_check.txt) gives about 94 ms to 3.0 V at one low-input corner, versus about 186 ms under the alternate load assumption. Abrupt unplug is different from software shutdown. Check the [panel power sequence](https://datasheet.lcsc.com/datasheet/pdf/cd98e387b838369a14c7d2a4054d6afb.pdf#page=20) and [charge pump sequence](https://files.waveshare.com/upload/f/f0/SSD1315_1.1.pdf#page=24) on an oscilloscope.
+
+## 4. Exercise the controls
+
+1. Follow the [firmware guide](../firmware/). Start in test mode. Check keys 1–15 in row order in all three banks, the RGB indication, dial direction, push, mode lock and OLED sleep after 60 seconds.
+2. Verify waking, held inputs across resume and a long hold of an active bank to refresh the display. A reset between I²C checks can leave the OLED dark even when it acknowledges commands.
+3. Reconnect in normal mode. Use a safe HID event viewer. Compare every press and release to [the map](../firmware/CIRCUITPY/banks.json). Test volume, mute and simultaneous keys. No stuck reports or unexpected shortcuts are acceptable.
+4. Check the [case](assembly.md) with the actual board and repeat the control and USB tests after closing it. Stop for any rubbing, blocked pixels, forced connection or heat.
+
+## What the host tests cover
+
+The [simulation](../hardware/checks/simulate.txt) runs the application with mock USB, pins, clock and buses. [Injected faults](../hardware/checks/stress.txt) include lost replies, stale mode indications, delayed keys, suspend and retry. The [timing tests](../hardware/checks/gesture_test.txt) exercise release bounce and varied bus latency. A [separate sweep](../hardware/checks/gesture-sweep.txt) checks 56,736 presses at 10-microsecond phase increments. The [OLED reset tests](../hardware/checks/display_reset_test.txt) compare full frame buffers. A simulated day exercises an accelerated clock. No simulation proves physical solder quality, bus timing, current, optical alignment or long-term reliability.
+
+The [120 independent virtual days](../hardware/checks/endurance/days.csv) ran the same firmware with different input sequences. They produced **2,690,007,055 scans** and **26,284,472 matched press and release pairs**. This checks report balance and recovery. It cannot demonstrate the host recognized every shortcut or predict a physical failure rate. [Totals](../hardware/checks/endurance/totals.json) · [Code fingerprints](../hardware/checks/endurance/hashes.json).

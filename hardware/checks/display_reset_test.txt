@@ -1,0 +1,2 @@
+PASS 400 resets with a 180 ms NACK window and 400 silent resets with deliberate screen restart.
+Verified pump sequencing and all 1024 bytes returned. An ACK cannot prove the panel is lit.

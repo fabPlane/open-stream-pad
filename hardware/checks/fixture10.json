@@ -1,0 +1,928 @@
+{
+  "ok": true,
+  "json": {
+    "coverage": {
+      "drc": "skipped",
+      "parity": "skipped",
+      "erc": "skipped",
+      "drillScreen": "skipped",
+      "electricalScreen": "skipped",
+      "camReadback": "unchecked",
+      "returnPaths": "unchecked",
+      "powerDelivery": "unchecked"
+    },
+    "mating": [
+      {
+        "ref": "C13",
+        "side": "F.Cu",
+        "expectedSide": "F.Cu",
+        "status": "match",
+        "contacts": [
+          {
+            "target": {
+              "pad": "1",
+              "x": 53.39,
+              "y": 34
+            },
+            "x": 53.39,
+            "y": 34,
+            "axisDeg": 90,
+            "errorMm": 0,
+            "status": "match"
+          },
+          {
+            "target": {
+              "pad": "2",
+              "x": 55.11,
+              "y": 34
+            },
+            "x": 55.11,
+            "y": 34,
+            "axisDeg": 90,
+            "errorMm": 0,
+            "status": "match"
+          }
+        ]
+      },
+      {
+        "ref": "C14",
+        "side": "F.Cu",
+        "expectedSide": "F.Cu",
+        "status": "match",
+        "contacts": [
+          {
+            "target": {
+              "pad": "1",
+              "x": 44.89,
+              "y": 27.7
+            },
+            "x": 44.89,
+            "y": 27.7,
+            "axisDeg": 90,
+            "errorMm": 0,
+            "status": "match"
+          },
+          {
+            "target": {
+              "pad": "2",
+              "x": 46.61,
+              "y": 27.7
+            },
+            "x": 46.61,
+            "y": 27.7,
+            "axisDeg": 90,
+            "errorMm": 0,
+            "status": "match"
+          }
+        ]
+      },
+      {
+        "ref": "C15",
+        "side": "F.Cu",
+        "expectedSide": "F.Cu",
+        "status": "match",
+        "contacts": [
+          {
+            "target": {
+              "pad": "1",
+              "x": 53.29,
+              "y": 27.4
+            },
+            "x": 53.29,
+            "y": 27.4,
+            "axisDeg": 90,
+            "errorMm": 0,
+            "status": "match"
+          },
+          {
+            "target": {
+              "pad": "2",
+              "x": 55.21,
+              "y": 27.4
+            },
+            "x": 55.21,
+            "y": 27.4,
+            "axisDeg": 90,
+            "errorMm": 0,
+            "status": "match"
+          }
+        ]
+      },
+      {
+        "ref": "C16",
+        "side": "F.Cu",
+        "expectedSide": "F.Cu",
+        "status": "match",
+        "contacts": [
+          {
+            "target": {
+              "pad": "1",
+              "x": 53.39,
+              "y": 24.4
+            },
+            "x": 53.39,
+            "y": 24.4,
+            "axisDeg": 90,
+            "errorMm": 0,
+            "status": "match"
+          },
+          {
+            "target": {
+              "pad": "2",
+              "x": 55.11,
+              "y": 24.4
+            },
+            "x": 55.11,
+            "y": 24.4,
+            "axisDeg": 90,
+            "errorMm": 0,
+            "status": "match"
+          }
+        ]
+      },
+      {
+        "ref": "R6",
+        "side": "F.Cu",
+        "expectedSide": "F.Cu",
+        "status": "match",
+        "contacts": [
+          {
+            "target": {
+              "pad": "1",
+              "x": 84.69,
+              "y": 15.1
+            },
+            "x": 84.69,
+            "y": 15.1,
+            "axisDeg": 0,
+            "errorMm": 0,
+            "status": "match"
+          },
+          {
+            "target": {
+              "pad": "2",
+              "x": 86.41,
+              "y": 15.1
+            },
+            "x": 86.41,
+            "y": 15.1,
+            "axisDeg": 0,
+            "errorMm": 0,
+            "status": "match"
+          }
+        ]
+      },
+      {
+        "ref": "R7",
+        "side": "F.Cu",
+        "expectedSide": "F.Cu",
+        "status": "match",
+        "contacts": [
+          {
+            "target": {
+              "pad": "1",
+              "x": 84.69,
+              "y": 18.4
+            },
+            "x": 84.69,
+            "y": 18.4,
+            "axisDeg": 0,
+            "errorMm": 0,
+            "status": "match"
+          },
+          {
+            "target": {
+              "pad": "2",
+              "x": 86.41,
+              "y": 18.4
+            },
+            "x": 86.41,
+            "y": 18.4,
+            "axisDeg": 0,
+            "errorMm": 0,
+            "status": "match"
+          }
+        ]
+      },
+      {
+        "ref": "R8",
+        "side": "F.Cu",
+        "expectedSide": "F.Cu",
+        "status": "match",
+        "contacts": [
+          {
+            "target": {
+              "pad": "1",
+              "x": 89.49,
+              "y": 6.75
+            },
+            "x": 89.49,
+            "y": 6.75,
+            "axisDeg": 0,
+            "errorMm": 0,
+            "status": "match"
+          },
+          {
+            "target": {
+              "pad": "2",
+              "x": 91.21,
+              "y": 6.75
+            },
+            "x": 91.21,
+            "y": 6.75,
+            "axisDeg": 0,
+            "errorMm": 0,
+            "status": "match"
+          }
+        ]
+      },
+      {
+        "ref": "R9",
+        "side": "F.Cu",
+        "expectedSide": "F.Cu",
+        "status": "match",
+        "contacts": [
+          {
+            "target": {
+              "pad": "1",
+              "x": 47.99,
+              "y": 7.1
+            },
+            "x": 47.99,
+            "y": 7.1,
+            "axisDeg": 0,
+            "errorMm": 0,
+            "status": "match"
+          },
+          {
+            "target": {
+              "pad": "2",
+              "x": 49.71,
+              "y": 7.1
+            },
+            "x": 49.71,
+            "y": 7.1,
+            "axisDeg": 0,
+            "errorMm": 0,
+            "status": "match"
+          }
+        ]
+      }
+    ],
+    "pinChecks": [
+      {
+        "check": {
+          "pad": "R30.2",
+          "net": "VRAW",
+          "position": {
+            "x": 50.31,
+            "y": 10.55,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 50.31,
+          "y": 10.55,
+          "side": "F.Cu"
+        },
+        "actualNet": "VRAW",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches VRAW"
+      },
+      {
+        "check": {
+          "pad": "R1.1",
+          "net": "RIGHT_A",
+          "position": {
+            "x": 118.14,
+            "y": 34,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 118.14,
+          "y": 34,
+          "side": "F.Cu"
+        },
+        "actualNet": "RIGHT_A",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches RIGHT_A"
+      },
+      {
+        "check": {
+          "pad": "R1.2",
+          "net": "KEY_3V",
+          "position": {
+            "x": 119.86,
+            "y": 34,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 119.86,
+          "y": 34,
+          "side": "F.Cu"
+        },
+        "actualNet": "KEY_3V",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches KEY_3V"
+      },
+      {
+        "check": {
+          "pad": "R2.1",
+          "net": "RIGHT_B",
+          "position": {
+            "x": 123.14,
+            "y": 34,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 123.14,
+          "y": 34,
+          "side": "F.Cu"
+        },
+        "actualNet": "RIGHT_B",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches RIGHT_B"
+      },
+      {
+        "check": {
+          "pad": "R2.2",
+          "net": "KEY_3V",
+          "position": {
+            "x": 124.86,
+            "y": 34,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 124.86,
+          "y": 34,
+          "side": "F.Cu"
+        },
+        "actualNet": "KEY_3V",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches KEY_3V"
+      },
+      {
+        "check": {
+          "pad": "R3.1",
+          "net": "RIGHT_SW",
+          "position": {
+            "x": 128.14,
+            "y": 34,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 128.14,
+          "y": 34,
+          "side": "F.Cu"
+        },
+        "actualNet": "RIGHT_SW",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches RIGHT_SW"
+      },
+      {
+        "check": {
+          "pad": "R3.2",
+          "net": "KEY_3V",
+          "position": {
+            "x": 129.86,
+            "y": 34,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 129.86,
+          "y": 34,
+          "side": "F.Cu"
+        },
+        "actualNet": "KEY_3V",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches KEY_3V"
+      },
+      {
+        "check": {
+          "pad": "R4.1",
+          "net": "KEY_IRQ",
+          "position": {
+            "x": 89.84,
+            "y": 31.25,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 89.84,
+          "y": 31.25,
+          "side": "F.Cu"
+        },
+        "actualNet": "KEY_IRQ",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches KEY_IRQ"
+      },
+      {
+        "check": {
+          "pad": "R4.2",
+          "net": "KEY_3V",
+          "position": {
+            "x": 91.56,
+            "y": 31.25,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 91.56,
+          "y": 31.25,
+          "side": "F.Cu"
+        },
+        "actualNet": "KEY_3V",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches KEY_3V"
+      },
+      {
+        "check": {
+          "pad": "R5.1",
+          "net": "GND",
+          "position": {
+            "x": 72.14,
+            "y": 40.95,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 72.14,
+          "y": 40.95,
+          "side": "F.Cu"
+        },
+        "actualNet": "GND",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches GND"
+      },
+      {
+        "check": {
+          "pad": "R5.2",
+          "net": "ISCREEN",
+          "position": {
+            "x": 73.86,
+            "y": 40.95,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 73.86,
+          "y": 40.95,
+          "side": "F.Cu"
+        },
+        "actualNet": "ISCREEN",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches ISCREEN"
+      },
+      {
+        "check": {
+          "pad": "R10.1",
+          "net": "OLED_LOGIC",
+          "position": {
+            "x": 53.39,
+            "y": 40.1,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 53.39,
+          "y": 40.1,
+          "side": "F.Cu"
+        },
+        "actualNet": "OLED_LOGIC",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches OLED_LOGIC"
+      },
+      {
+        "check": {
+          "pad": "R10.2",
+          "net": "FB1",
+          "position": {
+            "x": 55.11,
+            "y": 40.1,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 55.11,
+          "y": 40.1,
+          "side": "F.Cu"
+        },
+        "actualNet": "FB1",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches FB1"
+      },
+      {
+        "check": {
+          "pad": "R11.1",
+          "net": "FB1",
+          "position": {
+            "x": 49.14,
+            "y": 41.55,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 49.14,
+          "y": 41.55,
+          "side": "F.Cu"
+        },
+        "actualNet": "FB1",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches FB1"
+      },
+      {
+        "check": {
+          "pad": "R11.2",
+          "net": "GND",
+          "position": {
+            "x": 50.86,
+            "y": 41.55,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 50.86,
+          "y": 41.55,
+          "side": "F.Cu"
+        },
+        "actualNet": "GND",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches GND"
+      },
+      {
+        "check": {
+          "pad": "R12.1",
+          "net": "VRAW",
+          "position": {
+            "x": 53.39,
+            "y": 30.5,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 53.39,
+          "y": 30.5,
+          "side": "F.Cu"
+        },
+        "actualNet": "VRAW",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches VRAW"
+      },
+      {
+        "check": {
+          "pad": "R12.2",
+          "net": "FB2",
+          "position": {
+            "x": 55.11,
+            "y": 30.5,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 55.11,
+          "y": 30.5,
+          "side": "F.Cu"
+        },
+        "actualNet": "FB2",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches FB2"
+      },
+      {
+        "check": {
+          "pad": "R13.1",
+          "net": "FB2",
+          "position": {
+            "x": 49.14,
+            "y": 31.95,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 49.14,
+          "y": 31.95,
+          "side": "F.Cu"
+        },
+        "actualNet": "FB2",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches FB2"
+      },
+      {
+        "check": {
+          "pad": "R13.2",
+          "net": "GND",
+          "position": {
+            "x": 50.86,
+            "y": 31.95,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 50.86,
+          "y": 31.95,
+          "side": "F.Cu"
+        },
+        "actualNet": "GND",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches GND"
+      },
+      {
+        "check": {
+          "pad": "R16.1",
+          "net": "RGB_SDA",
+          "position": {
+            "x": 38.14,
+            "y": 31,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 38.14,
+          "y": 31,
+          "side": "F.Cu"
+        },
+        "actualNet": "RGB_SDA",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches RGB_SDA"
+      },
+      {
+        "check": {
+          "pad": "R16.2",
+          "net": "KEY_3V",
+          "position": {
+            "x": 39.86,
+            "y": 31,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 39.86,
+          "y": 31,
+          "side": "F.Cu"
+        },
+        "actualNet": "KEY_3V",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches KEY_3V"
+      },
+      {
+        "check": {
+          "pad": "R17.1",
+          "net": "RGB_SCL",
+          "position": {
+            "x": 38.14,
+            "y": 35,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 38.14,
+          "y": 35,
+          "side": "F.Cu"
+        },
+        "actualNet": "RGB_SCL",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches RGB_SCL"
+      },
+      {
+        "check": {
+          "pad": "R17.2",
+          "net": "KEY_3V",
+          "position": {
+            "x": 39.86,
+            "y": 35,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 39.86,
+          "y": 35,
+          "side": "F.Cu"
+        },
+        "actualNet": "KEY_3V",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches KEY_3V"
+      },
+      {
+        "check": {
+          "pad": "R18.1",
+          "net": "GND",
+          "position": {
+            "x": 15.84,
+            "y": 34.95,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 15.84,
+          "y": 34.95,
+          "side": "F.Cu"
+        },
+        "actualNet": "GND",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches GND"
+      },
+      {
+        "check": {
+          "pad": "R18.2",
+          "net": "IREF",
+          "position": {
+            "x": 17.56,
+            "y": 34.95,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 17.56,
+          "y": 34.95,
+          "side": "F.Cu"
+        },
+        "actualNet": "IREF",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches IREF"
+      },
+      {
+        "check": {
+          "pad": "R19.1",
+          "net": "BANK1",
+          "position": {
+            "x": 11.14,
+            "y": 10,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 11.14,
+          "y": 10,
+          "side": "F.Cu"
+        },
+        "actualNet": "BANK1",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches BANK1"
+      },
+      {
+        "check": {
+          "pad": "R19.2",
+          "net": "KEY_3V",
+          "position": {
+            "x": 12.86,
+            "y": 10,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 12.86,
+          "y": 10,
+          "side": "F.Cu"
+        },
+        "actualNet": "KEY_3V",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches KEY_3V"
+      },
+      {
+        "check": {
+          "pad": "R20.1",
+          "net": "BANK2",
+          "position": {
+            "x": 27.14,
+            "y": 10,
+            "toleranceMm": 0.015,
+            "side": "F.Cu"
+          }
+        },
+        "actual": {
+          "x": 27.14,
+          "y": 10,
+          "side": "F.Cu"
+        },
+        "actualNet": "BANK2",
+        "offsetMm": 0,
+        "path": [],
+        "candidates": [],
+        "status": "match",
+        "reason": "reaches BANK2"
+      }
+    ],
+    "pinScope": "Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.",
+    "pcbRevision": {
+      "sha256": "e5069e18e92ee1d7fa9298ef4e2edf4d58ff80f50257d4e37b8fd3f537f78cdb",
+      "bytes": 1091676
+    },
+    "_contract": {
+      "version": "option-1-mcp/1.0.0",
+      "sha256": "499ca4147f678a02c49a3beb5e21d9f773bdc9753319162916dcd781545a5b97"
+    }
+  }
+}

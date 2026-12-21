@@ -1,28 +1,26 @@
-# Direct 02 readiness • 21 December 2026
+# Direct 03 is on hold
 
-> [!CAUTION]
-> **Do not order Direct 02.** The two mounting slots for the volume encoder (ENC1) are too far apart. The encoder may not seat on the PCB. This affects all Direct 02 fabrication files, including the R25 update. Hold any saved quote and wait for a corrected revision.
+**Do not order Direct 02.** The mounting slots on that PCB are too far apart for the two encoder tabs. Discard old download links and saved manufacturing selections for that version. Direct 03 has an 11 mm center distance, a relieved dial socket and the 130 Ω R25. It still needs the checks below.
 
-The [ALPS EC11N1525404 mounting drawing](https://tech.alpsalpine.com/e/products/detail/EC11N1525404/) gives 12.5 mm across the two outer edges. With two 1.5 mm wide openings, the centers are 11.0 mm apart. Direct 02 used 12.5 mm between centers, an offset of 0.75 mm on each side. The drill file and copper pads need to change together. Passing electrical checks did not verify the fit.
+## What would make this ready to order
 
-The dial underside also needs more clearance for the full push stroke. Hold off on printing the dial. The display attachment, complete factory soldering and powered operation remain unverified.
+- [ ] The factory agrees to deliver **five fully soldered boards**. No loose OLED, controller, switches, encoder, tabs or headers for the buyer to solder. Confirm the flex attachment, adhesive thickness, controller edge joints and USB rail clearance on the [assembly drawing](assembly-review.pdf).
+- [ ] The factory checks DS1 at the contact row, U1 at its edge lands, every polarity mark, ENC1 and the IC rotations. Confirm tool compensation and a real EC11N1525404 test fit. The tab envelope has about 0.005 mm of clearance in a conservative drill stress case before component variation.
+- [ ] Confirm finished copper around all 219 vias. The [ring stress check](../hardware/checks/cam-limits.txt) found that enough drill enlargement, XY movement and copper loss together can break the ring. The factory needs to check its actual tooling and registration.
+- [ ] Verify USB current and sequencing on a powered sample, including suspend, rapid reconnection and sudden power loss. The carrier alone can exceed the 2.5 mA design target during the sleep transition. [Electrical details](testing.md).
+- [ ] Test the firmware with a real host. Check all 45 assignments, three lights, OLED, encoder and wake behavior. Measure the finished case, USB plug, lead lengths and every key with the actual prints.
+- [ ] Recheck quantities, substitutions, tax, freight and any manual assembly surcharge. Stock can change. The [estimate](costs.csv) includes rail removal and excludes case hardware and programming.
 
-**Hold the batch.** The electronic design, firmware and manufacturing data were revised and checked. No powered results or assembler acceptance are on file. PCB `b68f96476384`, schematic `cc9d8c38f1d9`, placement R3.
+If the manufacturer cannot return the complete assembly, stop. If the measured USB current or sequencing fails, revise the design before making a batch.
 
-The 21 December 2026 JLCPCB quote included all 28 part numbers and 76 placements per board. R25 now matches the selected UNI-ROYAL 1206W4F1300T5E (C17914, 130 Ω, 1%, 250 mW). Routing, drill files and placement are unchanged. Stock was available at the time of the quote. The OLED still requires special handling and factory approval.
+## Checks completed on files
 
-| Finding on Direct 01 | Change in Direct 02 | Before batch release |
-|---|---|---|
-| USB removal could collapse the display logic rail too early | D1 isolates C18/C19 from USB5. R25 limits charging. U6 senses USB5 independently of firmware. It asserts reset and U7 turns off the pump switch and bus pull-ups on undervoltage. | Capture reset, VDD, VBAT and VCC on active unplug, slow voltage loss and quick reconnect. Confirm discharge timing with the panel supplier. |
-| Divider voltage at the reset pin had limited margin | D2 now requests release at U6 MR. R22 pulls the open-drain reset directly to the OLED rail. | Measure reset at R22 pad 1. Verify high ≥ 0.8 × VDD and low ≤ 0.2 × VDD. |
-| Display blanking left the pump enabled, and diagnostics could relight during suspend | Both modes now send display-off and pump-disable commands, wait at least 120 ms and turn off the bias supply. Wake restarts initialization. | Check suspend current on a real host, both modes and repeated wakeups. |
-| Flex attachment required special handling | Prepared a [factory approval sheet](assembly-review.pdf) requiring factory installation of all 76 components. | Confirm tail orientation, contact face, retention method and the solder process before ordering. |
+| Check | Result |
+|---|---|
+| Four-layer Fabdesk board | 140 × 106 mm, 879 routed segments, 219 vias. [DRC](../hardware/checks/drc.rpt) and [ERC](../hardware/checks/erc.rpt) clean. |
+| Schematic and fabrication | [365 contacts](../hardware/checks/cam-network.txt) including 10 isolated pins. 68 routed nets. Connectivity reconstructed from drilled copper on all four layers. |
+| Assembly data | 30 order codes, 97 positions per board, all top. 456 CAM probes and 19 supply checks. [Design audit](../hardware/checks/design-review.txt). |
+| Printed enclosure D | [15 closed STLs](../hardware/checks/fit-meshes-D.txt), 120 individual slices, 32 plate slices. The [fit model](../hardware/checks/assembly-fit.txt) checks nominal and shifted parts. |
+| Controls | [Host simulation](../hardware/checks/simulate.txt) and [fault injection](../hardware/checks/stress.txt) exercise the application with simulated buses and HID. [120 independent virtual days](../hardware/checks/endurance/totals.json) returned equal press and release counts. |
 
-## What passed
-
-- Fresh [layout and parity](../hardware/checks/drc.rpt) and [electrical checks](../hardware/checks/erc.rpt) returned zero errors, warnings, unconnected pads or schematic differences. Default ignored checks are listed in the reports.
-- [Board and CAM verification](../hardware/checks/verification.txt) covered 234 pin checks, 31 contact groups, 261 drill features, 395 copper probes, ten supply-pad proximity checks and all 11 manufacturing files. No opens, shorts or missing probes were reported.
-- [Firmware simulations](../hardware/checks/simulation.txt) exercised 45 slots, diagnostic HID suppression, missing-display operation, idle, long and rapid suspension, held keys and interrupted startup. [Enclosure checks](../hardware/checks/fit-print.txt) include both new capacitor envelopes.
-- The [power calculation](../hardware/checks/power.txt) estimates 162 ms to the 3.0 V reservoir threshold at 1 mA in the lowest modeled starting-voltage case. At 1.5 mA the estimate falls to 108 ms. These are reservoir estimates. Actual panel discharge time and allowable current must be measured.
-
-An unexpected cable pull cannot rely on firmware to finish an I²C transaction. Hardware reset forces the panel off as the pump supply is disconnected. This emergency path differs from orderly command shutdown. Confirm it with the [panel maker's guidance](https://atta.szlcsc.com/upload/public/pdf/source/20231103/46D2C64E8B6339907535582F5378E168.pdf#page=20) and [first-board tests](testing.md). Check supply sequencing, inrush, data-line leakage, USB compliance, real mounting and mechanical tolerances. Return paths, EMC, solder yield and service life are unqualified.
+These results concern the files and models. No production approval, USB compliance result or working sample is claimed.

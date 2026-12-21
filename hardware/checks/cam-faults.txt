@@ -1,0 +1,6 @@
+Detected a short across U1.1 and U1.2
+Detected an open KEY01 trace
+Detected a displaced via drill
+Detected a missing top paste aperture
+Detected a missing top mask opening
+All negative tests used temporary geometry. No fabrication files modified.

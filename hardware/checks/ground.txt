@@ -1,0 +1,19 @@
+Estimated ground rises from U1.13, 85 mA simultaneous return. Copper 30/15 um. In1 plane only.
+0.600 mm cells, 38091 linked. U1.13 trace 0.4749 mV. Sheet high 0.2504 mV. Largest combined 0.8885 mV at DS1.29.
+0.400 mm cells, 85973 linked. U1.13 trace 0.4749 mV. Sheet high 0.2653 mV. Largest combined 0.8953 mV at DS1.29.
+0.280 mm cells, 174839 linked. U1.13 trace 0.4749 mV. Sheet high 0.2764 mV. Largest combined 0.9046 mV at DS1.29.
+0.200 mm cells, 342240 linked. U1.13 trace 0.4749 mV. Sheet high 0.2843 mV. Largest combined 0.9138 mV at DS1.29.
+    U2.6  25.00 mA   0.848 mV   0.863 mV   0.874 mV   0.882 mV
+   U2.18   6.00 mA   0.733 mV   0.740 mV   0.748 mV   0.754 mV
+  DS1.29  32.00 mA   0.888 mV   0.895 mV   0.905 mV   0.914 mV
+   DS1.8   0.25 mA   0.669 mV   0.675 mV   0.682 mV   0.689 mV
+   U3.12   3.00 mA   0.661 mV   0.666 mV   0.674 mV   0.680 mV
+    U5.2   0.25 mA   0.677 mV   0.683 mV   0.690 mV   0.697 mV
+    U4.2   0.25 mA   0.677 mV   0.683 mV   0.690 mV   0.697 mV
+   U12.2   9.00 mA   0.669 mV   0.674 mV   0.680 mV   0.688 mV
+    U7.2   0.75 mA   0.651 mV   0.656 mV   0.664 mV   0.670 mV
+    U9.2   0.50 mA   0.675 mV   0.681 mV   0.688 mV   0.695 mV
+   U10.2   2.50 mA   0.687 mV   0.693 mV   0.701 mV   0.707 mV
+   U11.2   3.50 mA   0.648 mV   0.654 mV   0.662 mV   0.669 mV
+   R30.1   2.00 mA   0.685 mV   0.690 mV   0.698 mV   0.705 mV
+   U1.13 -85.00 mA   0.000 mV   0.000 mV   0.000 mV   0.000 mV

@@ -1,10 +1,10 @@
 # Design credits
 
-Direct 02 uses a Seeed Studio XIAO nRF52840 on a custom carrier. Its surface-mount lands follow the [Seeed XIAO library](https://files.seeedstudio.com/wiki/XIAO-KiCad-Library/New_XIAO_Series_Footprints.zip) with a different datum and no internal test pads. See the [design references](design.md#design-references) and [license terms](../LICENSE.md).
+Direct 03 uses a Seeed Studio XIAO nRF52840 on a custom carrier. Its surface-mount lands follow the [Seeed XIAO library](https://files.seeedstudio.com/wiki/XIAO-KiCad-Library/New_XIAO_Series_Footprints.zip) with a different datum and no internal test pads. See the [design references](design.md#design-references) and [license terms](../LICENSE.md).
 
 ## Earlier Rev B board
 
-These credits apply to a retired RP2040 revision. Only the current Direct 02 design is included here.
+These credits apply to a retired RP2040 revision. Only the current Direct 03 design is included here.
 
 Based on RP2040 Advanced Breakout board from the GP2040-CE project located at https://github.com/OpenStickCommunity/Hardware/tree/main/Boards/GP2040-CE%20Official%20Boards/RP2040%20Advanced%20Breakout%20Board/RP2040%20Advanced%20Breakout%20Board and the RP2040 Advanced Breakout board - USB Passthrough Edition from the GP2040-CE project located at https://github.com/OpenStickCommunity/Hardware/blob/main/Boards/GP2040-CE%20Official%20Boards/RP2040%20Advanced%20Breakout%20Board/RP2040%20Advanced%20Breakout%20Board%20-%20Passthrough/README.md.
 

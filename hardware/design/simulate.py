@@ -4,7 +4,8 @@ from types import SimpleNamespace as Obj
 from pathlib import Path
 from unittest.mock import patch
 root=Path(__file__).resolve().parents[1]
-firm=root.parent/'firmware/CIRCUITPY'
+firm=root/'firmware'
+if not (firm/'banks.json').is_file():firm=root.parent/'firmware/CIRCUITPY'
 sys.path.insert(0,str(firm))
 import controls
 profiles=json.loads((firm/'banks.json').read_text())
@@ -17,38 +18,52 @@ class Done(Exception):pass
 def trial(connected,diagnostic=False):
     sent=[];expected=[];frames=[];light=[];inputs={};outputs={};actions=[]
     events=[]; touched=set()
-    wheel=Obj(position=0)
+    def release_wheel():
+        assigned.remove(8)
+        assigned.remove(9)
+    wheel=Obj(position=0,deinit=release_wheel)
+    def key_power():
+        assert outputs['ARM_CTL']
+        up=next(t for t,k,v in reversed(events) if k=='ARM_CTL' and v)
+        assert clock.t-up>=.019
     assigned=set()
     def assign(*p):
         for n in p:
             assert n not in assigned
             assigned.add(n);touched.add(n)
     def rot(a,b,divisor):
+        key_power()
         assign(a,b);assert (pin(a),pin(b),divisor)==('RIGHT_A','RIGHT_B',2)
         return wheel
     class IO:
         def __init__(self,n):
-            assign(n);self.net=pin(n)
+            assign(n);self.net=pin(n);self.n=n
+        def deinit(self):assigned.remove(self.n)
         def switch_to_output(self,value):
             outputs[self.net]=value
         def switch_to_input(self):
-            inputs[self.net]=not (diagnostic and self.net=="RIGHT_SW")
+            key_power()
+            inputs.setdefault(self.net,not (diagnostic and self.net=="RIGHT_SW"))
         @property
         def value(self):
             return inputs[self.net]
         @value.setter
         def value(self,v):
-            if v and self.net=='PANEL_ON':assert outputs['RST_CTL']
+            if v and self.net=='PANEL_ON':assert outputs['ARM_CTL']
+            if not v and self.net=='ARM_CTL':
+                assert assigned=={2,3} and not outputs['PANEL_ON']
             events.append((clock.t,self.net,v))
             outputs[self.net]=v
     def hid(page,usage):return Obj(usage_page=page,usage=usage,send_report=lambda data:sent.append((page,bytes(data))))
     class I2C:
         def __init__(self,scl,sda,frequency):
-            assign(scl,sda);self.kind=pin(scl);self.lock=False
+            assign(scl,sda);self.kind=pin(scl);self.lock=False;self.reg=bytearray(23)
+            if self.kind=='RGB_SCL':key_power()
             assert (pin(scl),pin(sda)) in [('SCL','SDA'),('RGB_SCL','RGB_SDA')] and frequency==100000
         def deinit(self):
-            assert self.kind=='SCL' and not self.lock
-            assigned.remove(0);assigned.remove(1)
+            assert not self.lock
+            start=0 if self.kind=='SCL' else 4
+            assigned.remove(start);assigned.remove(start+1)
         def try_lock(self):
             assert not self.lock
             self.lock=True;return True
@@ -56,6 +71,10 @@ def trial(connected,diagnostic=False):
             assert self.lock
             self.lock=False
         def writeto_then_readfrom(self,a,o,i):
+            if a==0x14:
+                assert self.lock and self.kind=='RGB_SCL' and o==bytes(1) and len(i)==23
+                i[:]=self.reg
+                return
             assert self.lock and a==32 and self.kind=='RGB_SCL' and o==bytes(1)
             value=sum(1<<j for j,n in enumerate(pins) if inputs.get(n,True))
             i[:]=bytes((value&255,value>>8))
@@ -63,11 +82,20 @@ def trial(connected,diagnostic=False):
             assert self.lock
             if self.kind=='RGB_SCL':
                 assert a==0x14
+                self.reg[data[0]:data[0]+len(data)-1]=data[1:]
+                if data==bytes((0,0)):
+                    events.append((clock.t,'standby',True))
+                    light.append(bytes(12))  # effective outputs in standby
                 if data[0]==11:light.append(bytes(data[1:]))
                 return
-            assert a==0x3c and outputs['PANEL_ON'] and outputs['RST_CTL']
+            assert a==0x3c and outputs['PANEL_ON'] and outputs['ARM_CTL']
+            # Physical reset delay is measured from the bias switch, not D2.
+            enabled_at=next(t for t,k,v in reversed(events) if k=='PANEL_ON' and v)
+            assert clock.t-enabled_at>=.519,('transaction during reset',clock.t-enabled_at)
             if not connected:raise OSError('absent')
-            if data[0]==64:frames.append(bytes(data[1:]))
+            if data[0]==64:
+                frames.append(bytes(data[1:]))
+                events.append((clock.t,'data',bytes(data[1:])))
             else:
                 actions.append(bytes(data[1:]))
                 events.append((clock.t,'cmd',actions[-1]))
@@ -75,8 +103,8 @@ def trial(connected,diagnostic=False):
         p,d=controls.report(cmd)
         expected.extend([(p,d),(p,bytes(len(d)))])
     def run():
+        for n in range(680):yield
         inputs["RIGHT_SW"]=True
-        for n in range(170):yield
         def press(net,steps=8):
             inputs[net]=False
             for n in range(steps):yield
@@ -92,6 +120,17 @@ def trial(connected,diagnostic=False):
                 assert sent==([] if diagnostic else expected),(b,i,sent[-2:],expected[-2:])
                 for n in range(32):yield
         yield from press('BANK3',275)
+        # Simulate an OLED that still ACKs, but silently lost its pump/RAM.
+        # A three-second hold of the lit key must not unlock the bank.
+        if connected:
+            before=len(sent)
+            starts=actions.count(b'\xaf')
+            assert b'\xe3' in actions
+            yield from press('BANK3',1050)
+            for _ in range(800):yield
+            assert actions.count(b'\xaf')==starts+1
+            assert len(sent)==before and outputs['PANEL_ON'] and outputs['ARM_CTL']
+            assert any(any(f)for f in frames[-32:])
         yield from press('BANK1')
         yield from press('KEY01')
         expect(profiles[2][0]['send'])
@@ -104,63 +143,80 @@ def trial(connected,diagnostic=False):
         yield from press('RIGHT_SW');expect('Mute')
         for n in range(46):yield
         clock.t+=61
-        for _ in range(55):yield
-        assert not outputs['PANEL_ON'] and not outputs['RST_CTL']
-        if not connected:return
+        for _ in range(100):yield
+        # Display idle leaves the key supply up. Host sleep releases both.
+        assert not outputs['PANEL_ON'] and outputs['ARM_CTL']
+        if not connected:
+            fake['supervisor'].runtime.usb_connected=False
+            for _ in range(40):yield
+            return
         assert actions[-2:]==[b'\xae',b'\x8d\x10']
         # Wake on an already selected bank. Check an ordinary suspend, a short
         # suspend and suspend during startup. No key held on resume may fire.
         yield from press('BANK2')
-        for _ in range(220):yield
-        assert actions[-1]==b'\xaf' and outputs['PANEL_ON']
+        for _ in range(675):yield
+        assert b'\xaf' in actions[-40:] and outputs['PANEL_ON']
         usb=fake['supervisor'].runtime
         for pause in (180,2):
             usb.usb_connected=False
             for _ in range(pause):yield
             assert actions[-2:]==[b'\xae',b'\x8d\x10'] and not any(light[-1])
             if pause==180:
-                assert not outputs['PANEL_ON'] and not outputs['RST_CTL']
+                assert not outputs['PANEL_ON'] and not outputs['ARM_CTL']
             inputs['KEY03']=False
             usb.usb_connected=True
-            for _ in range(250):yield
+            for _ in range(780):yield
             inputs['KEY03']=True
             for _ in range(10):yield
-            assert actions[-1]==b'\xaf' and outputs['PANEL_ON'] and any(light[-1])
+            assert b'\xaf' in actions[-40:] and outputs['PANEL_ON'] and any(light[-1])
         usb.usb_connected=False
         for _ in range(18):yield
         usb.usb_connected=True
         for _ in range(24):yield
         usb.usb_connected=False
         for _ in range(18):yield
-        assert not outputs['PANEL_ON'] and not outputs['RST_CTL']
+        assert not outputs['PANEL_ON'] and not outputs['ARM_CTL']
         assert not any(light[-1])
-        on=disabled=reset=enabled=None
+        assert sum(net=='standby' for _,net,_ in events)>=3
+        visible_at=on=disabled=reset=enabled=None
         stops=0
         for t,net,v in events:
-            if net=='RST_CTL' and v:reset=t
+            if net=='ARM_CTL' and v:reset=t
             if net=='PANEL_ON' and v:
-                assert t-reset>=.049
+                assert t-reset>=.749
                 on=t
+                visible_at=None
+                clear_bytes=0
+            if net=='data':
+                if visible_at is None:
+                    assert not any(v)
+                    clear_bytes+=len(v)
+                else:
+                    assert t-visible_at>=.120
+            if net=='PANEL_ON' and not v:off_at=t
+            if net=='ARM_CTL' and not v:assert t-off_at>=.120
             if net=='cmd' and v==b'\x8d\x14':
-                assert t-on>=.119
+                assert t-on>=.519 and clear_bytes==1024
                 enabled=t
             if net=='cmd' and v==b'\xaf':
-                assert enabled is not None and t-enabled>=.119
+                assert enabled is not None and t-enabled>=.120
+                visible_at=t
             if net=='cmd' and v==b'\x8d\x10':disabled=t
             if net=='PANEL_ON' and not v and enabled is not None:
-                assert disabled is not None and t-disabled>=.119
+                assert disabled is not None and t-disabled>=.120
                 enabled=disabled=None
                 stops+=1
-        assert stops==4 and enabled is None
-        print('PASS timed OLED shutdown and wake, extended and rapid USB suspend, suspend during startup, held-key suppression, diagnostic',diagnostic)
-    clock=Obj(t=1.)
+        assert stops==5 and enabled is None
+        print('PASS 3-second active bank recovery, lock preserved, complete OLED restart, no extra HID')
+        print('PASS timed USB arm, display bias and reset, OLED shutdown and wake, extended and rapid USB suspend, suspend during startup, held-key suppression, diagnostic',diagnostic)
+    clock=Obj(t=864000. if diagnostic else 1.)
     gen=run()
     def sleep(s):
         clock.t+=s
-        if s in (.003,.02):
+        if s in (.003,.02,.01,.1):
             try:next(gen)
             except StopIteration:raise Done()
-    fake=dict(board=Obj(**{'D'+str(i):i for i in range(11)}),digitalio=Obj(DigitalInOut=IO),rotaryio=Obj(IncrementalEncoder=rot),busio=Obj(I2C=I2C),usb_hid=Obj(devices=[hid(1,6),hid(12,1)]),supervisor=Obj(runtime=Obj(usb_connected=True)),time=Obj(monotonic=lambda:clock.t,sleep=sleep))
+    fake=dict(board=Obj(**{'D'+str(i):i for i in range(11)}),digitalio=Obj(DigitalInOut=IO),rotaryio=Obj(IncrementalEncoder=rot),busio=Obj(I2C=I2C),usb_hid=Obj(devices=[hid(1,6),hid(12,1)]),supervisor=Obj(runtime=Obj(usb_connected=True)),time=Obj(monotonic=lambda:clock.t,monotonic_ns=lambda:round(clock.t*1e9),sleep=sleep))
     cwd=Path.cwd()
     try:
         os.chdir(firm)
@@ -168,19 +224,21 @@ def trial(connected,diagnostic=False):
             try:runpy.run_path('code.py')
             except Done:pass
     finally:os.chdir(cwd)
-    assert touched==set(range(11)) and assigned==set(range(2,11)) and sent==([] if diagnostic else expected) and len(expected)==100
+    assert touched==set(range(11)) and assigned=={2,3} and sent==([] if diagnostic else expected) and len(expected)==100
     assert all(sum(any(v[k:k+3]) for k in (0,3,6,9))<=1 for v in light)
     for i,c in enumerate(colors):
         assert bytes([0]*3*i+c+[0]*(9-3*i)) in light
     if connected:
         assert b'\x8d\x14' in actions and b'\xaf' in actions and actions[-1]==b'\x8d\x10'
         assert len(frames)>45*32 and any(any(f)for f in frames)
-        assert [len(f)for f in frames[:8]]==[128]*8
+        assert all(len(f)==32 for f in frames)
+        assert len(frames)>=32 and all(not any(f) for f in frames[:32])
     else:assert not frames and not outputs['PANEL_ON']
     if diagnostic:
         print('PASS diagnostics with volume knob held at boot. Zero USB HID reports.')
         return
     print('PASS simulated OLED',connected,'| all 45 slots, bank lock, debounce, RGB, encoder, mute, 50 HID actions and releases, idle timeout')
-trial(True)
-trial(False)
-trial(True,True)
+if __name__=='__main__':
+    trial(True)
+    trial(False)
+    trial(True,True)

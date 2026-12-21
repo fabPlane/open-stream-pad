@@ -1,0 +1,7 @@
+DS1. All 30 exposed solder lands at 0.70 pitch. No paste. Pin 1 left in component view.
+Panel 24.70 x 16.60 mm, centered X 70.00. Nominal glass top Y 6.00, contact row Y 35.52 down.
+Align fingers first. Assumptions beyond sheet p5 include straight evenly spaced fingers,
+center alignment +/-0.075 X, +/-0.15 Y and +/-0.40 degree angular error about row center.
+1920 projected finger checks. Minimum overlap 0.5126 mm2, coverage 73.20 percent.
+Minimum gap to adjacent exposed pad 0.1771 mm, remaining pad length at either end 0.2525 mm.
+Detected a one-pitch shift. Areas are geometric overlap only. Actual metal, contact face, solder, peel and retention require inspection.

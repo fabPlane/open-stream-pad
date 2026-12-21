@@ -1,0 +1,5 @@
+PASS U3 delay 500 us, 350 input phases at ten-microsecond spacing, 12600 cases.
+PASS U3 delay 0 us, 300 input phases at ten-microsecond spacing, 10800 cases.
+PASS U3 delay 1075 us, 408 input phases at ten-microsecond spacing, 14688 cases.
+PASS U3 delay 2173 us, 518 input phases at ten-microsecond spacing, 18648 cases.
+PASS 56736 gestures. No accidental lock change or USB command, one restart for each long hold.

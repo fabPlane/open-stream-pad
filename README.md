@@ -1,25 +1,25 @@
 # Open Stream Pad
 
+An open-source USB-C shortcut pad with 15 keys, three RGB mode buttons, one OLED and a push dial for volume. Edit the 45 shortcuts in a [browser](https://open-stream-pad.voxly-8518.chatgpt.site/) or in [banks.json](firmware/CIRCUITPY/banks.json).
+
 > [!CAUTION]
-> **Do not order Direct 02.** The two mounting slots for the volume encoder (ENC1) are too far apart. The encoder may not seat on the PCB. This affects all Direct 02 fabrication files, including the R25 update. Hold any saved quote and wait for a corrected revision. [Read the engineering notice.](docs/status.md)
+> **Do not order Direct 02.** Its encoder slots are too far apart. **Direct 03 is a prototype on hold.** The slots are corrected. Factory soldering, encoder insertion, enclosure fit and USB power still need confirmation. [Read the open checks](docs/status.md).
 
-A 15-key USB-C macropad for streaming, editing and music, designed in [Fabdesk](https://github.com/fabPlane/fabdesk). Three RGB buttons switch between Stream, Edit and Studio, with 15 shortcuts per mode. The OLED shows the last command. Turn the dial for volume or press it to mute.
+![Direct 03 computer rendering with round caps](renders/open-stream-pad.jpg)
 
-![Open Stream Pad with round keys, three mode buttons, a shared OLED and a volume dial](renders/open-stream-pad.png)
-
-[Simulated demo](renders/demo.mp4) · [Schematic](docs/schematic.pdf) · [PCB layout](renders/top.png) · [Printable case](enclosure/)
-
-## Project files
+[Watch the simulation](renders/demo.mp4) · [See the board](renders/top.jpg) · [Open the circuit](docs/schematic.pdf) · [Check assembly](docs/assembly-review.pdf)
 
 | Folder | What’s inside |
-| --- | --- |
-| [Hardware](hardware/) | Fabdesk and KiCad project, schematic and routed PCB |
-| [Firmware](firmware/) | CircuitPython files, shortcuts and mode colors |
-| [Enclosure](enclosure/) | Printable case, keycaps, dial and fit tests |
-| [Manufacturing](manufacturing/) | Matching Gerbers, parts list and placement file |
-| [Docs](docs/) | Assembly drawings, design notes and first-board tests |
-| [Renders](renders/) | Product preview, both sides of the PCB and a 14-second simulation |
+|---|---|
+| [hardware](hardware/) | Fabdesk project, KiCad board, schematic and checks |
+| [manufacturing](manufacturing/) | The three Direct 03 files used for the five-board estimate |
+| [enclosure](enclosure/) | Printable case, buttons, dial, test pieces and 3MF plates |
+| [firmware](firmware/) | USB keyboard firmware, display driver and editable shortcuts |
+| [docs](docs/) | Assembly steps, parts, costs and test plan |
+| [renders](renders/) | 3D models, pictures and demo |
 
-Open the [hardware folder](hardware/) in Fabdesk. To change a shortcut, edit [banks.json](firmware/CIRCUITPY/banks.json) and assign the same shortcut in your app. For example, the first Stream key sends F13.
+The controller sends keyboard and media commands. Assign matching shortcuts in your apps. For example, bind F13 to microphone mute in OBS. The OLED shows the last command. It cannot read the actual mic state.
 
-[Credits](docs/credits.md) · [Licenses](LICENSE.md)
+From the full download, run `python verify.py` to check the board, parts, price arithmetic, firmware and case files offline.
+
+[Fit sheet](docs/fit-and-test.pdf) · [Build guide](docs/assembly.md) · [Design notes](docs/design.md) · [License](LICENSE.md) · [Credits](docs/credits.md)

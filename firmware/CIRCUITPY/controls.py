@@ -43,9 +43,10 @@ def validate(profiles):
 
 
 class Controls:
-    def __init__(self, profiles, emit):
+    def __init__(self, profiles, emit, macro=None):
         self.profiles = validate(profiles)
         self.emit = emit
+        self.macro = emit if macro is None else macro
         self.bank = 0
         self.locked = False
         self.title = BANKS[0]
@@ -54,14 +55,14 @@ class Controls:
     def message(self, title, now):
         title = title.upper()
         self.title = SHORT_TITLES.get(title, title)[:10] or BANKS[self.bank]
-        self.until = now + 2.7
+        self.until = now + 2700
 
     def display(self, now):
         return (self.bank, self.title if now < self.until else BANKS[self.bank])
 
     def press(self, index, now):
         row = self.profiles[self.bank][index]
-        self.emit(*report(row['send']))
+        self.macro(*report(row['send']))
         self.message(row['action'] or row['send'], now)
 
     def guard(self, now):

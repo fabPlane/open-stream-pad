@@ -13,3 +13,9 @@ hardware/*.json -text
 *.mp4 binary
 hardware/checks/cam-review/* -text
 hardware/checks/regenerated/* -text
+*.3mf binary
+*.glb binary
+*.rpt -text
+*.py text eol=lf
+*.json -text
+*.txt -text

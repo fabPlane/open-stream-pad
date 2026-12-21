@@ -1,0 +1,25 @@
+F mask openings 395 paste 244 smallest mask web 0.2200 mm
+Silk primitives 3894 touching openings 0
+B mask openings 121 paste 0 smallest mask web 0.4000 mm
+Drilled copper islands F, In1, In2, B [297, 160, 155, 244]
+Minimum copper to profile incl. six cutouts 0.5005 mm
+Minimum annular margin 0.1745 mm
+Reconstructed 68 routed nets and 10 isolated pins. All 365 contact sets and 310 barrels match.
+Offset, drill radius, X, Y -0.04 -0.04 -0.05 -0.05 minimum ring 0.1043
+Offset, drill radius, X, Y -0.04 0.04 -0.05 -0.05 minimum ring 0.0243
+Offset, drill radius, X, Y -0.04 -0.04 -0.05 0.05 minimum ring 0.1041
+Offset, drill radius, X, Y -0.04 0.04 -0.05 0.05 minimum ring 0.0241
+Offset, drill radius, X, Y -0.04 -0.04 0.05 -0.05 minimum ring 0.1043
+Offset, drill radius, X, Y -0.04 0.04 0.05 -0.05 minimum ring 0.0243
+Offset, drill radius, X, Y -0.04 -0.04 0.05 0.05 minimum ring 0.1038
+Offset, drill radius, X, Y -0.04 0.04 0.05 0.05 minimum ring 0.0238
+Offset, drill radius, X, Y 0.04 -0.04 -0.05 -0.05 minimum ring 0.1843
+Offset, drill radius, X, Y 0.04 0.04 -0.05 -0.05 minimum ring 0.1043
+Offset, drill radius, X, Y 0.04 -0.04 -0.05 0.05 minimum ring 0.1841
+Offset, drill radius, X, Y 0.04 0.04 -0.05 0.05 minimum ring 0.1041
+Offset, drill radius, X, Y 0.04 -0.04 0.05 -0.05 minimum ring 0.1843
+Offset, drill radius, X, Y 0.04 0.04 0.05 -0.05 minimum ring 0.1043
+Offset, drill radius, X, Y 0.04 -0.04 0.05 0.05 minimum ring 0.1838
+Offset, drill radius, X, Y 0.04 0.04 0.05 0.05 minimum ring 0.1038
+Pass 16 global process stress cases. Smallest simulated ring 0.0238 mm
+Geometry only. No process capability, fabrication or functional guarantee.

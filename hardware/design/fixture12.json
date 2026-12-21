@@ -1,0 +1,423 @@
+{
+  "drc": false,
+  "pinChecks": [
+    {
+      "pad": "C14.2",
+      "net": "DISPLAY5",
+      "position": {
+        "x": 46.61,
+        "y": 27.7,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C15.1",
+      "net": "VRAW",
+      "position": {
+        "x": 53.29,
+        "y": 27.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C15.2",
+      "net": "GND",
+      "position": {
+        "x": 55.21,
+        "y": 27.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C16.1",
+      "net": "VRAW",
+      "position": {
+        "x": 53.39,
+        "y": 24.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C16.2",
+      "net": "FB2",
+      "position": {
+        "x": 55.11,
+        "y": 24.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R6.1",
+      "net": "SDA",
+      "position": {
+        "x": 84.69,
+        "y": 15.1,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R6.2",
+      "net": "IO_PULL",
+      "position": {
+        "x": 86.41,
+        "y": 15.1,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R7.1",
+      "net": "SCL",
+      "position": {
+        "x": 84.69,
+        "y": 18.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R7.2",
+      "net": "IO_PULL",
+      "position": {
+        "x": 86.41,
+        "y": 18.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R8.1",
+      "net": "ARM_CTL",
+      "position": {
+        "x": 89.49,
+        "y": 6.75,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R8.2",
+      "net": "DISPLAY_EN",
+      "position": {
+        "x": 91.21,
+        "y": 6.75,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R9.1",
+      "net": "DISPLAY_EN",
+      "position": {
+        "x": 47.99,
+        "y": 7.1,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R9.2",
+      "net": "GND",
+      "position": {
+        "x": 49.71,
+        "y": 7.1,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R14.1",
+      "net": "PANEL_ON",
+      "position": {
+        "x": 89.49,
+        "y": 34.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R14.2",
+      "net": "GND",
+      "position": {
+        "x": 91.21,
+        "y": 34.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R22.1",
+      "net": "BIAS_OK",
+      "position": {
+        "x": 84.69,
+        "y": 3.6,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R22.2",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 86.41,
+        "y": 3.6,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R23.1",
+      "net": "USB5",
+      "position": {
+        "x": 89.49,
+        "y": 9.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R23.2",
+      "net": "VSENSE",
+      "position": {
+        "x": 91.21,
+        "y": 9.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R24.1",
+      "net": "VSENSE",
+      "position": {
+        "x": 84.69,
+        "y": 11.8,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R24.2",
+      "net": "GND",
+      "position": {
+        "x": 86.41,
+        "y": 11.8,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R26.1",
+      "net": "OLED_RST",
+      "position": {
+        "x": 84.69,
+        "y": 32.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R26.2",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 86.41,
+        "y": 32.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R27.1",
+      "net": "RST_DELAY",
+      "position": {
+        "x": 89.49,
+        "y": 28.6,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R27.2",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 91.21,
+        "y": 28.6,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C27.1",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 89.34,
+        "y": 19.97,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C27.2",
+      "net": "GND",
+      "position": {
+        "x": 91.06,
+        "y": 19.97,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C22.1",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 88.84,
+        "y": 25.65,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    }
+  ],
+  "mating": [
+    {
+      "ref": "R15",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 49.89,
+          "y": 22.45
+        },
+        {
+          "pad": "2",
+          "x": 51.61,
+          "y": 22.45
+        }
+      ]
+    },
+    {
+      "ref": "C5",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 51.84,
+          "y": 3.45
+        },
+        {
+          "pad": "2",
+          "x": 53.56,
+          "y": 3.45
+        }
+      ]
+    },
+    {
+      "ref": "C23",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 53.74,
+          "y": 21.7
+        },
+        {
+          "pad": "2",
+          "x": 55.46,
+          "y": 21.7
+        }
+      ]
+    },
+    {
+      "ref": "C24",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 52.24,
+          "y": 11.1
+        },
+        {
+          "pad": "2",
+          "x": 53.96,
+          "y": 11.1
+        }
+      ]
+    },
+    {
+      "ref": "C25",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 48.59,
+          "y": 13.75
+        },
+        {
+          "pad": "2",
+          "x": 50.31,
+          "y": 13.75
+        }
+      ]
+    },
+    {
+      "ref": "R25",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 39.1,
+          "y": 39.45
+        },
+        {
+          "pad": "2",
+          "x": 42.199999999999996,
+          "y": 39.45
+        }
+      ]
+    },
+    {
+      "ref": "C11",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 44.89,
+          "y": 37.3
+        },
+        {
+          "pad": "2",
+          "x": 46.61,
+          "y": 37.3
+        }
+      ]
+    },
+    {
+      "ref": "C20",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 88.84,
+          "y": 3.8
+        },
+        {
+          "pad": "2",
+          "x": 90.56,
+          "y": 3.8
+        }
+      ]
+    }
+  ]
+}

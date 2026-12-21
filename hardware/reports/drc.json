@@ -12,20 +12,94 @@
         "layers": [
           {
             "layer": "F.Cu",
-            "minWidthMm": 0.22,
+            "minWidthMm": 0.46,
             "at": [
-              41.125,
-              37.5
+              42.25,
+              27.625
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
           },
           {
             "layer": "B.Cu",
+            "minWidthMm": 0.46,
+            "at": [
+              42.75,
+              28.125
+            ],
+            "thicknessMm": null,
+            "fullCurrentWidthMm": null
+          }
+        ],
+        "zones": 0,
+        "signalWidthWarning": null
+      },
+      {
+        "net": "DISPLAY5",
+        "amps": 0.09,
+        "layers": [
+          {
+            "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              41.125,
-              30.875
+              49.75,
+              20.5
+            ],
+            "thicknessMm": null,
+            "fullCurrentWidthMm": null
+          },
+          {
+            "layer": "B.Cu",
+            "minWidthMm": 0.46,
+            "at": [
+              43,
+              34.125
+            ],
+            "thicknessMm": null,
+            "fullCurrentWidthMm": null
+          }
+        ],
+        "zones": 0,
+        "signalWidthWarning": null
+      },
+      {
+        "net": "IO_PULL",
+        "amps": 0.01,
+        "layers": [
+          {
+            "layer": "F.Cu",
+            "minWidthMm": 0.22,
+            "at": [
+              91.375,
+              15.625
+            ],
+            "thicknessMm": null,
+            "fullCurrentWidthMm": null
+          }
+        ],
+        "zones": 0,
+        "signalWidthWarning": null
+      },
+      {
+        "net": "KEY_3V",
+        "amps": 0.04,
+        "layers": [
+          {
+            "layer": "F.Cu",
+            "minWidthMm": 0.22,
+            "at": [
+              16.375,
+              13.5
+            ],
+            "thicknessMm": null,
+            "fullCurrentWidthMm": null
+          },
+          {
+            "layer": "B.Cu",
+            "minWidthMm": 0.25,
+            "at": [
+              39.625,
+              32.5
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -42,18 +116,18 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              88.75,
-              3.625
+              88.875,
+              25.125
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
           },
           {
             "layer": "B.Cu",
-            "minWidthMm": 0.22,
+            "minWidthMm": 0.25,
             "at": [
-              94.125,
-              19.75
+              74,
+              33.125
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -64,14 +138,14 @@
       },
       {
         "net": "USB5",
-        "amps": 0.1,
+        "amps": 0.15,
         "layers": [
           {
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              47.625,
-              26.75
+              49.875,
+              8.625
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -80,8 +154,18 @@
             "layer": "B.Cu",
             "minWidthMm": 0.22,
             "at": [
-              47.5,
-              31.875
+              34.75,
+              19.875
+            ],
+            "thicknessMm": null,
+            "fullCurrentWidthMm": null
+          },
+          {
+            "layer": "In2.Cu",
+            "minWidthMm": 0.46,
+            "at": [
+              83.25,
+              6.375
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -98,18 +182,8 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              44.875,
-              12
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          },
-          {
-            "layer": "B.Cu",
-            "minWidthMm": 0.22,
-            "at": [
-              7.625,
-              15.625
+              21.25,
+              33.375
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -124,20 +198,20 @@
         "layers": [
           {
             "layer": "F.Cu",
-            "minWidthMm": 0.22,
+            "minWidthMm": 0.25,
             "at": [
-              56,
-              21.125
+              59.875,
+              21.75
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
           },
           {
             "layer": "B.Cu",
-            "minWidthMm": 0.22,
+            "minWidthMm": 0.25,
             "at": [
-              51.5,
-              41.25
+              85.625,
+              30
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -152,10 +226,10 @@
         "layers": [
           {
             "layer": "F.Cu",
-            "minWidthMm": 0.22,
+            "minWidthMm": 0.3,
             "at": [
-              19.625,
-              37.75
+              32.625,
+              35.125
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -164,8 +238,18 @@
             "layer": "B.Cu",
             "minWidthMm": 0.22,
             "at": [
-              44.75,
-              33.375
+              32.625,
+              19.125
+            ],
+            "thicknessMm": null,
+            "fullCurrentWidthMm": null
+          },
+          {
+            "layer": "In2.Cu",
+            "minWidthMm": 0.46,
+            "at": [
+              27.375,
+              30.25
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -182,18 +266,8 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              51.125,
-              27.5
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          },
-          {
-            "layer": "B.Cu",
-            "minWidthMm": 0.22,
-            "at": [
-              53.375,
-              29
+              52.5,
+              17.25
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -212,7 +286,7 @@
         "limitMm": 5,
         "nearest": {
           "ref": "C20",
-          "mm": 3.8967935536797462
+          "mm": 3.810852922903223
         }
       },
       {
@@ -227,6 +301,61 @@
         }
       },
       {
+        "pin": "U10.6",
+        "pinName": "VOUT",
+        "rail": "DISPLAY5",
+        "kind": "supply",
+        "limitMm": 5,
+        "nearest": {
+          "ref": "C33",
+          "mm": 3.320557182160851
+        }
+      },
+      {
+        "pin": "U8.6",
+        "pinName": "VDD",
+        "rail": "OLED_LOGIC",
+        "kind": "supply",
+        "limitMm": 5,
+        "nearest": {
+          "ref": "C22",
+          "mm": 3.1177074910902154
+        }
+      },
+      {
+        "pin": "U11.6",
+        "pinName": "VOUT",
+        "rail": "IO_PULL",
+        "kind": "supply",
+        "limitMm": 5,
+        "nearest": {
+          "ref": "C34",
+          "mm": 3.081574272997487
+        }
+      },
+      {
+        "pin": "U9.6",
+        "pinName": "VOUT",
+        "rail": "VBAT",
+        "kind": "supply",
+        "limitMm": 5,
+        "nearest": {
+          "ref": "C32",
+          "mm": 3.0186255150316357
+        }
+      },
+      {
+        "pin": "U11.1",
+        "pinName": "VIN",
+        "rail": "OLED_LOGIC",
+        "kind": "bulk",
+        "limitMm": 8,
+        "nearest": {
+          "ref": "C27",
+          "mm": 4.54136543343519
+        }
+      },
+      {
         "pin": "U7.5",
         "pinName": "VCC",
         "rail": "OLED_LOGIC",
@@ -234,7 +363,7 @@
         "limitMm": 5,
         "nearest": {
           "ref": "C21",
-          "mm": 2.799999999999997
+          "mm": 2.7312268305653418
         }
       },
       {
@@ -249,25 +378,58 @@
         }
       },
       {
+        "pin": "U9.1",
+        "pinName": "VIN",
+        "rail": "VRAW",
+        "kind": "bulk",
+        "limitMm": 8,
+        "nearest": {
+          "ref": "C25",
+          "mm": 3.998512223315069
+        }
+      },
+      {
         "pin": "U1.14",
         "pinName": "VBUS",
         "rail": "USB5",
         "kind": "bulk",
         "limitMm": 8,
         "nearest": {
-          "ref": "C5",
-          "mm": 3.730053618917566
+          "ref": "C31",
+          "mm": 3.753571632458881
         }
       },
       {
-        "pin": "U4.5",
-        "pinName": "OUT",
-        "rail": "OLED_LOGIC",
+        "pin": "U12.1",
+        "pinName": "VIN",
+        "rail": "V3V3",
+        "kind": "bulk",
+        "limitMm": 8,
+        "nearest": {
+          "ref": "C28",
+          "mm": 3.7220424500534675
+        }
+      },
+      {
+        "pin": "U12.6",
+        "pinName": "VOUT",
+        "rail": "KEY_3V",
         "kind": "supply",
         "limitMm": 5,
         "nearest": {
-          "ref": "C12",
-          "mm": 2.25055548698538
+          "ref": "C29",
+          "mm": 2.2900000000000205
+        }
+      },
+      {
+        "pin": "U3.24",
+        "pinName": "VCC",
+        "rail": "KEY_3V",
+        "kind": "supply",
+        "limitMm": 5,
+        "nearest": {
+          "ref": "C10",
+          "mm": 2.1013626531372402
         }
       },
       {
@@ -278,18 +440,29 @@
         "limitMm": 5,
         "nearest": {
           "ref": "C15",
-          "mm": 2.25055548698538
+          "mm": 1.9906280415989341
         }
       },
       {
-        "pin": "U3.24",
-        "pinName": "VCC",
-        "rail": "V3V3",
+        "pin": "U4.5",
+        "pinName": "OUT",
+        "rail": "OLED_LOGIC",
         "kind": "supply",
         "limitMm": 5,
         "nearest": {
-          "ref": "C10",
-          "mm": 2.1013626531372402
+          "ref": "C12",
+          "mm": 1.990628041598934
+        }
+      },
+      {
+        "pin": "U10.1",
+        "pinName": "VIN",
+        "rail": "USB5",
+        "kind": "bulk",
+        "limitMm": 8,
+        "nearest": {
+          "ref": "C5",
+          "mm": 3.103159680068043
         }
       },
       {
@@ -300,18 +473,18 @@
         "limitMm": 8,
         "nearest": {
           "ref": "C11",
-          "mm": 2.2638462845343543
+          "mm": 2.1048990474604747
         }
       },
       {
         "pin": "U5.1",
         "pinName": "VIN",
-        "rail": "USB5",
+        "rail": "DISPLAY5",
         "kind": "bulk",
         "limitMm": 8,
         "nearest": {
           "ref": "C14",
-          "mm": 2.2638462845343543
+          "mm": 2.1048990474604747
         }
       }
     ]
@@ -319,39 +492,63 @@
   "cam": {
     "scope": "GEOS planar CAM geometry (curved regions, macros, arcs, clear polarity, routed slots). Gerber XY mm (Y up). Checks connectivity, annular rings, hole-to-copper, hole-to-hole, SMD pad-to-pad, copper spacing, track width, and outer-pair reference planes.",
     "samples": 0,
-    "probes": 395,
+    "probes": 456,
     "missingCount": 0,
     "missing": [],
     "opens": [],
     "shorts": [],
-    "holes": 261,
+    "holes": 340,
     "gaps": [
       {
         "rule": "viaOuter",
         "limitMm": 0.2,
-        "minimumMm": 0.425499999999996,
+        "minimumMm": 0.4056513048276667,
         "below": 0,
         "xy": [
-          15.125,
-          -31.625
+          53.5,
+          -4.625
         ],
         "layer": 1,
-        "other": "GND"
+        "other": "DISPLAY5"
+      },
+      {
+        "rule": "viaInner",
+        "limitMm": 0.2,
+        "minimumMm": 0.4221067811865458,
+        "below": 0,
+        "xy": [
+          24.5,
+          -33
+        ],
+        "layer": 3,
+        "other": "BANK2_R"
       },
       {
         "rule": "componentOuter",
         "limitMm": 0.28,
-        "minimumMm": 0.5504998229685751,
+        "minimumMm": 0.5500000000000007,
         "below": 0,
         "xy": [
           27.1,
           -22.1
         ],
-        "layer": 1,
+        "layer": 4,
+        "other": "USB5"
+      },
+      {
+        "rule": "componentInner",
+        "limitMm": 0.3,
+        "minimumMm": 0.5504998229685751,
+        "below": 0,
+        "xy": [
+          27.1,
+          -15.9
+        ],
+        "layer": 2,
         "other": "GND"
       },
       {
-        "rule": "npthOuter",
+        "rule": "npthInner",
         "limitMm": 0.2,
         "minimumMm": 0.25049996989875606,
         "below": 0,
@@ -359,19 +556,31 @@
           93,
           -88.5
         ],
-        "layer": 1,
+        "layer": 2,
         "other": "GND"
+      },
+      {
+        "rule": "npthOuter",
+        "limitMm": 0.2,
+        "minimumMm": 0.3400000000000034,
+        "below": 0,
+        "xy": [
+          70,
+          -46.5
+        ],
+        "layer": 1,
+        "other": "KEY02"
       }
     ],
     "holeGaps": [
       {
         "rule": "viaToVia",
         "limitMm": 0.2,
-        "minimumMm": 0.6499999999999986,
+        "minimumMm": 0.6020127783867978,
         "below": 0,
         "xy": [
-          81.125,
-          -23.875
+          89.8125,
+          -33.3125
         ],
         "holes": [
           "via 0.35",
@@ -381,15 +590,15 @@
       {
         "rule": "padHoleInvolved",
         "limitMm": 0.45,
-        "minimumMm": 0.9623663376104664,
+        "minimumMm": 0.5305010737986464,
         "below": 0,
         "xy": [
-          75.5,
-          -69.0625
+          93.0625,
+          -45.6875
         ],
         "holes": [
           "via 0.35",
-          "component 1.20"
+          "npth 1.85"
         ]
       }
     ],
@@ -399,29 +608,59 @@
       "minimumMm": 0.21999999999999176,
       "below": 0,
       "xy": [
-        93.6,
-        -32.7
+        20.1,
+        -32.349999999999994
       ],
       "layer": 1,
       "between": [
-        "U3.4",
-        "U3.5"
+        "U2.5",
+        "U2.6"
       ]
     },
     "copperSpacing": [
       {
         "rule": "copperSpacing",
-        "limitMm": 0.127,
+        "limitMm": 0.09,
         "minimumMm": 0.21999999999999176,
         "below": 0,
         "xy": [
-          93.6,
-          -32.7
+          20.099999999999998,
+          -32.349999999999994
         ],
         "layer": 1,
         "between": [
-          "BANK3",
+          "RGB_SDA",
+          "GND"
+        ]
+      },
+      {
+        "rule": "copperSpacing",
+        "limitMm": 0.09,
+        "minimumMm": 0.2471067811865424,
+        "below": 0,
+        "xy": [
+          92.4375,
+          -33.3125
+        ],
+        "layer": 3,
+        "between": [
+          "KEY02",
           "KEY01"
+        ]
+      },
+      {
+        "rule": "copperSpacing",
+        "limitMm": 0.09,
+        "minimumMm": 0.23210678118654218,
+        "below": 0,
+        "xy": [
+          85.8125,
+          -30.6875
+        ],
+        "layer": 4,
+        "between": [
+          "GND",
+          "VBAT"
         ]
       }
     ],
@@ -429,25 +668,25 @@
       {
         "rule": "viaRing",
         "limitMm": 0.05,
-        "minimumMm": 0.17478920483589258,
+        "minimumMm": 0.17434209809996423,
         "below": 0,
         "xy": [
-          82,
-          -89.75
+          85.049,
+          -9.81
         ],
-        "layer": 2,
+        "layer": 1,
         "holeDiameterMm": 0.35
       },
       {
         "rule": "componentRing",
-        "limitMm": 0.18,
+        "limitMm": 0.15,
         "minimumMm": 0.2996386368615446,
         "below": 0,
         "xy": [
           27.1,
           -22.1
         ],
-        "layer": 1,
+        "layer": 2,
         "holeDiameterMm": 0.8
       }
     ],
@@ -455,45 +694,418 @@
     "tracksBelowLimit": 0,
     "referenceExceptions": [],
     "inputs": {
-      "checks/cam-review/board-NPTH.drl": "7b7bd8f6101acfbd421953cbf20c814d151c1318ac12b9921ffb5db2a131214d",
-      "checks/cam-review/board-F_Cu.gtl": "88ffe2302b2938948a5818fe95cda7e66320cc112edd83ff38889b8101a08bf1",
-      "checks/cam-review/board-B_Cu.gbl": "954214b126fd7cf8196e7545ff5c5bd9987522db17d66d328f6d1151e26f9f85",
-      "checks/cam-review/board-PTH.drl": "50c2fb333818d13fd41edbed066b8ed3879a0729a846a7e9b7a1e381c8207a9f"
+      "checks/cam-review/board-NPTH.drl": "544f85eaa6a742c2e4c0008ed3be2ea2d1617be6d8b6ace22c0340976cff9a22",
+      "checks/cam-review/board-F_Cu.gtl": "813882f6d8e7bf41b5aeecd65b26ce1567b6e741aa0b73a42b6252ab76a1f705",
+      "checks/cam-review/board-B_Cu.gbl": "b45c2d80c656ecd8a18c9fbdc936bdd6072b42d7626eb4efc16ae3114e496057",
+      "checks/cam-review/board-In1_Cu.g1": "381a1b7456bb282e56e9cc34d93f23c90559c462a52b826503b15356e52ef0b1",
+      "checks/cam-review/board-In2_Cu.g2": "78133b40720e8a1218596d51b0909da8b40683824f7392cac4da0faddc99ffb9",
+      "checks/cam-review/board-PTH.drl": "a201f3afabd4a3abf18a225ffd6c09c6872158ebd99ea18c05e3a36ebdef3dd2"
     }
+  },
+  "lint": {
+    "count": 0,
+    "findings": [],
+    "fanout": [
+      {
+        "ref": "U9",
+        "pin": "1",
+        "from": {
+          "x": 52.15,
+          "y": 17.3
+        },
+        "to": {
+          "x": 52.15,
+          "y": 16.8
+        }
+      },
+      {
+        "ref": "U9",
+        "pin": "2",
+        "from": {
+          "x": 52.15,
+          "y": 18.25
+        },
+        "to": {
+          "x": 51.4,
+          "y": 18.25
+        }
+      },
+      {
+        "ref": "U9",
+        "pin": "3",
+        "from": {
+          "x": 52.15,
+          "y": 19.2
+        },
+        "to": {
+          "x": 52.15,
+          "y": 19.7
+        }
+      },
+      {
+        "ref": "U9",
+        "pin": "4",
+        "from": {
+          "x": 54.75,
+          "y": 19.2
+        },
+        "to": {
+          "x": 54.75,
+          "y": 19.7
+        }
+      },
+      {
+        "ref": "U9",
+        "pin": "5",
+        "from": {
+          "x": 54.75,
+          "y": 18.25
+        },
+        "to": {
+          "x": 55.5,
+          "y": 18.25
+        }
+      },
+      {
+        "ref": "U9",
+        "pin": "6",
+        "from": {
+          "x": 54.75,
+          "y": 17.3
+        },
+        "to": {
+          "x": 54.75,
+          "y": 16.8
+        }
+      },
+      {
+        "ref": "U11",
+        "pin": "1",
+        "from": {
+          "x": 88.9,
+          "y": 15.45
+        },
+        "to": {
+          "x": 88.9,
+          "y": 14.95
+        }
+      },
+      {
+        "ref": "U11",
+        "pin": "2",
+        "from": {
+          "x": 88.9,
+          "y": 16.4
+        },
+        "to": {
+          "x": 88.15,
+          "y": 16.4
+        }
+      },
+      {
+        "ref": "U11",
+        "pin": "3",
+        "from": {
+          "x": 88.9,
+          "y": 17.35
+        },
+        "to": {
+          "x": 88.9,
+          "y": 17.85
+        }
+      },
+      {
+        "ref": "U11",
+        "pin": "4",
+        "from": {
+          "x": 91.5,
+          "y": 17.35
+        },
+        "to": {
+          "x": 91.5,
+          "y": 17.85
+        }
+      },
+      {
+        "ref": "U11",
+        "pin": "5",
+        "from": {
+          "x": 91.5,
+          "y": 16.4
+        },
+        "to": {
+          "x": 92.25,
+          "y": 16.4
+        }
+      },
+      {
+        "ref": "U11",
+        "pin": "6",
+        "from": {
+          "x": 91.5,
+          "y": 15.45
+        },
+        "to": {
+          "x": 91.5,
+          "y": 14.95
+        }
+      },
+      {
+        "ref": "U7",
+        "pin": "1",
+        "from": {
+          "x": 84.25,
+          "y": 22.55
+        },
+        "to": {
+          "x": 84.25,
+          "y": 22.05
+        }
+      },
+      {
+        "ref": "U7",
+        "pin": "2",
+        "from": {
+          "x": 84.25,
+          "y": 23.5
+        },
+        "to": {
+          "x": 83.5,
+          "y": 23.5
+        }
+      },
+      {
+        "ref": "U7",
+        "pin": "3",
+        "from": {
+          "x": 84.25,
+          "y": 24.45
+        },
+        "to": {
+          "x": 84.25,
+          "y": 24.95
+        }
+      },
+      {
+        "ref": "U7",
+        "pin": "4",
+        "from": {
+          "x": 86.85,
+          "y": 24.45
+        },
+        "to": {
+          "x": 86.85,
+          "y": 24.95
+        }
+      },
+      {
+        "ref": "U7",
+        "pin": "5",
+        "from": {
+          "x": 86.85,
+          "y": 23.5
+        },
+        "to": {
+          "x": 87.6,
+          "y": 23.5
+        }
+      },
+      {
+        "ref": "U7",
+        "pin": "6",
+        "from": {
+          "x": 86.85,
+          "y": 22.55
+        },
+        "to": {
+          "x": 86.85,
+          "y": 22.05
+        }
+      },
+      {
+        "ref": "U6",
+        "pin": "1",
+        "from": {
+          "x": 84.25,
+          "y": 7.05
+        },
+        "to": {
+          "x": 84.25,
+          "y": 6.55
+        }
+      },
+      {
+        "ref": "U6",
+        "pin": "2",
+        "from": {
+          "x": 84.25,
+          "y": 8
+        },
+        "to": {
+          "x": 83.5,
+          "y": 8
+        }
+      },
+      {
+        "ref": "U6",
+        "pin": "3",
+        "from": {
+          "x": 84.25,
+          "y": 8.95
+        },
+        "to": {
+          "x": 84.25,
+          "y": 9.45
+        }
+      },
+      {
+        "ref": "U6",
+        "pin": "4",
+        "from": {
+          "x": 86.85,
+          "y": 8.95
+        },
+        "to": {
+          "x": 86.85,
+          "y": 9.45
+        }
+      },
+      {
+        "ref": "U6",
+        "pin": "5",
+        "from": {
+          "x": 86.85,
+          "y": 8
+        },
+        "to": {
+          "x": 87.6,
+          "y": 8
+        }
+      },
+      {
+        "ref": "U6",
+        "pin": "6",
+        "from": {
+          "x": 86.85,
+          "y": 7.05
+        },
+        "to": {
+          "x": 86.85,
+          "y": 6.55
+        }
+      },
+      {
+        "ref": "U2",
+        "pin": "1",
+        "from": {
+          "x": 20.1,
+          "y": 29.425
+        },
+        "to": {
+          "x": 20.1,
+          "y": 29.01
+        }
+      },
+      {
+        "ref": "U2",
+        "pin": "2",
+        "from": {
+          "x": 20.1,
+          "y": 30.075
+        },
+        "to": {
+          "x": 19.150000000000002,
+          "y": 30.075
+        }
+      },
+      {
+        "ref": "U2",
+        "pin": "3",
+        "from": {
+          "x": 20.1,
+          "y": 30.725
+        },
+        "to": {
+          "x": 19.150000000000002,
+          "y": 30.725
+        }
+      },
+      {
+        "ref": "U2",
+        "pin": "4",
+        "from": {
+          "x": 20.1,
+          "y": 31.375
+        },
+        "to": {
+          "x": 19.150000000000002,
+          "y": 31.375
+        }
+      },
+      {
+        "ref": "U2",
+        "pin": "5",
+        "from": {
+          "x": 20.1,
+          "y": 32.025
+        },
+        "to": {
+          "x": 19.150000000000002,
+          "y": 32.025
+        }
+      },
+      {
+        "ref": "U2",
+        "pin": "6",
+        "from": {
+          "x": 20.1,
+          "y": 32.675
+        },
+        "to": {
+          "x": 19.150000000000002,
+          "y": 32.675
+        }
+      }
+    ],
+    "placement": {
+      "hpwlMm": 3345.2000000000007,
+      "metric": "Sum of net bounding-box half perimeters, lower is shorter"
+    },
+    "scope": "Advisory straight segments and pad boxes. Zone contacts, arc continuity, via spans and planes unverified. Escape candidates are independent and unrouted."
   },
   "drillScreen": {
     "status": "within_limits",
     "scope": "Nominal via drills by type. Rings and gaps cover centered round and oval/slotted through drills and simple lands. This drill screen excludes copper clearances, return paths and exported CAM.",
-    "layers": 2,
-    "profile": "jlcpcb-2layer-1oz",
+    "layers": 4,
+    "profile": "jlcpcb-multilayer-1oz",
     "limits": {
       "source": "https://jlcpcb.com/capabilities/pcb-capabilities (2026-12-17)",
-      "platedRingMm": 0.18,
+      "platedRingMm": 0.15,
       "viaRingMm": 0.05,
       "platedSlotWidthMm": 0.35,
       "padHoleGapMm": 0.45,
       "viaHoleGapMm": 0.2
     },
-    "holes": 261,
+    "holes": 340,
     "failedRules": [],
     "results": [
       {
         "rule": "platedRingMm",
         "count": 91,
         "minimumMm": 0.29999999999999993,
-        "limitMm": 0.18,
+        "limitMm": 0.15,
         "belowLimit": 0,
         "worst": [
           {
-            "id": "SW16.L1",
-            "x": 12.9,
+            "id": "SW18.L1",
+            "x": 44.9,
             "y": 22.1,
             "a": [
-              12.9,
+              44.9,
               22.1
             ],
             "b": [
-              12.9,
+              44.9,
               22.1
             ],
             "radius": 0.4,
@@ -505,46 +1117,46 @@
       {
         "rule": "platedSlotWidthMm",
         "count": 2,
-        "minimumMm": 1.6,
+        "minimumMm": 1.8,
         "limitMm": 0.35,
         "belowLimit": 0,
         "worst": [
           {
             "id": "ENC1.L",
-            "x": 117.75,
+            "x": 118.5,
             "y": 20,
             "a": [
-              117.75,
-              19.25
+              118.5,
+              18.85
             ],
             "b": [
-              117.75,
-              20.75
+              118.5,
+              21.15
             ],
-            "radius": 0.8,
-            "halfX": 0.8,
+            "radius": 0.9,
+            "halfX": 0.9,
             "via": false
           }
         ]
       },
       {
         "rule": "viaDrillMm",
-        "count": 140,
+        "count": 219,
         "minimumMm": 0.35,
         "limitMm": null,
         "belowLimit": null,
         "worst": [
           {
-            "id": "0f0891d6-80e2-4bcb-8638-af1ef2448a52",
-            "x": 47.625,
-            "y": 26.75,
+            "id": "02a586b9-8ac0-49a5-be52-c44c333453d4",
+            "x": 85.0488,
+            "y": 9.8104,
             "a": [
-              47.625,
-              26.75
+              85.0488,
+              9.8104
             ],
             "b": [
-              47.625,
-              26.75
+              85.0488,
+              9.8104
             ],
             "radius": 0.175,
             "halfX": 0.175,
@@ -554,22 +1166,22 @@
       },
       {
         "rule": "viaRingMm",
-        "count": 140,
+        "count": 219,
         "minimumMm": 0.175,
         "limitMm": 0.05,
         "belowLimit": 0,
         "worst": [
           {
-            "id": "0f0891d6-80e2-4bcb-8638-af1ef2448a52",
-            "x": 47.625,
-            "y": 26.75,
+            "id": "02a586b9-8ac0-49a5-be52-c44c333453d4",
+            "x": 85.0488,
+            "y": 9.8104,
             "a": [
-              47.625,
-              26.75
+              85.0488,
+              9.8104
             ],
             "b": [
-              47.625,
-              26.75
+              85.0488,
+              9.8104
             ],
             "radius": 0.175,
             "halfX": 0.175,
@@ -579,79 +1191,79 @@
       },
       {
         "rule": "padHoleGapMm",
-        "count": 1009,
-        "minimumMm": 0.9615554986812255,
+        "count": 1340,
+        "minimumMm": 0.5298006013006622,
         "limitMm": 0.45,
         "belowLimit": 0,
         "worst": [
           {
-            "id": "f1fee553-40cd-4f43-84e2-779d018b0309",
-            "x": 74.75,
-            "y": 68.625,
+            "id": "SW4.NPTH",
+            "x": 93,
+            "y": 46.5,
             "a": [
-              74.75,
-              68.625
+              93,
+              46.5
             ],
             "b": [
-              74.75,
-              68.625
+              93,
+              46.5
+            ],
+            "radius": 0.925,
+            "halfX": 0.925,
+            "via": false
+          },
+          {
+            "id": "c7804fb5-8472-41fb-9884-49bb40117da3",
+            "x": 93.125,
+            "y": 44.875,
+            "a": [
+              93.125,
+              44.875
+            ],
+            "b": [
+              93.125,
+              44.875
             ],
             "radius": 0.175,
             "halfX": 0.175,
             "via": true
-          },
-          {
-            "id": "SW8.3",
-            "x": 76.25,
-            "y": 69.5,
-            "a": [
-              76.25,
-              69.5
-            ],
-            "b": [
-              76.25,
-              69.5
-            ],
-            "radius": 0.6,
-            "halfX": 0.6,
-            "via": false
           }
         ]
       },
       {
         "rule": "viaHoleGapMm",
-        "count": 478,
-        "minimumMm": 0.6499999999999999,
+        "count": 1049,
+        "minimumMm": 0.6019716382329885,
         "limitMm": 0.2,
         "belowLimit": 0,
         "worst": [
           {
-            "id": "01a30c96-1e0f-49d6-94da-f36541434fb1",
-            "x": 31.875,
-            "y": 33.5,
+            "id": "fd41ec8e-2da5-4c2b-a8d1-7d5ba25acffd",
+            "x": 33.875,
+            "y": 19.5,
             "a": [
-              31.875,
-              33.5
+              33.875,
+              19.5
             ],
             "b": [
-              31.875,
-              33.5
+              33.875,
+              19.5
             ],
             "radius": 0.175,
             "halfX": 0.175,
             "via": true
           },
           {
-            "id": "f967291a-62f5-4c50-859e-f03b3e7578bb",
-            "x": 31.875,
-            "y": 34.5,
+            "id": "c0a4dcc0-9a64-4a3a-862c-8a76f9fbdb88",
+            "x": 34.75,
+            "y": 19.875,
             "a": [
-              31.875,
-              34.5
+              34.75,
+              19.875
             ],
             "b": [
-              31.875,
-              34.5
+              34.75,
+              19.875
             ],
             "radius": 0.175,
             "halfX": 0.175,
@@ -669,7 +1281,7 @@
     "skippedExamples": []
   },
   "projectDependencies": {
-    "revision": "79ef661758aa03848e7a0afc1b75ad20b0f046bcb373f9b368df267ba0af423a",
+    "revision": "d593059541487d07340f7e7cc57082f462d618782ea417533348afa01aad118b",
     "files": [
       {
         "path": "board.kicad_dru",
@@ -677,15 +1289,15 @@
       },
       {
         "path": "board.kicad_pro",
-        "sha256": "a3497fc935cf5237408f6cd6a2949056f7e6b214962b7b3856baeb466b2cef50"
+        "sha256": "9a5df50a60a01d914257db6e001f2b22ae84d2c36e10c45fe21f2554d96397d7"
       },
       {
         "path": "board.kicad_sch",
-        "sha256": "cc9d8c38f1d9e7dfc2541472daa400b2e4a364beecd5f27c3df03b3f5c611fcd"
+        "sha256": "70274e085ceb148a3308240cc2ecc85df33fe31b09930f41c2e3aa3f9d61b77b"
       },
       {
         "path": "circuit.netlist.json",
-        "sha256": "c9be6b3c049645c38879eb66a6f464e108cb117d5f36982d09930f4b80356152"
+        "sha256": "bc2053926565ff8bdb602a80c34a266115a9d5a8db0406e809c17cb35cdfe311"
       },
       {
         "path": "fp-lib-table",
@@ -693,75 +1305,75 @@
       },
       {
         "path": "One.kicad_sym",
-        "sha256": "36840e94c17c356056cb71d23d06752433382c89699fc7aa0dce79d96ceab40f"
+        "sha256": "e12dadb9195bb83fdbe93638b95346341dfe1ebafd8c84ea9a49da1a9af8f335"
       },
       {
         "path": "One.pretty/Al_6x5.kicad_mod",
-        "sha256": "e4c2e2e2cf8da9688a27a371545e74669598378667d678b79a94708678c2edfe"
+        "sha256": "bf82fa09acb1006184c6beda88a86ae8dee2ed0c18ea4d605ff9fccc8c1a014c"
       },
       {
         "path": "One.pretty/AND_DBV.kicad_mod",
-        "sha256": "cf3a2ee9809b8c2fc08b293168263e36cca6270d4f567a42d84fecf22d61ef74"
+        "sha256": "38bd7c7ff91f88c6c3d03124d181c7a9b111ba9dc1d51fc657a3ef271bce4e81"
       },
       {
         "path": "One.pretty/B3F_4055.kicad_mod",
-        "sha256": "2f5c9f4227f6dd17d1df1bc8876565b53964edecbbf9bad7767b9b49c1174049"
+        "sha256": "788ea98b8a6559120c2a9c56acec2a87d746b59533ff05976961a4c9eda20b75"
       },
       {
         "path": "One.pretty/Cap_0603.kicad_mod",
-        "sha256": "c47cf49450839cba7398f0da505b1ad4f83471fc8ee516cff2da10c2fad51a9d"
+        "sha256": "21bb038bda24757d2aee23df48dca8c5c5f968dfbc9c4fee225b0bc45a176c6e"
       },
       {
         "path": "One.pretty/Cap0805.kicad_mod",
-        "sha256": "7a081a50ae8dfdf4538e2cd6c75e5d022c15f9282adf18d89a20ecae09b2f154"
+        "sha256": "d3a01e25e7bfcd59259704c22808c423374672664f611eba23545bbee72452c2"
       },
       {
         "path": "One.pretty/EC11N.kicad_mod",
-        "sha256": "9b0b108ea91563830105835a71fd45ccf5efff1ad63b515533b6c3a318ad301c"
+        "sha256": "8cd946ee200ca7fd34d0b1d29cd3232b09151fadc759b1ef3a3e4874649c0044"
       },
       {
         "path": "One.pretty/PW0024A.kicad_mod",
-        "sha256": "743de94b467ee56ded21b404111455458b8d9fcb57c5679087926ae25c151a4e"
+        "sha256": "15f0287510d819195eed0bdec25d0951d5ef5e95acc4bd5c2381addd0defd3d4"
       },
       {
         "path": "One.pretty/Res_0603.kicad_mod",
-        "sha256": "8f5ede7ba4c129a55a075c2750c7bb271ed625ed48edaba6738c91b7f41476b7"
+        "sha256": "36af32b5630eec0e9c7a8027c254e02e03d4960b5bbe8bbed831c4ea3becf793"
       },
       {
         "path": "One.pretty/Res_1206.kicad_mod",
-        "sha256": "fe6634ff6b71833ab4d496853919b6fffd4f0bcb97131d194ab053f9ab43c78a"
+        "sha256": "c7e3f199b8f8f223ca0fc7769c3b888006a244c5a18591b9ed2734b10d0ae533"
       },
       {
         "path": "One.pretty/SOD123.kicad_mod",
-        "sha256": "92f1eb2f090301c96a0a194a35b51144a2049880a579f9e69da12fc5dceab8ef"
+        "sha256": "71c05897343c65cd74c85c351f579a711cd271017dd73b4a0bf6a1df5c082435"
       },
       {
         "path": "One.pretty/SOT23_5.kicad_mod",
-        "sha256": "7aaa77296bea005b7a58188c6be677be4e336efab56fa4554c452fd39a92a3be"
-      },
-      {
-        "path": "One.pretty/SOT23.kicad_mod",
-        "sha256": "4762d23bad9fed0b7e15dcc534210cfab3d21300b5fb7c296668a0a9d85ab7f8"
+        "sha256": "c4e93ce0fd4a5ab018124d64fb42a2a3dd8167e1db984683d272b047662adff5"
       },
       {
         "path": "One.pretty/TCA9555PW.kicad_mod",
-        "sha256": "2bcfa69c7f2c759e65ce91e062095ffe6ddc8da116380ac289523be2925eb56e"
+        "sha256": "28a065be5556c80e5a9daf73065c86e6d77fd44e815b461a2dc81b0ec545a34a"
+      },
+      {
+        "path": "One.pretty/TPS22917_DBV.kicad_mod",
+        "sha256": "415a1b6e654e318f4c61ede19540289b9e4321e70a50ce10b5012c5197c0d48d"
       },
       {
         "path": "One.pretty/TPS3808_DBV.kicad_mod",
-        "sha256": "f85d1f546130662f25c1370d3035732a0762d160b8dc60d61192f09191242f96"
+        "sha256": "cc9dd04d653f2778cbb2fc8e1ceed61db38f3a5fa41288c4507a5d0ff1a8306b"
       },
       {
         "path": "One.pretty/TSL06151_RGB.kicad_mod",
-        "sha256": "c2918681ea3519bbac1f5f3668ee2f6bd208a7749e13142f5f2d5109ac87033e"
+        "sha256": "89617d4c323932911a3c8dd6d41ff451dcb1ca9e3ecfd7092cafb770bc619e19"
       },
       {
         "path": "One.pretty/X096_H30.kicad_mod",
-        "sha256": "1e7cd9cf7c5dd0f1d51129f2775fa4836a176b0166842e6ded76e82d33b12aed"
+        "sha256": "f6ac3d6094364df5bc127458bb19b1fb30c806a92baf4fe5573de0a06feb34cb"
       },
       {
         "path": "One.pretty/XIAO_NRF52840.kicad_mod",
-        "sha256": "16e0e3a1a64c9ec6ab27545e4bbb09c47c93c3036899eca77a6aae710ed4e202"
+        "sha256": "8d23923325b4b6fa0bcfc52eaa2e4883e5c347347ae96863c6a8fa28c3f11bea"
       },
       {
         "path": "sym-lib-table",
@@ -773,7 +1385,7 @@
   },
   "schematicHierarchy": {
     "scope": "complete saved hierarchy",
-    "aggregateRevision": "e79fb2d4f59bf532cb44834bc0abf355911dad81a42cd62c56acd574ef7dec46",
+    "aggregateRevision": "525f93c926637f9bbe2516d69952a8123793de8a3d07cc863eb565c99ade7d73",
     "referencedSheetCount": 1,
     "complete": true,
     "source": {
@@ -850,10 +1462,10 @@
         {
           "target": {
             "pad": "L",
-            "x": 117.75,
+            "x": 118.5,
             "y": 20
           },
-          "x": 117.75,
+          "x": 118.5,
           "y": 20,
           "axisDeg": 90,
           "errorMm": 0,
@@ -862,10 +1474,10 @@
         {
           "target": {
             "pad": "R",
-            "x": 130.25,
+            "x": 129.5,
             "y": 20
           },
-          "x": 130.25,
+          "x": 129.5,
           "y": 20,
           "axisDeg": 90,
           "errorMm": 0,
@@ -1160,6 +1772,1142 @@
           "status": "match"
         }
       ]
+    },
+    {
+      "ref": "U2",
+      "side": "F.Cu",
+      "expectedSide": "F.Cu",
+      "status": "match",
+      "contacts": [
+        {
+          "target": {
+            "pad": "1",
+            "x": 20.1,
+            "y": 29.425
+          },
+          "x": 20.1,
+          "y": 29.425,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "2",
+            "x": 20.1,
+            "y": 30.075
+          },
+          "x": 20.1,
+          "y": 30.075,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "3",
+            "x": 20.1,
+            "y": 30.725
+          },
+          "x": 20.1,
+          "y": 30.725,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "4",
+            "x": 20.1,
+            "y": 31.375
+          },
+          "x": 20.1,
+          "y": 31.375,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "5",
+            "x": 20.1,
+            "y": 32.025
+          },
+          "x": 20.1,
+          "y": 32.025,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "6",
+            "x": 20.1,
+            "y": 32.675
+          },
+          "x": 20.1,
+          "y": 32.675,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "7",
+            "x": 20.1,
+            "y": 33.325
+          },
+          "x": 20.1,
+          "y": 33.325,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "8",
+            "x": 20.1,
+            "y": 33.975
+          },
+          "x": 20.1,
+          "y": 33.975,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "9",
+            "x": 20.1,
+            "y": 34.625
+          },
+          "x": 20.1,
+          "y": 34.625,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "10",
+            "x": 20.1,
+            "y": 35.275
+          },
+          "x": 20.1,
+          "y": 35.275,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "11",
+            "x": 20.1,
+            "y": 35.925
+          },
+          "x": 20.1,
+          "y": 35.925,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "12",
+            "x": 20.1,
+            "y": 36.575
+          },
+          "x": 20.1,
+          "y": 36.575,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "13",
+            "x": 25.9,
+            "y": 36.575
+          },
+          "x": 25.9,
+          "y": 36.575,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "14",
+            "x": 25.9,
+            "y": 35.925
+          },
+          "x": 25.9,
+          "y": 35.925,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "15",
+            "x": 25.9,
+            "y": 35.275
+          },
+          "x": 25.9,
+          "y": 35.275,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "16",
+            "x": 25.9,
+            "y": 34.625
+          },
+          "x": 25.9,
+          "y": 34.625,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "17",
+            "x": 25.9,
+            "y": 33.975
+          },
+          "x": 25.9,
+          "y": 33.975,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "18",
+            "x": 25.9,
+            "y": 33.325
+          },
+          "x": 25.9,
+          "y": 33.325,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "19",
+            "x": 25.9,
+            "y": 32.675
+          },
+          "x": 25.9,
+          "y": 32.675,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "20",
+            "x": 25.9,
+            "y": 32.025
+          },
+          "x": 25.9,
+          "y": 32.025,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "21",
+            "x": 25.9,
+            "y": 31.375
+          },
+          "x": 25.9,
+          "y": 31.375,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "22",
+            "x": 25.9,
+            "y": 30.725
+          },
+          "x": 25.9,
+          "y": 30.725,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "23",
+            "x": 25.9,
+            "y": 30.075
+          },
+          "x": 25.9,
+          "y": 30.075,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "24",
+            "x": 25.9,
+            "y": 29.425
+          },
+          "x": 25.9,
+          "y": 29.425,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "ref": "U1",
+      "side": "F.Cu",
+      "expectedSide": "F.Cu",
+      "status": "match",
+      "contacts": [
+        {
+          "target": {
+            "pad": "1",
+            "x": 94.445,
+            "y": 3.18
+          },
+          "x": 94.445,
+          "y": 3.1800000000000006,
+          "axisDeg": 0,
+          "errorMm": 4.440892098500626e-16,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "2",
+            "x": 94.445,
+            "y": 5.720000000000001
+          },
+          "x": 94.445,
+          "y": 5.720000000000001,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "3",
+            "x": 94.445,
+            "y": 8.26
+          },
+          "x": 94.445,
+          "y": 8.260000000000002,
+          "axisDeg": 0,
+          "errorMm": 1.7763568394002505e-15,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "4",
+            "x": 94.445,
+            "y": 10.8
+          },
+          "x": 94.445,
+          "y": 10.8,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "5",
+            "x": 94.445,
+            "y": 13.34
+          },
+          "x": 94.445,
+          "y": 13.34,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "6",
+            "x": 94.445,
+            "y": 15.879999999999999
+          },
+          "x": 94.445,
+          "y": 15.88,
+          "axisDeg": 0,
+          "errorMm": 1.7763568394002505e-15,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "7",
+            "x": 94.445,
+            "y": 18.42
+          },
+          "x": 94.445,
+          "y": 18.42,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "8",
+            "x": 110.61,
+            "y": 18.42
+          },
+          "x": 110.61,
+          "y": 18.42,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "9",
+            "x": 110.61,
+            "y": 15.879999999999999
+          },
+          "x": 110.61,
+          "y": 15.88,
+          "axisDeg": 0,
+          "errorMm": 1.7763568394002505e-15,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "10",
+            "x": 110.61,
+            "y": 13.34
+          },
+          "x": 110.61,
+          "y": 13.34,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "11",
+            "x": 110.61,
+            "y": 10.8
+          },
+          "x": 110.61,
+          "y": 10.8,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "12",
+            "x": 110.61,
+            "y": 8.26
+          },
+          "x": 110.61,
+          "y": 8.260000000000002,
+          "axisDeg": 0,
+          "errorMm": 1.7763568394002505e-15,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "13",
+            "x": 110.61,
+            "y": 5.720000000000001
+          },
+          "x": 110.61,
+          "y": 5.720000000000001,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "14",
+            "x": 110.61,
+            "y": 3.18
+          },
+          "x": 110.61,
+          "y": 3.1800000000000006,
+          "axisDeg": 0,
+          "errorMm": 4.440892098500626e-16,
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "ref": "DS1",
+      "side": "F.Cu",
+      "expectedSide": "F.Cu",
+      "status": "match",
+      "contacts": [
+        {
+          "target": {
+            "pad": "1",
+            "x": 59.85,
+            "y": 35.52
+          },
+          "x": 59.85,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "2",
+            "x": 60.550000000000004,
+            "y": 35.52
+          },
+          "x": 60.55,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 7.105427357601002e-15,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "3",
+            "x": 61.25,
+            "y": 35.52
+          },
+          "x": 61.25,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "4",
+            "x": 61.95,
+            "y": 35.52
+          },
+          "x": 61.95,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "5",
+            "x": 62.65,
+            "y": 35.52
+          },
+          "x": 62.65,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "6",
+            "x": 63.35,
+            "y": 35.52
+          },
+          "x": 63.35,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "7",
+            "x": 64.05,
+            "y": 35.52
+          },
+          "x": 64.05,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "8",
+            "x": 64.75,
+            "y": 35.52
+          },
+          "x": 64.75,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "9",
+            "x": 65.45,
+            "y": 35.52
+          },
+          "x": 65.45,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "10",
+            "x": 66.15,
+            "y": 35.52
+          },
+          "x": 66.15,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "11",
+            "x": 66.85,
+            "y": 35.52
+          },
+          "x": 66.85,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "12",
+            "x": 67.55,
+            "y": 35.52
+          },
+          "x": 67.55,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "13",
+            "x": 68.25,
+            "y": 35.52
+          },
+          "x": 68.25,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "14",
+            "x": 68.95,
+            "y": 35.52
+          },
+          "x": 68.95,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "15",
+            "x": 69.65,
+            "y": 35.52
+          },
+          "x": 69.65,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "16",
+            "x": 70.35,
+            "y": 35.52
+          },
+          "x": 70.35,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "17",
+            "x": 71.05,
+            "y": 35.52
+          },
+          "x": 71.05,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "18",
+            "x": 71.75,
+            "y": 35.52
+          },
+          "x": 71.75,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "19",
+            "x": 72.45,
+            "y": 35.52
+          },
+          "x": 72.45,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "20",
+            "x": 73.15,
+            "y": 35.52
+          },
+          "x": 73.15,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "21",
+            "x": 73.85,
+            "y": 35.52
+          },
+          "x": 73.85,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "22",
+            "x": 74.55,
+            "y": 35.52
+          },
+          "x": 74.55,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "23",
+            "x": 75.25,
+            "y": 35.52
+          },
+          "x": 75.25,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "24",
+            "x": 75.95,
+            "y": 35.52
+          },
+          "x": 75.95,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "25",
+            "x": 76.65,
+            "y": 35.52
+          },
+          "x": 76.65,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "26",
+            "x": 77.35,
+            "y": 35.52
+          },
+          "x": 77.35,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "27",
+            "x": 78.05,
+            "y": 35.52
+          },
+          "x": 78.05,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "28",
+            "x": 78.75,
+            "y": 35.52
+          },
+          "x": 78.75,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "29",
+            "x": 79.45,
+            "y": 35.52
+          },
+          "x": 79.45,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "30",
+            "x": 80.15,
+            "y": 35.52
+          },
+          "x": 80.15,
+          "y": 35.52,
+          "axisDeg": 90,
+          "errorMm": 0,
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "ref": "U3",
+      "side": "F.Cu",
+      "expectedSide": "F.Cu",
+      "status": "match",
+      "contacts": [
+        {
+          "target": {
+            "pad": "1",
+            "x": 93.6,
+            "y": 30.425
+          },
+          "x": 93.6,
+          "y": 30.425,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "2",
+            "x": 93.6,
+            "y": 31.075
+          },
+          "x": 93.6,
+          "y": 31.075,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "3",
+            "x": 93.6,
+            "y": 31.725
+          },
+          "x": 93.6,
+          "y": 31.725,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "4",
+            "x": 93.6,
+            "y": 32.375
+          },
+          "x": 93.6,
+          "y": 32.375,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "5",
+            "x": 93.6,
+            "y": 33.025
+          },
+          "x": 93.6,
+          "y": 33.025,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "6",
+            "x": 93.6,
+            "y": 33.675
+          },
+          "x": 93.6,
+          "y": 33.675,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "7",
+            "x": 93.6,
+            "y": 34.325
+          },
+          "x": 93.6,
+          "y": 34.325,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "8",
+            "x": 93.6,
+            "y": 34.975
+          },
+          "x": 93.6,
+          "y": 34.975,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "9",
+            "x": 93.6,
+            "y": 35.625
+          },
+          "x": 93.6,
+          "y": 35.625,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "10",
+            "x": 93.6,
+            "y": 36.275
+          },
+          "x": 93.6,
+          "y": 36.275,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "11",
+            "x": 93.6,
+            "y": 36.925
+          },
+          "x": 93.6,
+          "y": 36.925,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "12",
+            "x": 93.6,
+            "y": 37.575
+          },
+          "x": 93.6,
+          "y": 37.575,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "13",
+            "x": 99.4,
+            "y": 37.575
+          },
+          "x": 99.4,
+          "y": 37.575,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "14",
+            "x": 99.4,
+            "y": 36.925
+          },
+          "x": 99.4,
+          "y": 36.925,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "15",
+            "x": 99.4,
+            "y": 36.275
+          },
+          "x": 99.4,
+          "y": 36.275,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "16",
+            "x": 99.4,
+            "y": 35.625
+          },
+          "x": 99.4,
+          "y": 35.625,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "17",
+            "x": 99.4,
+            "y": 34.975
+          },
+          "x": 99.4,
+          "y": 34.975,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "18",
+            "x": 99.4,
+            "y": 34.325
+          },
+          "x": 99.4,
+          "y": 34.325,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "19",
+            "x": 99.4,
+            "y": 33.675
+          },
+          "x": 99.4,
+          "y": 33.675,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "20",
+            "x": 99.4,
+            "y": 33.025
+          },
+          "x": 99.4,
+          "y": 33.025,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "21",
+            "x": 99.4,
+            "y": 32.375
+          },
+          "x": 99.4,
+          "y": 32.375,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "22",
+            "x": 99.4,
+            "y": 31.725
+          },
+          "x": 99.4,
+          "y": 31.725,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "23",
+            "x": 99.4,
+            "y": 31.075
+          },
+          "x": 99.4,
+          "y": 31.075,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        },
+        {
+          "target": {
+            "pad": "24",
+            "x": 99.4,
+            "y": 30.425
+          },
+          "x": 99.4,
+          "y": 30.425,
+          "axisDeg": 0,
+          "errorMm": 0,
+          "status": "match"
+        }
+      ]
     }
   ],
   "pinChecks": [
@@ -1283,14 +3031,14 @@
         "pad": "ENC1.L",
         "net": "GND",
         "position": {
-          "x": 117.75,
+          "x": 118.5,
           "y": 20,
           "toleranceMm": 0.015,
           "side": "F.Cu"
         }
       },
       "actual": {
-        "x": 117.75,
+        "x": 118.5,
         "y": 20,
         "side": "F.Cu"
       },
@@ -1306,14 +3054,14 @@
         "pad": "ENC1.R",
         "net": "GND",
         "position": {
-          "x": 130.25,
+          "x": 129.5,
           "y": 20,
           "toleranceMm": 0.015,
           "side": "F.Cu"
         }
       },
       "actual": {
-        "x": 130.25,
+        "x": 129.5,
         "y": 20,
         "side": "F.Cu"
       },
@@ -1806,98 +3554,6 @@
       "candidates": [],
       "status": "match",
       "reason": "reaches USB5"
-    },
-    {
-      "check": {
-        "pad": "SW18.L2",
-        "net": "BANK3_B",
-        "position": {
-          "x": 44.9,
-          "y": 15.9,
-          "toleranceMm": 0.015,
-          "side": "F.Cu"
-        }
-      },
-      "actual": {
-        "x": 44.9,
-        "y": 15.9,
-        "side": "F.Cu"
-      },
-      "actualNet": "BANK3_B",
-      "offsetMm": 0,
-      "path": [],
-      "candidates": [],
-      "status": "match",
-      "reason": "reaches BANK3_B"
-    },
-    {
-      "check": {
-        "pad": "SW18.L3",
-        "net": "BANK3_G",
-        "position": {
-          "x": 43.1,
-          "y": 22.1,
-          "toleranceMm": 0.015,
-          "side": "F.Cu"
-        }
-      },
-      "actual": {
-        "x": 43.1,
-        "y": 22.1,
-        "side": "F.Cu"
-      },
-      "actualNet": "BANK3_G",
-      "offsetMm": 0,
-      "path": [],
-      "candidates": [],
-      "status": "match",
-      "reason": "reaches BANK3_G"
-    },
-    {
-      "check": {
-        "pad": "SW18.L4",
-        "net": "BANK3_R",
-        "position": {
-          "x": 43.1,
-          "y": 15.9,
-          "toleranceMm": 0.015,
-          "side": "F.Cu"
-        }
-      },
-      "actual": {
-        "x": 43.1,
-        "y": 15.9,
-        "side": "F.Cu"
-      },
-      "actualNet": "BANK3_R",
-      "offsetMm": 0,
-      "path": [],
-      "candidates": [],
-      "status": "match",
-      "reason": "reaches BANK3_R"
-    },
-    {
-      "check": {
-        "pad": "U2.1",
-        "net": "GND",
-        "position": {
-          "x": 20.1,
-          "y": 29.425,
-          "toleranceMm": 0.015,
-          "side": "F.Cu"
-        }
-      },
-      "actual": {
-        "x": 20.1,
-        "y": 29.425,
-        "side": "F.Cu"
-      },
-      "actualNet": "GND",
-      "offsetMm": 0,
-      "path": [],
-      "candidates": [],
-      "status": "match",
-      "reason": "reaches GND"
     }
   ],
   "pinScope": "Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.",
@@ -1912,7 +3568,7 @@
   "raw": {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-21T19:30:56",
+    "date": "2026-12-22T04:14:44",
     "ignored_checks": [
       {
         "description": "Footprint has no courtyard defined",
@@ -1946,15 +3602,22 @@
     "violations": []
   },
   "schematicParityChecked": true,
+  "severity": "project",
   "pcbRevision": {
-    "sha256": "b68f9647638425a6dcdca55b27b6dc6ad9e30c2908cfe0a00e0d30d5fe7b1ecd",
-    "bytes": 903755
+    "sha256": "e5069e18e92ee1d7fa9298ef4e2edf4d58ff80f50257d4e37b8fd3f537f78cdb",
+    "bytes": 1091676
   },
   "checkScope": {
     "cli": "10.99.0",
     "severity": "project",
     "parity": true,
     "refill": true,
-    "dependencies": "79ef661758aa03848e7a0afc1b75ad20b0f046bcb373f9b368df267ba0af423a"
+    "dependencies": "d593059541487d07340f7e7cc57082f462d618782ea417533348afa01aad118b"
+  },
+  "changes": {
+    "from": "e5069e18e92ee1d7fa9298ef4e2edf4d58ff80f50257d4e37b8fd3f537f78cdb",
+    "added": [],
+    "retained": 0,
+    "removed": 0
   }
 }

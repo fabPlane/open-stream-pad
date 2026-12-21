@@ -1,0 +1,58 @@
+PASS 3-second active bank recovery, lock preserved, complete OLED restart, no extra HID
+PASS timed USB arm, display bias and reset, OLED shutdown and wake, extended and rapid USB suspend, suspend during startup, held-key suppression, diagnostic False
+PASS simulated OLED True | all 45 slots, bank lock, debounce, RGB, encoder, mute, 50 HID actions and releases, idle timeout
+Check OLED and power absent
+Check OLED and power absent
+Check OLED and power absent
+PASS simulated OLED False | all 45 slots, bank lock, debounce, RGB, encoder, mute, 50 HID actions and releases, idle timeout
+TEST MODE. No keyboard or volume reports until reboot.
+Bank 1 key 1
+Bank 1 key 2
+Bank 1 key 3
+Bank 1 key 4
+Bank 1 key 5
+Bank 1 key 6
+Bank 1 key 7
+Bank 1 key 8
+Bank 1 key 9
+Bank 1 key 10
+Bank 1 key 11
+Bank 1 key 12
+Bank 1 key 13
+Bank 1 key 14
+Bank 1 key 15
+Bank 2 key 1
+Bank 2 key 2
+Bank 2 key 3
+Bank 2 key 4
+Bank 2 key 5
+Bank 2 key 6
+Bank 2 key 7
+Bank 2 key 8
+Bank 2 key 9
+Bank 2 key 10
+Bank 2 key 11
+Bank 2 key 12
+Bank 2 key 13
+Bank 2 key 14
+Bank 2 key 15
+Bank 3 key 1
+Bank 3 key 2
+Bank 3 key 3
+Bank 3 key 4
+Bank 3 key 5
+Bank 3 key 6
+Bank 3 key 7
+Bank 3 key 8
+Bank 3 key 9
+Bank 3 key 10
+Bank 3 key 11
+Bank 3 key 12
+Bank 3 key 13
+Bank 3 key 14
+Bank 3 key 15
+Bank 3 key 1
+Bank 2 key 1
+PASS 3-second active bank recovery, lock preserved, complete OLED restart, no extra HID
+PASS timed USB arm, display bias and reset, OLED shutdown and wake, extended and rapid USB suspend, suspend during startup, held-key suppression, diagnostic True
+PASS diagnostics with volume knob held at boot. Zero USB HID reports.

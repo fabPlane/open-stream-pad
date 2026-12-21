@@ -1,0 +1,26 @@
+{
+ "days": 120,
+ "counts": {
+  "key-init": 240,
+  "key": 995899,
+  "scans": 2690007055,
+  "rgb": 931412,
+  "checks": 30280398,
+  "oled-init": 120,
+  "chunks": 377013857,
+  "awake": 1255240,
+  "down-before": 956256,
+  "down": 26284472,
+  "down-after": 950336,
+  "up": 26284472,
+  "release-before": 972504,
+  "release-after": 120,
+  "off": 1623726,
+  "rgb-lost": 925658,
+  "readback": 951815,
+  "after-color": 480,
+  "off-lost": 480,
+  "standby": 1797224,
+  "oled": 911168
+ }
+}

@@ -1,15 +1,9 @@
-# Documentation
+# Direct 03 guide
 
-> [!CAUTION]
-> **Do not order Direct 02.** The two mounting slots for the volume encoder (ENC1) are too far apart. The encoder may not seat on the PCB. This affects all Direct 02 fabrication files, including the R25 update. Hold any saved quote and wait for a corrected revision. [Read the engineering notice.](status.md)
+1. Read the [order hold](status.md). Do not order Direct 02.
+2. Compare the [manufacturing files](../manufacturing/) with the [parts and stock snapshot](parts.csv) and [five-board cost estimate](costs.csv).
+3. Review the [life-size board drawing and factory checklist](assembly-review.pdf), [placement map](placement.svg), [schematic and net index](schematic.pdf) and [source notes](design.md).
+4. Plan the [case and hardware](../enclosure/) and [mechanical assembly](assembly.md). Print test pieces and the [fit sheet](fit-and-test.pdf) first.
+5. Use the [electrical test plan](testing.md) and [firmware guide](../firmware/). Record physical results before releasing a batch.
 
-| Start here | What to check |
-| --- | --- |
-| [Prototype status](status.md) | Completed checks and open questions |
-| [Schematic](schematic.pdf) | Circuit and component values |
-| [Placement drawing](placement.svg) | Display alignment, control positions and polarity |
-| [Assembly instructions](assembly.md) | Soldering and mounting requirements |
-| [Factory review sheet](assembly-review.pdf) | What to confirm with the assembler |
-| [First-board tests](testing.md) | Power, USB, keys, dial and screen |
-| [Design notes](design.md) | Power calculations, verification and references |
-| [Credits](credits.md) | Sources and earlier revisions |
+The [simulation](../renders/demo.mp4) illustrates the intended operation. No production unit has been tested.
