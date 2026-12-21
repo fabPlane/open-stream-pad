@@ -1,0 +1,174 @@
+{
+  "candidateFile": "design/candidate.json",
+  "zones": [
+    {
+      "points": [
+        {
+          "x": 0.1,
+          "y": 0.1
+        },
+        {
+          "x": 96.6,
+          "y": 0.1
+        },
+        {
+          "x": 96.6,
+          "y": 25.6
+        },
+        {
+          "x": 104.9,
+          "y": 25.6
+        },
+        {
+          "x": 104.9,
+          "y": 0.1
+        },
+        {
+          "x": 139.9,
+          "y": 0.1
+        },
+        {
+          "x": 139.9,
+          "y": 105.9
+        },
+        {
+          "x": 0.1,
+          "y": 105.9
+        }
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "net": "GND",
+      "name": "Ground F",
+      "clearance": 0.25,
+      "minThickness": 0.25
+    },
+    {
+      "points": [
+        {
+          "x": 0.1,
+          "y": 0.1
+        },
+        {
+          "x": 96.6,
+          "y": 0.1
+        },
+        {
+          "x": 96.6,
+          "y": 25.6
+        },
+        {
+          "x": 104.9,
+          "y": 25.6
+        },
+        {
+          "x": 104.9,
+          "y": 0.1
+        },
+        {
+          "x": 139.9,
+          "y": 0.1
+        },
+        {
+          "x": 139.9,
+          "y": 105.9
+        },
+        {
+          "x": 0.1,
+          "y": 105.9
+        }
+      ],
+      "layers": [
+        "B.Cu"
+      ],
+      "net": "GND",
+      "name": "Ground B",
+      "clearance": 0.25,
+      "minThickness": 0.25
+    }
+  ],
+  "texts": [
+    {
+      "text": "OPEN STREAM PAD   /   DIRECT",
+      "position": {
+        "x": 28,
+        "y": 4
+      },
+      "size": 1.1,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "LEVEL",
+      "position": {
+        "x": 124,
+        "y": 5
+      },
+      "size": 1.2,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "01",
+      "position": {
+        "x": 12,
+        "y": 26
+      },
+      "size": 0.9,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "02",
+      "position": {
+        "x": 28,
+        "y": 26
+      },
+      "size": 0.9,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "03",
+      "position": {
+        "x": 44,
+        "y": 24.75
+      },
+      "size": 0.9,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "USB-C",
+      "position": {
+        "x": 102.5,
+        "y": 26.6
+      },
+      "size": 1,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "OLED  /  SSD1315",
+      "position": {
+        "x": 70,
+        "y": 3.2
+      },
+      "size": 0.94,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "DIRECT   02",
+      "position": {
+        "x": 111,
+        "y": 40
+      },
+      "size": 1,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    }
+  ],
+  "checkDrc": true
+}

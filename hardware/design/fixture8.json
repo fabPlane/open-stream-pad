@@ -1,0 +1,158 @@
+{
+  "drc": false,
+  "pinChecks": [
+    {
+      "pad": "R24.1",
+      "net": "VSENSE",
+      "position": {
+        "x": 84.69,
+        "y": 11.8,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R24.2",
+      "net": "GND",
+      "position": {
+        "x": 86.41,
+        "y": 11.8,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R25.1",
+      "net": "CHARGE",
+      "position": {
+        "x": 39.1,
+        "y": 39.45,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R25.2",
+      "net": "USB5",
+      "position": {
+        "x": 42.199999999999996,
+        "y": 39.45,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C11.1",
+      "net": "GND",
+      "position": {
+        "x": 44.89,
+        "y": 37.3,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C11.2",
+      "net": "VKEEP",
+      "position": {
+        "x": 46.61,
+        "y": 37.3,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C20.1",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 88.84,
+        "y": 3.8,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C20.2",
+      "net": "GND",
+      "position": {
+        "x": 90.56,
+        "y": 3.8,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C21.1",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 89.49,
+        "y": 22.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C21.2",
+      "net": "GND",
+      "position": {
+        "x": 91.21,
+        "y": 22.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    }
+  ],
+  "mating": [
+    {
+      "ref": "D1",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 39,
+          "y": 26.85
+        },
+        {
+          "pad": "2",
+          "x": 42.3,
+          "y": 26.85
+        }
+      ]
+    },
+    {
+      "ref": "C18",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 29.48,
+          "y": 34.15
+        },
+        {
+          "pad": "2",
+          "x": 34.98,
+          "y": 34.15
+        }
+      ]
+    },
+    {
+      "ref": "C19",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 4.75,
+          "y": 34.15
+        },
+        {
+          "pad": "2",
+          "x": 10.25,
+          "y": 34.15
+        }
+      ]
+    }
+  ]
+}

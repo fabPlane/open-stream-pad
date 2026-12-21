@@ -1,0 +1,450 @@
+{
+  "drc": false,
+  "pinChecks": [
+    {
+      "pad": "SW15.3",
+      "net": "GND",
+      "position": {
+        "x": 122.25,
+        "y": 90.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "SW15.4",
+      "net": "GND",
+      "position": {
+        "x": 109.75,
+        "y": 90.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U6.1",
+      "net": "OLED_RST",
+      "position": {
+        "x": 84.41,
+        "y": 7.05,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U6.2",
+      "net": "GND",
+      "position": {
+        "x": 84.41,
+        "y": 8,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U6.3",
+      "net": "MANUAL_N",
+      "position": {
+        "x": 84.41,
+        "y": 8.95,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U6.5",
+      "net": "VSENSE",
+      "position": {
+        "x": 86.69,
+        "y": 8,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U6.6",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 86.69,
+        "y": 7.05,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U7.1",
+      "net": "OLED_RST",
+      "position": {
+        "x": 84.41,
+        "y": 22.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U7.2",
+      "net": "PANEL_ON",
+      "position": {
+        "x": 84.41,
+        "y": 23.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U7.3",
+      "net": "GND",
+      "position": {
+        "x": 84.41,
+        "y": 24.45,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U7.4",
+      "net": "PUMP_EN",
+      "position": {
+        "x": 86.69,
+        "y": 24.45,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U7.5",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 86.69,
+        "y": 22.55,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "D1.1",
+      "net": "VKEEP",
+      "position": {
+        "x": 39,
+        "y": 26.85,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "D1.2",
+      "net": "CHARGE",
+      "position": {
+        "x": 42.3,
+        "y": 26.85,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C18.1",
+      "net": "VKEEP",
+      "position": {
+        "x": 29.48,
+        "y": 34.15,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C18.2",
+      "net": "GND",
+      "position": {
+        "x": 34.98,
+        "y": 34.15,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C19.1",
+      "net": "VKEEP",
+      "position": {
+        "x": 4.75,
+        "y": 34.15,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "C19.2",
+      "net": "GND",
+      "position": {
+        "x": 10.25,
+        "y": 34.15,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R6.1",
+      "net": "SDA",
+      "position": {
+        "x": 84.69,
+        "y": 15.1,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R6.2",
+      "net": "PUMP_EN",
+      "position": {
+        "x": 86.41,
+        "y": 15.1,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R7.1",
+      "net": "SCL",
+      "position": {
+        "x": 84.69,
+        "y": 18.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R7.2",
+      "net": "PUMP_EN",
+      "position": {
+        "x": 86.41,
+        "y": 18.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R8.1",
+      "net": "RST_CTL",
+      "position": {
+        "x": 89.49,
+        "y": 7,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R8.2",
+      "net": "MANUAL_N",
+      "position": {
+        "x": 91.21,
+        "y": 7,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R9.1",
+      "net": "MANUAL_N",
+      "position": {
+        "x": 89.49,
+        "y": 10.25,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R9.2",
+      "net": "GND",
+      "position": {
+        "x": 91.21,
+        "y": 10.25,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R14.1",
+      "net": "PANEL_ON",
+      "position": {
+        "x": 89.49,
+        "y": 18.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R14.2",
+      "net": "GND",
+      "position": {
+        "x": 91.21,
+        "y": 18.4,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R22.1",
+      "net": "OLED_RST",
+      "position": {
+        "x": 84.69,
+        "y": 3.6,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R22.2",
+      "net": "OLED_LOGIC",
+      "position": {
+        "x": 86.41,
+        "y": 3.6,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R23.1",
+      "net": "USB5",
+      "position": {
+        "x": 89.49,
+        "y": 13.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "R23.2",
+      "net": "VSENSE",
+      "position": {
+        "x": 91.21,
+        "y": 13.5,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    }
+  ],
+  "mating": [
+    {
+      "ref": "SW14",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 99.25,
+          "y": 95.5
+        },
+        {
+          "pad": "2",
+          "x": 86.75,
+          "y": 95.5
+        },
+        {
+          "pad": "3",
+          "x": 99.25,
+          "y": 90.5
+        },
+        {
+          "pad": "4",
+          "x": 86.75,
+          "y": 90.5
+        }
+      ]
+    },
+    {
+      "ref": "SW15",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 122.25,
+          "y": 95.5
+        },
+        {
+          "pad": "2",
+          "x": 109.75,
+          "y": 95.5
+        },
+        {
+          "pad": "3",
+          "x": 122.25,
+          "y": 90.5
+        },
+        {
+          "pad": "4",
+          "x": 109.75,
+          "y": 90.5
+        }
+      ]
+    },
+    {
+      "ref": "U6",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 84.41,
+          "y": 7.05
+        },
+        {
+          "pad": "2",
+          "x": 84.41,
+          "y": 8
+        },
+        {
+          "pad": "3",
+          "x": 84.41,
+          "y": 8.95
+        },
+        {
+          "pad": "4",
+          "x": 86.69,
+          "y": 8.95
+        },
+        {
+          "pad": "5",
+          "x": 86.69,
+          "y": 8
+        },
+        {
+          "pad": "6",
+          "x": 86.69,
+          "y": 7.05
+        }
+      ]
+    },
+    {
+      "ref": "U7",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 84.41,
+          "y": 22.55
+        },
+        {
+          "pad": "2",
+          "x": 84.41,
+          "y": 23.5
+        },
+        {
+          "pad": "3",
+          "x": 84.41,
+          "y": 24.45
+        },
+        {
+          "pad": "4",
+          "x": 86.69,
+          "y": 24.45
+        },
+        {
+          "pad": "5",
+          "x": 86.69,
+          "y": 22.55
+        }
+      ]
+    }
+  ]
+}

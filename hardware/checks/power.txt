@@ -1,0 +1,10 @@
+Nominal component model. Verify against instrumented samples.
+Logic and pump input bounds at reference and divider corners (V) 2.936 3.147 3.658 3.929
+VBUS falling thresholds 4.123 to 4.410 V, upper rising estimate 4.542 V
+MR high 2.482 V vs 2.203 V required, undriven 0.397 V vs 0.881 V low limit
+RESET margins +0.385 V high and +0.187 V low at 20 uA high leakage budget and 0.4 V low
+At 5.25 V, initial branch limit 40.79 mA, R25 0.214 W, slowest nominal RC 69.3 ms
+At 5.000 V before loss, VKEEP 4.337 V, 470.8 ms to 3.0 V at 1 mA, 313.8 ms at 1.5 mA
+At 4.400 V before loss, VKEEP 3.737 V, 259.6 ms to 3.0 V at 1 mA, 173.0 ms at 1.5 mA
+At 4.123 V before loss, VKEEP 3.460 V, 162.1 ms to 3.0 V at 1 mA, 108.0 ms at 1.5 mA
+PASS model at declared load only. Measure actual VKEEP, VDD, VBAT, VCC and reset decay.

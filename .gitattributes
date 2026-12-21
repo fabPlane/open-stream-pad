@@ -1,0 +1,15 @@
+# Preserve exported CAM files and CAD checksums across operating systems.
+*.csv -text whitespace=cr-at-eol
+*.kicad_sym -text whitespace=-blank-at-eol
+*.kicad_pcb -text
+*.kicad_sch -text
+*.kicad_pro -text
+*.kicad_mod -text
+hardware/*-lib-table -text
+hardware/*.json -text
+*.stl binary
+*.uf2 binary
+*.zip binary
+*.mp4 binary
+hardware/checks/cam-review/* -text
+hardware/checks/regenerated/* -text

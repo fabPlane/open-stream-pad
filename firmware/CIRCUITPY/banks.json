@@ -1,0 +1,188 @@
+[
+  [
+    {
+      "action": "Mute mic",
+      "send": "F13"
+    },
+    {
+      "action": "Toggle camera",
+      "send": "F14"
+    },
+    {
+      "action": "Show screen",
+      "send": "F15"
+    },
+    {
+      "action": "Start recording",
+      "send": "F16"
+    },
+    {
+      "action": "Start stream",
+      "send": "F17"
+    },
+    {
+      "action": "Main scene",
+      "send": "F18"
+    },
+    {
+      "action": "Desk scene",
+      "send": "F19"
+    },
+    {
+      "action": "Break scene",
+      "send": "F20"
+    },
+    {
+      "action": "Transition",
+      "send": "F21"
+    },
+    {
+      "action": "Stop stream",
+      "send": "F22"
+    },
+    {
+      "action": "Previous track",
+      "send": "Prev Track"
+    },
+    {
+      "action": "Play or pause",
+      "send": "Play/Pause"
+    },
+    {
+      "action": "Next track",
+      "send": "Next Track"
+    },
+    {
+      "action": "Screenshot",
+      "send": "F23"
+    },
+    {
+      "action": "Pause recording",
+      "send": "F24"
+    }
+  ],
+  [
+    {
+      "action": "Set in point",
+      "send": "F1"
+    },
+    {
+      "action": "Set out point",
+      "send": "F2"
+    },
+    {
+      "action": "Add marker",
+      "send": "F3"
+    },
+    {
+      "action": "Split clip",
+      "send": "F4"
+    },
+    {
+      "action": "Export",
+      "send": "F5"
+    },
+    {
+      "action": "Undo edit",
+      "send": "F6"
+    },
+    {
+      "action": "Redo edit",
+      "send": "F7"
+    },
+    {
+      "action": "Ripple delete",
+      "send": "F8"
+    },
+    {
+      "action": "Link clips",
+      "send": "F9"
+    },
+    {
+      "action": "Save project",
+      "send": "F10"
+    },
+    {
+      "action": "Previous cut",
+      "send": "F11"
+    },
+    {
+      "action": "Play timeline",
+      "send": "F12"
+    },
+    {
+      "action": "Next cut",
+      "send": "Numpad 1"
+    },
+    {
+      "action": "Zoom out",
+      "send": "Numpad 2"
+    },
+    {
+      "action": "Zoom in",
+      "send": "Numpad 3"
+    }
+  ],
+  [
+    {
+      "action": "Talkback",
+      "send": "Shift F13"
+    },
+    {
+      "action": "Solo track",
+      "send": "Shift F14"
+    },
+    {
+      "action": "Bypass effects",
+      "send": "Shift F15"
+    },
+    {
+      "action": "Record take",
+      "send": "Shift F16"
+    },
+    {
+      "action": "Save session",
+      "send": "Shift F17"
+    },
+    {
+      "action": "Input one",
+      "send": "Shift F18"
+    },
+    {
+      "action": "Input two",
+      "send": "Shift F19"
+    },
+    {
+      "action": "Input three",
+      "send": "Shift F20"
+    },
+    {
+      "action": "Loop region",
+      "send": "Shift F21"
+    },
+    {
+      "action": "Stop take",
+      "send": "Shift F22"
+    },
+    {
+      "action": "Previous track",
+      "send": "Prev Track"
+    },
+    {
+      "action": "Play or pause",
+      "send": "Play/Pause"
+    },
+    {
+      "action": "Next track",
+      "send": "Next Track"
+    },
+    {
+      "action": "Drop marker",
+      "send": "Shift F23"
+    },
+    {
+      "action": "Metronome",
+      "send": "Shift F24"
+    }
+  ]
+]

@@ -1,0 +1,3108 @@
+{
+  "netlist": {
+    "components": [
+      {
+        "fields": {
+          "LCSC": "C17209540",
+          "MPN": "102010448"
+        },
+        "ref": "U1",
+        "value": "102010448",
+        "footprint": "One:XIAO_NRF52840",
+        "libSource": {
+          "lib": "One",
+          "part": "XIAO_NRF52840"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW1",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW2",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW3",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW4",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW5",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW6",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW7",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW8",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW9",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW10",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW11",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW12",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW13",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW14",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C84931",
+          "MPN": "B3F-4055"
+        },
+        "ref": "SW15",
+        "value": "B3F-4055",
+        "footprint": "One:B3F_4055",
+        "libSource": {
+          "lib": "One",
+          "part": "B3F_4055"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C465732",
+          "MPN": "TCA9555PWR"
+        },
+        "ref": "U3",
+        "value": "TCA9555PWR",
+        "footprint": "One:TCA9555PW",
+        "libSource": {
+          "lib": "One",
+          "part": "TCA9555PW"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C470748",
+          "MPN": "EC11N1525404"
+        },
+        "ref": "ENC1",
+        "value": "EC11N1525404",
+        "footprint": "One:EC11N",
+        "libSource": {
+          "lib": "One",
+          "part": "EC11N"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C22975",
+          "MPN": "0603WAF2001T5E"
+        },
+        "ref": "R1",
+        "value": "2k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C22975",
+          "MPN": "0603WAF2001T5E"
+        },
+        "ref": "R2",
+        "value": "2k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C22975",
+          "MPN": "0603WAF2001T5E"
+        },
+        "ref": "R3",
+        "value": "2k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C18723026",
+          "MPN": "X096-2864KSWPG01-H30"
+        },
+        "ref": "DS1",
+        "value": "X096-2864KSWPG01-H30",
+        "footprint": "One:X096_H30",
+        "libSource": {
+          "lib": "One",
+          "part": "X096_H30"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C1",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C2",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C5",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C14663",
+          "MPN": "CC0603KRX7R9BB104"
+        },
+        "ref": "C17",
+        "value": "100nF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C6",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C7",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C126591",
+          "MPN": "GCM21BR71E225KA73L"
+        },
+        "ref": "C8",
+        "value": "2.2uF",
+        "footprint": "One:Cap0805",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap0805"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C33546011",
+          "MPN": "HGC0805R7475K350NSLJ"
+        },
+        "ref": "C9",
+        "value": "4.7uF",
+        "footprint": "One:Cap0805",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap0805"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C14663",
+          "MPN": "CC0603KRX7R9BB104"
+        },
+        "ref": "C10",
+        "value": "100nF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R4",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C310283",
+          "MPN": "RS-03K6203FT"
+        },
+        "ref": "R5",
+        "value": "620k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C23162",
+          "MPN": "0603WAF4701T5E"
+        },
+        "ref": "R6",
+        "value": "4.7k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C23162",
+          "MPN": "0603WAF4701T5E"
+        },
+        "ref": "R7",
+        "value": "4.7k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C21190",
+          "MPN": "0603WAF1001T5E"
+        },
+        "ref": "R8",
+        "value": "1k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R9",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C96343",
+          "MPN": "AP2127K-ADJTRG1"
+        },
+        "ref": "U4",
+        "value": "AP2127K-ADJTRG1",
+        "footprint": "One:SOT23_5",
+        "libSource": {
+          "lib": "One",
+          "part": "SOT23_5"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C11",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C12",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C22989",
+          "MPN": "0603WAF2802T5E"
+        },
+        "ref": "R10",
+        "value": "28k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R11",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C1588",
+          "MPN": "CL10B102KB8NNNC"
+        },
+        "ref": "C13",
+        "value": "1nF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C96343",
+          "MPN": "AP2127K-ADJTRG1"
+        },
+        "ref": "U5",
+        "value": "AP2127K-ADJTRG1",
+        "footprint": "One:SOT23_5",
+        "libSource": {
+          "lib": "One",
+          "part": "SOT23_5"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C14",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C15",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C2933211",
+          "MPN": "FRC0603F3742TS"
+        },
+        "ref": "R12",
+        "value": "37.4k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R13",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C1588",
+          "MPN": "CL10B102KB8NNNC"
+        },
+        "ref": "C16",
+        "value": "1nF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15127",
+          "MPN": "AO3401A"
+        },
+        "ref": "Q1",
+        "value": "AO3401A",
+        "footprint": "One:SOT23",
+        "libSource": {
+          "lib": "One",
+          "part": "SOT23"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C8545",
+          "MPN": "2N7002"
+        },
+        "ref": "Q2",
+        "value": "2N7002",
+        "footprint": "One:SOT23",
+        "libSource": {
+          "lib": "One",
+          "part": "SOT23"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R14",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R15",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C23162",
+          "MPN": "0603WAF4701T5E"
+        },
+        "ref": "R16",
+        "value": "4.7k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C23162",
+          "MPN": "0603WAF4701T5E"
+        },
+        "ref": "R17",
+        "value": "4.7k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R18",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C50395957",
+          "MPN": "TSL06151-070D831DE-RGB"
+        },
+        "ref": "SW16",
+        "value": "TSL06151-070D831DE-RGB",
+        "footprint": "One:TSL06151_RGB",
+        "libSource": {
+          "lib": "One",
+          "part": "TSL06151_RGB"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R19",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C50395957",
+          "MPN": "TSL06151-070D831DE-RGB"
+        },
+        "ref": "SW17",
+        "value": "TSL06151-070D831DE-RGB",
+        "footprint": "One:TSL06151_RGB",
+        "libSource": {
+          "lib": "One",
+          "part": "TSL06151_RGB"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R20",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C50395957",
+          "MPN": "TSL06151-070D831DE-RGB"
+        },
+        "ref": "SW18",
+        "value": "TSL06151-070D831DE-RGB",
+        "footprint": "One:TSL06151_RGB",
+        "libSource": {
+          "lib": "One",
+          "part": "TSL06151_RGB"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R21",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C1518705",
+          "MPN": "LP5012PWR"
+        },
+        "ref": "U2",
+        "value": "LP5012PWR",
+        "footprint": "One:PW0024A",
+        "libSource": {
+          "lib": "One",
+          "part": "PW0024A"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C3",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C15849",
+          "MPN": "CL10A105KB8NNNC"
+        },
+        "ref": "C4",
+        "value": "1uF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C7502705",
+          "MPN": "BAT54W"
+        },
+        "ref": "D1",
+        "value": "BAT54W",
+        "footprint": "One:SOD123",
+        "libSource": {
+          "lib": "One",
+          "part": "SOD123"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C245453",
+          "MPN": "CR1206F130RP05Z"
+        },
+        "ref": "R25",
+        "value": "130R",
+        "footprint": "One:Res_1206",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_1206"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C7469982",
+          "MPN": "FVH010ADA221M0654"
+        },
+        "ref": "C18",
+        "value": "220uF 10V",
+        "footprint": "One:Al_6x5",
+        "libSource": {
+          "lib": "One",
+          "part": "Al_6x5"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C7469982",
+          "MPN": "FVH010ADA221M0654"
+        },
+        "ref": "C19",
+        "value": "220uF 10V",
+        "footprint": "One:Al_6x5",
+        "libSource": {
+          "lib": "One",
+          "part": "Al_6x5"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C19653",
+          "MPN": "TPS3808G01DBVR"
+        },
+        "ref": "U6",
+        "value": "TPS3808G01DBVR",
+        "footprint": "One:TPS3808_DBV",
+        "libSource": {
+          "lib": "One",
+          "part": "TPS3808_DBV"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R22",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C269518",
+          "MPN": "RMC060395.3K1%N"
+        },
+        "ref": "R23",
+        "value": "95.3k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C25804",
+          "MPN": "0603WAF1002T5E"
+        },
+        "ref": "R24",
+        "value": "10k",
+        "footprint": "One:Res_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Res_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C14663",
+          "MPN": "CC0603KRX7R9BB104"
+        },
+        "ref": "C20",
+        "value": "100nF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C7666",
+          "MPN": "SN74LVC1G08DBVR"
+        },
+        "ref": "U7",
+        "value": "SN74LVC1G08DBVR",
+        "footprint": "One:AND_DBV",
+        "libSource": {
+          "lib": "One",
+          "part": "AND_DBV"
+        }
+      },
+      {
+        "fields": {
+          "LCSC": "C14663",
+          "MPN": "CC0603KRX7R9BB104"
+        },
+        "ref": "C21",
+        "value": "100nF",
+        "footprint": "One:Cap_0603",
+        "libSource": {
+          "lib": "One",
+          "part": "Cap_0603"
+        }
+      }
+    ],
+    "nets": [
+      {
+        "name": "SDA",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "1"
+          },
+          {
+            "ref": "DS1",
+            "pin": "19"
+          },
+          {
+            "ref": "DS1",
+            "pin": "20"
+          },
+          {
+            "ref": "R6",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "SCL",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "2"
+          },
+          {
+            "ref": "DS1",
+            "pin": "18"
+          },
+          {
+            "ref": "R7",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "RST_CTL",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "3"
+          },
+          {
+            "ref": "R8",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "PANEL_ON",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "4"
+          },
+          {
+            "ref": "R14",
+            "pin": "1"
+          },
+          {
+            "ref": "U7",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "RGB_SDA",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "5"
+          },
+          {
+            "ref": "U3",
+            "pin": "23"
+          },
+          {
+            "ref": "R16",
+            "pin": "1"
+          },
+          {
+            "ref": "U2",
+            "pin": "5"
+          }
+        ]
+      },
+      {
+        "name": "RGB_SCL",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "6"
+          },
+          {
+            "ref": "U3",
+            "pin": "22"
+          },
+          {
+            "ref": "R17",
+            "pin": "1"
+          },
+          {
+            "ref": "U2",
+            "pin": "7"
+          }
+        ]
+      },
+      {
+        "name": "BANK2",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "7"
+          },
+          {
+            "ref": "SW17",
+            "pin": "1"
+          },
+          {
+            "ref": "SW17",
+            "pin": "2"
+          },
+          {
+            "ref": "R20",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "BANK1",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "8"
+          },
+          {
+            "ref": "SW16",
+            "pin": "1"
+          },
+          {
+            "ref": "SW16",
+            "pin": "2"
+          },
+          {
+            "ref": "R19",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "RIGHT_B",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "9"
+          },
+          {
+            "ref": "ENC1",
+            "pin": "B"
+          },
+          {
+            "ref": "R2",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "RIGHT_A",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "10"
+          },
+          {
+            "ref": "ENC1",
+            "pin": "A"
+          },
+          {
+            "ref": "R1",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "RIGHT_SW",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "11"
+          },
+          {
+            "ref": "ENC1",
+            "pin": "D"
+          },
+          {
+            "ref": "R3",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "V3V3",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "12"
+          },
+          {
+            "ref": "U3",
+            "pin": "24"
+          },
+          {
+            "ref": "R1",
+            "pin": "2"
+          },
+          {
+            "ref": "R2",
+            "pin": "2"
+          },
+          {
+            "ref": "R3",
+            "pin": "2"
+          },
+          {
+            "ref": "C17",
+            "pin": "1"
+          },
+          {
+            "ref": "C10",
+            "pin": "1"
+          },
+          {
+            "ref": "R4",
+            "pin": "2"
+          },
+          {
+            "ref": "R16",
+            "pin": "2"
+          },
+          {
+            "ref": "R17",
+            "pin": "2"
+          },
+          {
+            "ref": "R19",
+            "pin": "2"
+          },
+          {
+            "ref": "R20",
+            "pin": "2"
+          },
+          {
+            "ref": "R21",
+            "pin": "2"
+          },
+          {
+            "ref": "U2",
+            "pin": "4"
+          },
+          {
+            "ref": "U2",
+            "pin": "8"
+          },
+          {
+            "ref": "C3",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "GND",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "13"
+          },
+          {
+            "ref": "SW1",
+            "pin": "3"
+          },
+          {
+            "ref": "SW1",
+            "pin": "4"
+          },
+          {
+            "ref": "SW2",
+            "pin": "3"
+          },
+          {
+            "ref": "SW2",
+            "pin": "4"
+          },
+          {
+            "ref": "SW3",
+            "pin": "3"
+          },
+          {
+            "ref": "SW3",
+            "pin": "4"
+          },
+          {
+            "ref": "SW4",
+            "pin": "3"
+          },
+          {
+            "ref": "SW4",
+            "pin": "4"
+          },
+          {
+            "ref": "SW5",
+            "pin": "3"
+          },
+          {
+            "ref": "SW5",
+            "pin": "4"
+          },
+          {
+            "ref": "SW6",
+            "pin": "3"
+          },
+          {
+            "ref": "SW6",
+            "pin": "4"
+          },
+          {
+            "ref": "SW7",
+            "pin": "3"
+          },
+          {
+            "ref": "SW7",
+            "pin": "4"
+          },
+          {
+            "ref": "SW8",
+            "pin": "3"
+          },
+          {
+            "ref": "SW8",
+            "pin": "4"
+          },
+          {
+            "ref": "SW9",
+            "pin": "3"
+          },
+          {
+            "ref": "SW9",
+            "pin": "4"
+          },
+          {
+            "ref": "SW10",
+            "pin": "3"
+          },
+          {
+            "ref": "SW10",
+            "pin": "4"
+          },
+          {
+            "ref": "SW11",
+            "pin": "3"
+          },
+          {
+            "ref": "SW11",
+            "pin": "4"
+          },
+          {
+            "ref": "SW12",
+            "pin": "3"
+          },
+          {
+            "ref": "SW12",
+            "pin": "4"
+          },
+          {
+            "ref": "SW13",
+            "pin": "3"
+          },
+          {
+            "ref": "SW13",
+            "pin": "4"
+          },
+          {
+            "ref": "SW14",
+            "pin": "3"
+          },
+          {
+            "ref": "SW14",
+            "pin": "4"
+          },
+          {
+            "ref": "SW15",
+            "pin": "3"
+          },
+          {
+            "ref": "SW15",
+            "pin": "4"
+          },
+          {
+            "ref": "U3",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "3"
+          },
+          {
+            "ref": "U3",
+            "pin": "12"
+          },
+          {
+            "ref": "U3",
+            "pin": "21"
+          },
+          {
+            "ref": "ENC1",
+            "pin": "C"
+          },
+          {
+            "ref": "ENC1",
+            "pin": "E"
+          },
+          {
+            "ref": "ENC1",
+            "pin": "L"
+          },
+          {
+            "ref": "ENC1",
+            "pin": "R"
+          },
+          {
+            "ref": "DS1",
+            "pin": "1"
+          },
+          {
+            "ref": "DS1",
+            "pin": "8"
+          },
+          {
+            "ref": "DS1",
+            "pin": "10"
+          },
+          {
+            "ref": "DS1",
+            "pin": "12"
+          },
+          {
+            "ref": "DS1",
+            "pin": "13"
+          },
+          {
+            "ref": "DS1",
+            "pin": "15"
+          },
+          {
+            "ref": "DS1",
+            "pin": "16"
+          },
+          {
+            "ref": "DS1",
+            "pin": "17"
+          },
+          {
+            "ref": "DS1",
+            "pin": "21"
+          },
+          {
+            "ref": "DS1",
+            "pin": "22"
+          },
+          {
+            "ref": "DS1",
+            "pin": "23"
+          },
+          {
+            "ref": "DS1",
+            "pin": "24"
+          },
+          {
+            "ref": "DS1",
+            "pin": "25"
+          },
+          {
+            "ref": "DS1",
+            "pin": "29"
+          },
+          {
+            "ref": "DS1",
+            "pin": "30"
+          },
+          {
+            "ref": "C5",
+            "pin": "2"
+          },
+          {
+            "ref": "C17",
+            "pin": "2"
+          },
+          {
+            "ref": "C6",
+            "pin": "2"
+          },
+          {
+            "ref": "C7",
+            "pin": "2"
+          },
+          {
+            "ref": "C8",
+            "pin": "2"
+          },
+          {
+            "ref": "C9",
+            "pin": "2"
+          },
+          {
+            "ref": "C10",
+            "pin": "2"
+          },
+          {
+            "ref": "R5",
+            "pin": "2"
+          },
+          {
+            "ref": "R9",
+            "pin": "2"
+          },
+          {
+            "ref": "U4",
+            "pin": "2"
+          },
+          {
+            "ref": "C11",
+            "pin": "1"
+          },
+          {
+            "ref": "C12",
+            "pin": "2"
+          },
+          {
+            "ref": "R11",
+            "pin": "2"
+          },
+          {
+            "ref": "U5",
+            "pin": "2"
+          },
+          {
+            "ref": "C14",
+            "pin": "1"
+          },
+          {
+            "ref": "C15",
+            "pin": "2"
+          },
+          {
+            "ref": "R13",
+            "pin": "2"
+          },
+          {
+            "ref": "Q2",
+            "pin": "2"
+          },
+          {
+            "ref": "R14",
+            "pin": "2"
+          },
+          {
+            "ref": "R18",
+            "pin": "1"
+          },
+          {
+            "ref": "SW16",
+            "pin": "3"
+          },
+          {
+            "ref": "SW16",
+            "pin": "4"
+          },
+          {
+            "ref": "SW17",
+            "pin": "3"
+          },
+          {
+            "ref": "SW17",
+            "pin": "4"
+          },
+          {
+            "ref": "SW18",
+            "pin": "3"
+          },
+          {
+            "ref": "SW18",
+            "pin": "4"
+          },
+          {
+            "ref": "U2",
+            "pin": "1"
+          },
+          {
+            "ref": "U2",
+            "pin": "2"
+          },
+          {
+            "ref": "U2",
+            "pin": "3"
+          },
+          {
+            "ref": "U2",
+            "pin": "6"
+          },
+          {
+            "ref": "U2",
+            "pin": "18"
+          },
+          {
+            "ref": "C3",
+            "pin": "1"
+          },
+          {
+            "ref": "C4",
+            "pin": "1"
+          },
+          {
+            "ref": "C18",
+            "pin": "2"
+          },
+          {
+            "ref": "C19",
+            "pin": "2"
+          },
+          {
+            "ref": "U6",
+            "pin": "2"
+          },
+          {
+            "ref": "R24",
+            "pin": "2"
+          },
+          {
+            "ref": "C20",
+            "pin": "2"
+          },
+          {
+            "ref": "U7",
+            "pin": "3"
+          },
+          {
+            "ref": "C21",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "USB5",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "14"
+          },
+          {
+            "ref": "C5",
+            "pin": "1"
+          },
+          {
+            "ref": "U5",
+            "pin": "1"
+          },
+          {
+            "ref": "U5",
+            "pin": "3"
+          },
+          {
+            "ref": "C14",
+            "pin": "2"
+          },
+          {
+            "ref": "SW16",
+            "pin": "L1"
+          },
+          {
+            "ref": "SW17",
+            "pin": "L1"
+          },
+          {
+            "ref": "SW18",
+            "pin": "L1"
+          },
+          {
+            "ref": "R25",
+            "pin": "2"
+          },
+          {
+            "ref": "R23",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "KEY01",
+        "nodes": [
+          {
+            "ref": "SW1",
+            "pin": "1"
+          },
+          {
+            "ref": "SW1",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "5"
+          }
+        ]
+      },
+      {
+        "name": "KEY02",
+        "nodes": [
+          {
+            "ref": "SW2",
+            "pin": "1"
+          },
+          {
+            "ref": "SW2",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "6"
+          }
+        ]
+      },
+      {
+        "name": "KEY03",
+        "nodes": [
+          {
+            "ref": "SW3",
+            "pin": "1"
+          },
+          {
+            "ref": "SW3",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "20"
+          }
+        ]
+      },
+      {
+        "name": "KEY04",
+        "nodes": [
+          {
+            "ref": "SW4",
+            "pin": "1"
+          },
+          {
+            "ref": "SW4",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "19"
+          }
+        ]
+      },
+      {
+        "name": "KEY05",
+        "nodes": [
+          {
+            "ref": "SW5",
+            "pin": "1"
+          },
+          {
+            "ref": "SW5",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "18"
+          }
+        ]
+      },
+      {
+        "name": "KEY06",
+        "nodes": [
+          {
+            "ref": "SW6",
+            "pin": "1"
+          },
+          {
+            "ref": "SW6",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "7"
+          }
+        ]
+      },
+      {
+        "name": "KEY07",
+        "nodes": [
+          {
+            "ref": "SW7",
+            "pin": "1"
+          },
+          {
+            "ref": "SW7",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "10"
+          }
+        ]
+      },
+      {
+        "name": "KEY08",
+        "nodes": [
+          {
+            "ref": "SW8",
+            "pin": "1"
+          },
+          {
+            "ref": "SW8",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "17"
+          }
+        ]
+      },
+      {
+        "name": "KEY09",
+        "nodes": [
+          {
+            "ref": "SW9",
+            "pin": "1"
+          },
+          {
+            "ref": "SW9",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "16"
+          }
+        ]
+      },
+      {
+        "name": "KEY10",
+        "nodes": [
+          {
+            "ref": "SW10",
+            "pin": "1"
+          },
+          {
+            "ref": "SW10",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "15"
+          }
+        ]
+      },
+      {
+        "name": "KEY11",
+        "nodes": [
+          {
+            "ref": "SW11",
+            "pin": "1"
+          },
+          {
+            "ref": "SW11",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "8"
+          }
+        ]
+      },
+      {
+        "name": "KEY12",
+        "nodes": [
+          {
+            "ref": "SW12",
+            "pin": "1"
+          },
+          {
+            "ref": "SW12",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "9"
+          }
+        ]
+      },
+      {
+        "name": "KEY13",
+        "nodes": [
+          {
+            "ref": "SW13",
+            "pin": "1"
+          },
+          {
+            "ref": "SW13",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "11"
+          }
+        ]
+      },
+      {
+        "name": "KEY14",
+        "nodes": [
+          {
+            "ref": "SW14",
+            "pin": "1"
+          },
+          {
+            "ref": "SW14",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "13"
+          }
+        ]
+      },
+      {
+        "name": "KEY15",
+        "nodes": [
+          {
+            "ref": "SW15",
+            "pin": "1"
+          },
+          {
+            "ref": "SW15",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "14"
+          }
+        ]
+      },
+      {
+        "name": "KEY_IRQ",
+        "nodes": [
+          {
+            "ref": "U3",
+            "pin": "1"
+          },
+          {
+            "ref": "R4",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "BANK3",
+        "nodes": [
+          {
+            "ref": "U3",
+            "pin": "4"
+          },
+          {
+            "ref": "SW18",
+            "pin": "1"
+          },
+          {
+            "ref": "SW18",
+            "pin": "2"
+          },
+          {
+            "ref": "R21",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "FLY2_HI",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "2"
+          },
+          {
+            "ref": "C2",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "FLY2_LO",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "3"
+          },
+          {
+            "ref": "C2",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "FLY1_HI",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "4"
+          },
+          {
+            "ref": "C1",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "FLY1_LO",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "5"
+          },
+          {
+            "ref": "C1",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "VBAT",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "6"
+          },
+          {
+            "ref": "C7",
+            "pin": "1"
+          },
+          {
+            "ref": "Q1",
+            "pin": "3"
+          }
+        ]
+      },
+      {
+        "name": "OLED_LOGIC",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "9"
+          },
+          {
+            "ref": "DS1",
+            "pin": "11"
+          },
+          {
+            "ref": "C6",
+            "pin": "1"
+          },
+          {
+            "ref": "U4",
+            "pin": "5"
+          },
+          {
+            "ref": "C12",
+            "pin": "1"
+          },
+          {
+            "ref": "R10",
+            "pin": "1"
+          },
+          {
+            "ref": "C13",
+            "pin": "1"
+          },
+          {
+            "ref": "U6",
+            "pin": "6"
+          },
+          {
+            "ref": "R22",
+            "pin": "2"
+          },
+          {
+            "ref": "C20",
+            "pin": "1"
+          },
+          {
+            "ref": "U7",
+            "pin": "5"
+          },
+          {
+            "ref": "C21",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "OLED_RST",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "14"
+          },
+          {
+            "ref": "U6",
+            "pin": "1"
+          },
+          {
+            "ref": "R22",
+            "pin": "1"
+          },
+          {
+            "ref": "U7",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "ISCREEN",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "26"
+          },
+          {
+            "ref": "R5",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "VCOMH",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "27"
+          },
+          {
+            "ref": "C9",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "PUMP",
+        "nodes": [
+          {
+            "ref": "DS1",
+            "pin": "28"
+          },
+          {
+            "ref": "C8",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "PUMP_EN",
+        "nodes": [
+          {
+            "ref": "R6",
+            "pin": "2"
+          },
+          {
+            "ref": "R7",
+            "pin": "2"
+          },
+          {
+            "ref": "Q2",
+            "pin": "1"
+          },
+          {
+            "ref": "U7",
+            "pin": "4"
+          }
+        ]
+      },
+      {
+        "name": "MANUAL_N",
+        "nodes": [
+          {
+            "ref": "R8",
+            "pin": "2"
+          },
+          {
+            "ref": "R9",
+            "pin": "1"
+          },
+          {
+            "ref": "U6",
+            "pin": "3"
+          }
+        ]
+      },
+      {
+        "name": "VKEEP",
+        "nodes": [
+          {
+            "ref": "U4",
+            "pin": "1"
+          },
+          {
+            "ref": "U4",
+            "pin": "3"
+          },
+          {
+            "ref": "C11",
+            "pin": "2"
+          },
+          {
+            "ref": "D1",
+            "pin": "1"
+          },
+          {
+            "ref": "C18",
+            "pin": "1"
+          },
+          {
+            "ref": "C19",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "FB1",
+        "nodes": [
+          {
+            "ref": "U4",
+            "pin": "4"
+          },
+          {
+            "ref": "R10",
+            "pin": "2"
+          },
+          {
+            "ref": "R11",
+            "pin": "1"
+          },
+          {
+            "ref": "C13",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "FB2",
+        "nodes": [
+          {
+            "ref": "U5",
+            "pin": "4"
+          },
+          {
+            "ref": "R12",
+            "pin": "2"
+          },
+          {
+            "ref": "R13",
+            "pin": "1"
+          },
+          {
+            "ref": "C16",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "VRAW",
+        "nodes": [
+          {
+            "ref": "U5",
+            "pin": "5"
+          },
+          {
+            "ref": "C15",
+            "pin": "1"
+          },
+          {
+            "ref": "R12",
+            "pin": "1"
+          },
+          {
+            "ref": "C16",
+            "pin": "1"
+          },
+          {
+            "ref": "Q1",
+            "pin": "2"
+          },
+          {
+            "ref": "R15",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "GATE",
+        "nodes": [
+          {
+            "ref": "Q1",
+            "pin": "1"
+          },
+          {
+            "ref": "Q2",
+            "pin": "3"
+          },
+          {
+            "ref": "R15",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "IREF",
+        "nodes": [
+          {
+            "ref": "R18",
+            "pin": "2"
+          },
+          {
+            "ref": "U2",
+            "pin": "9"
+          }
+        ]
+      },
+      {
+        "name": "BANK1_B",
+        "nodes": [
+          {
+            "ref": "SW16",
+            "pin": "L2"
+          },
+          {
+            "ref": "U2",
+            "pin": "14"
+          }
+        ]
+      },
+      {
+        "name": "BANK1_G",
+        "nodes": [
+          {
+            "ref": "SW16",
+            "pin": "L3"
+          },
+          {
+            "ref": "U2",
+            "pin": "13"
+          }
+        ]
+      },
+      {
+        "name": "BANK1_R",
+        "nodes": [
+          {
+            "ref": "SW16",
+            "pin": "L4"
+          },
+          {
+            "ref": "U2",
+            "pin": "12"
+          }
+        ]
+      },
+      {
+        "name": "BANK2_B",
+        "nodes": [
+          {
+            "ref": "SW17",
+            "pin": "L2"
+          },
+          {
+            "ref": "U2",
+            "pin": "17"
+          }
+        ]
+      },
+      {
+        "name": "BANK2_G",
+        "nodes": [
+          {
+            "ref": "SW17",
+            "pin": "L3"
+          },
+          {
+            "ref": "U2",
+            "pin": "16"
+          }
+        ]
+      },
+      {
+        "name": "BANK2_R",
+        "nodes": [
+          {
+            "ref": "SW17",
+            "pin": "L4"
+          },
+          {
+            "ref": "U2",
+            "pin": "15"
+          }
+        ]
+      },
+      {
+        "name": "BANK3_B",
+        "nodes": [
+          {
+            "ref": "SW18",
+            "pin": "L2"
+          },
+          {
+            "ref": "U2",
+            "pin": "21"
+          }
+        ]
+      },
+      {
+        "name": "BANK3_G",
+        "nodes": [
+          {
+            "ref": "SW18",
+            "pin": "L3"
+          },
+          {
+            "ref": "U2",
+            "pin": "20"
+          }
+        ]
+      },
+      {
+        "name": "BANK3_R",
+        "nodes": [
+          {
+            "ref": "SW18",
+            "pin": "L4"
+          },
+          {
+            "ref": "U2",
+            "pin": "19"
+          }
+        ]
+      },
+      {
+        "name": "VCAP",
+        "nodes": [
+          {
+            "ref": "U2",
+            "pin": "10"
+          },
+          {
+            "ref": "C4",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "CHARGE",
+        "nodes": [
+          {
+            "ref": "D1",
+            "pin": "2"
+          },
+          {
+            "ref": "R25",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "VSENSE",
+        "nodes": [
+          {
+            "ref": "U6",
+            "pin": "5"
+          },
+          {
+            "ref": "R23",
+            "pin": "2"
+          },
+          {
+            "ref": "R24",
+            "pin": "1"
+          }
+        ]
+      }
+    ],
+    "noConnects": [
+      {
+        "ref": "DS1",
+        "pin": "7"
+      },
+      {
+        "ref": "U2",
+        "pin": "11"
+      },
+      {
+        "ref": "U2",
+        "pin": "22"
+      },
+      {
+        "ref": "U2",
+        "pin": "23"
+      },
+      {
+        "ref": "U2",
+        "pin": "24"
+      },
+      {
+        "ref": "U6",
+        "pin": "4"
+      }
+    ]
+  },
+  "board": {
+    "widthMm": 140,
+    "heightMm": 106,
+    "copperLayers": 2,
+    "rules": {
+      "clearanceMm": 0.2,
+      "trackWidthMm": 0.22,
+      "viaDiameterMm": 0.7,
+      "viaDrillMm": 0.35
+    },
+    "placements": [
+      {
+        "ref": "U1",
+        "position": {
+          "x": 102.5,
+          "y": 10.8
+        }
+      },
+      {
+        "ref": "SW1",
+        "position": {
+          "x": 24,
+          "y": 51
+        }
+      },
+      {
+        "ref": "SW2",
+        "position": {
+          "x": 47,
+          "y": 51
+        }
+      },
+      {
+        "ref": "SW3",
+        "position": {
+          "x": 70,
+          "y": 51
+        }
+      },
+      {
+        "ref": "SW4",
+        "position": {
+          "x": 93,
+          "y": 51
+        }
+      },
+      {
+        "ref": "SW5",
+        "position": {
+          "x": 116,
+          "y": 51
+        }
+      },
+      {
+        "ref": "SW6",
+        "position": {
+          "x": 24,
+          "y": 72
+        }
+      },
+      {
+        "ref": "SW7",
+        "position": {
+          "x": 47,
+          "y": 72
+        }
+      },
+      {
+        "ref": "SW8",
+        "position": {
+          "x": 70,
+          "y": 72
+        }
+      },
+      {
+        "ref": "SW9",
+        "position": {
+          "x": 93,
+          "y": 72
+        }
+      },
+      {
+        "ref": "SW10",
+        "position": {
+          "x": 116,
+          "y": 72
+        }
+      },
+      {
+        "ref": "SW11",
+        "position": {
+          "x": 24,
+          "y": 93
+        }
+      },
+      {
+        "ref": "SW12",
+        "position": {
+          "x": 47,
+          "y": 93
+        }
+      },
+      {
+        "ref": "SW13",
+        "position": {
+          "x": 70,
+          "y": 93
+        }
+      },
+      {
+        "ref": "SW14",
+        "position": {
+          "x": 93,
+          "y": 93
+        }
+      },
+      {
+        "ref": "SW15",
+        "position": {
+          "x": 116,
+          "y": 93
+        }
+      },
+      {
+        "ref": "U3",
+        "position": {
+          "x": 96.5,
+          "y": 34
+        }
+      },
+      {
+        "ref": "ENC1",
+        "position": {
+          "x": 124,
+          "y": 20
+        }
+      },
+      {
+        "ref": "R1",
+        "position": {
+          "x": 119,
+          "y": 34
+        }
+      },
+      {
+        "ref": "R2",
+        "position": {
+          "x": 124,
+          "y": 34
+        }
+      },
+      {
+        "ref": "R3",
+        "position": {
+          "x": 129,
+          "y": 34
+        }
+      },
+      {
+        "ref": "DS1",
+        "position": {
+          "x": 70,
+          "y": 35.52
+        }
+      },
+      {
+        "ref": "C1",
+        "position": {
+          "x": 61.8,
+          "y": 39.8
+        }
+      },
+      {
+        "ref": "C2",
+        "position": {
+          "x": 58.3,
+          "y": 40.9
+        }
+      },
+      {
+        "ref": "C5",
+        "position": {
+          "x": 115.2,
+          "y": 3.2
+        }
+      },
+      {
+        "ref": "C17",
+        "position": {
+          "x": 115.2,
+          "y": 8.25
+        }
+      },
+      {
+        "ref": "C6",
+        "position": {
+          "x": 69.2,
+          "y": 39.65
+        }
+      },
+      {
+        "ref": "C7",
+        "position": {
+          "x": 65.45,
+          "y": 39.65
+        }
+      },
+      {
+        "ref": "C8",
+        "position": {
+          "x": 79.25,
+          "y": 40.95
+        }
+      },
+      {
+        "ref": "C9",
+        "position": {
+          "x": 85.55,
+          "y": 37.5
+        }
+      },
+      {
+        "ref": "C10",
+        "position": {
+          "x": 102.25,
+          "y": 31.1
+        }
+      },
+      {
+        "ref": "R4",
+        "position": {
+          "x": 90.7,
+          "y": 31.25
+        }
+      },
+      {
+        "ref": "R5",
+        "position": {
+          "x": 85.55,
+          "y": 33.7
+        }
+      },
+      {
+        "ref": "R6",
+        "position": {
+          "x": 85.55,
+          "y": 15.1
+        }
+      },
+      {
+        "ref": "R7",
+        "position": {
+          "x": 85.55,
+          "y": 18.4
+        }
+      },
+      {
+        "ref": "R8",
+        "position": {
+          "x": 90.35,
+          "y": 7.0
+        }
+      },
+      {
+        "ref": "R9",
+        "position": {
+          "x": 90.35,
+          "y": 10.25
+        }
+      },
+      {
+        "ref": "U4",
+        "position": {
+          "x": 50,
+          "y": 38
+        }
+      },
+      {
+        "ref": "C11",
+        "position": {
+          "x": 45.75,
+          "y": 37.3
+        }
+      },
+      {
+        "ref": "C12",
+        "position": {
+          "x": 54.25,
+          "y": 37
+        }
+      },
+      {
+        "ref": "R10",
+        "position": {
+          "x": 54.25,
+          "y": 40.1
+        }
+      },
+      {
+        "ref": "R11",
+        "position": {
+          "x": 50,
+          "y": 41.55
+        }
+      },
+      {
+        "ref": "C13",
+        "position": {
+          "x": 54.25,
+          "y": 34
+        }
+      },
+      {
+        "ref": "U5",
+        "position": {
+          "x": 50,
+          "y": 28.4
+        }
+      },
+      {
+        "ref": "C14",
+        "position": {
+          "x": 45.75,
+          "y": 27.7
+        }
+      },
+      {
+        "ref": "C15",
+        "position": {
+          "x": 54.25,
+          "y": 27.4
+        }
+      },
+      {
+        "ref": "R12",
+        "position": {
+          "x": 54.25,
+          "y": 30.5
+        }
+      },
+      {
+        "ref": "R13",
+        "position": {
+          "x": 50,
+          "y": 31.95
+        }
+      },
+      {
+        "ref": "C16",
+        "position": {
+          "x": 54.25,
+          "y": 24.4
+        }
+      },
+      {
+        "ref": "Q1",
+        "position": {
+          "x": 53.5,
+          "y": 19.8
+        }
+      },
+      {
+        "ref": "Q2",
+        "position": {
+          "x": 52.9,
+          "y": 12.8
+        }
+      },
+      {
+        "ref": "R14",
+        "position": {
+          "x": 90.35,
+          "y": 18.4
+        }
+      },
+      {
+        "ref": "R15",
+        "position": {
+          "x": 50.35,
+          "y": 22.45
+        }
+      },
+      {
+        "ref": "R16",
+        "position": {
+          "x": 39,
+          "y": 31
+        }
+      },
+      {
+        "ref": "R17",
+        "position": {
+          "x": 39,
+          "y": 35
+        }
+      },
+      {
+        "ref": "R18",
+        "position": {
+          "x": 16.7,
+          "y": 34.95
+        }
+      },
+      {
+        "ref": "SW16",
+        "position": {
+          "x": 12,
+          "y": 19
+        }
+      },
+      {
+        "ref": "R19",
+        "position": {
+          "x": 12,
+          "y": 10
+        }
+      },
+      {
+        "ref": "SW17",
+        "position": {
+          "x": 28,
+          "y": 19
+        }
+      },
+      {
+        "ref": "R20",
+        "position": {
+          "x": 28,
+          "y": 10
+        }
+      },
+      {
+        "ref": "SW18",
+        "position": {
+          "x": 44,
+          "y": 19
+        }
+      },
+      {
+        "ref": "R21",
+        "position": {
+          "x": 44,
+          "y": 10
+        }
+      },
+      {
+        "ref": "U2",
+        "position": {
+          "x": 23,
+          "y": 33
+        }
+      },
+      {
+        "ref": "C3",
+        "position": {
+          "x": 16.7,
+          "y": 30.5
+        }
+      },
+      {
+        "ref": "C4",
+        "position": {
+          "x": 16.7,
+          "y": 38.25
+        }
+      },
+      {
+        "ref": "D1",
+        "position": {
+          "x": 40.65,
+          "y": 26.85
+        }
+      },
+      {
+        "ref": "R25",
+        "position": {
+          "x": 40.65,
+          "y": 39.45
+        }
+      },
+      {
+        "ref": "C18",
+        "position": {
+          "x": 32.23,
+          "y": 34.15
+        }
+      },
+      {
+        "ref": "C19",
+        "position": {
+          "x": 7.5,
+          "y": 34.15
+        }
+      },
+      {
+        "ref": "U6",
+        "position": {
+          "x": 85.55,
+          "y": 8
+        }
+      },
+      {
+        "ref": "R22",
+        "position": {
+          "x": 85.55,
+          "y": 3.6
+        }
+      },
+      {
+        "ref": "R23",
+        "position": {
+          "x": 90.35,
+          "y": 13.5
+        }
+      },
+      {
+        "ref": "R24",
+        "position": {
+          "x": 85.55,
+          "y": 11.8
+        }
+      },
+      {
+        "ref": "C20",
+        "position": {
+          "x": 89.7,
+          "y": 3.8
+        }
+      },
+      {
+        "ref": "U7",
+        "position": {
+          "x": 85.55,
+          "y": 23.5
+        }
+      },
+      {
+        "ref": "C21",
+        "position": {
+          "x": 90.35,
+          "y": 22.55
+        }
+      }
+    ],
+    "holes": [
+      {
+        "x": 5,
+        "y": 5,
+        "diameterMm": 3.3
+      },
+      {
+        "x": 5,
+        "y": 53,
+        "diameterMm": 3.3
+      },
+      {
+        "x": 5,
+        "y": 101,
+        "diameterMm": 3.3
+      },
+      {
+        "x": 135,
+        "y": 5,
+        "diameterMm": 3.3
+      },
+      {
+        "x": 135,
+        "y": 53,
+        "diameterMm": 3.3
+      },
+      {
+        "x": 135,
+        "y": 101,
+        "diameterMm": 3.3
+      }
+    ]
+  },
+  "libraries": [
+    {
+      "kind": "symbol",
+      "nickname": "One",
+      "uri": "${KIPRJMOD}/One.kicad_sym"
+    },
+    {
+      "kind": "footprint",
+      "nickname": "One",
+      "uri": "${KIPRJMOD}/One.pretty"
+    }
+  ]
+}
