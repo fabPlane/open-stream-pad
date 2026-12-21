@@ -20,7 +20,7 @@ rect(0,0,235,158,'#f1f5f1');rect(0,0,235,25,dark)
 text(8,8,'OPEN STREAM PAD     /     DIRECT 02                                          ASSEMBLY REVIEW',2.2,green,700)
 text(8,19,'Placement and mounting',6.6,white,700)
 text(227,10,'TOP SIDE     /     USB-C AT REAR',2.4,white,700,'end')
-text(227,18,'140 × 106 mm     /     CPL R3',2.5,green,400,'end')
+text(227,18,'140 × 106 mm     /     CPL R3     /     R25 C17914',2.5,green,400,'end')
 svg.append('<g transform="translate(8,35)">')
 rect(0,0,140,106,'#194938')
 for g in many(board,'gr_circle'):
@@ -89,7 +89,7 @@ note(37,'01   /   OLED flex',[
     'Pin 1 on the left. Solder all 30 contacts.',
     'Pad centers run from X 59.85 to 80.15 mm',
     'at Y 35.52 mm on a 0.70 mm pitch.',
-    'Confirm local soldering and adhesive retention.'])
+    'Confirm factory soldering and glass retention.'])
 note(77,'02   /   USB-C controller',[
     'Seat the XIAO flat. Solder all 14 edge pads.',
     'USB-C faces out over the rear edge.',

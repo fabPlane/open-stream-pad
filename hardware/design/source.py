@@ -113,7 +113,7 @@ part('Al_6x5','C',{1:'POS',2:'NEG'},[(1,-2.75,0,(3.5,1.8),0),(2,2.75,0,(3.5,1.8)
      (-4.83,-3.65,4.83,3.65),(0,-4.14),label('+',-3.88,-2.24,s=1.1)+rect(-3.3,-3.3,3.3,3.3,'F.Fab'))
 (root/'One.kicad_sym').write_text('(kicad_symbol_lib(version 20231120)(generator "one")\n'+'\n'.join(symbols.values())+')')
 nets={};components=[];nc=[];placements=[];parts={}
-electrical={'C7469982':'220uF 10V','C269518':'95.3k','C245453':'130R','C21190':'1k','C1588':'1nF','C15849':'1uF','C14663':'100nF','C33546011':'4.7uF','C126591':'2.2uF','C310283':'620k','C25804':'10k','C23162':'4.7k','C22989':'28k','C2933211':'37.4k','C22975':'2k'}
+electrical={'C7469982':'220uF 10V','C269518':'95.3k','C17914':'130R','C21190':'1k','C1588':'1nF','C15849':'1uF','C14663':'100nF','C33546011':'4.7uF','C126591':'2.2uF','C310283':'620k','C25804':'10k','C23162':'4.7k','C22989':'28k','C2933211':'37.4k','C22975':'2k'}
 def place(ref,name,value,sku,at,node):
     components.append(dict(fields=dict(LCSC=sku,MPN=value),ref=ref,value=electrical.get(sku,value),footprint='One:'+name,libSource=dict(lib='One',part=name)))
     placements.append(dict(ref=ref,position=dict(x=at[0],y=at[1])))
@@ -203,7 +203,7 @@ place('C3','Cap_0603','CL10A105KB8NNNC','C15849',(16.7,30.5),{1:G,2:V})
 place('C4','Cap_0603','CL10A105KB8NNNC','C15849',(16.7,38.25),{1:G,2:'VCAP'})
 # D1 blocks discharge toward USB. R25 limits charge current. Store energy BEFORE U4.
 place('D1','SOD123','BAT54W','C7502705',(40.65,26.85),{1:'VKEEP',2:'CHARGE'})
-place('R25','Res_1206','CR1206F130RP05Z','C245453',(40.65,39.45),{1:'CHARGE',2:'USB5'})
+place('R25','Res_1206','1206W4F1300T5E','C17914',(40.65,39.45),{1:'CHARGE',2:'USB5'})
 for i,x in [(18,32.23),(19,7.5)]:
     place('C'+str(i),'Al_6x5','FVH010ADA221M0654','C7469982',(x,34.15),{1:'VKEEP',2:G})
 # Active low hardware reset on USB loss. Leave CT open for the 12-28 ms release delay.

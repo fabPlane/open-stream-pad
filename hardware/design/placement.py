@@ -11,6 +11,9 @@ for row in rows:
     assert [float(row['PosX']),-float(row['PosY'])]==p['xy']
     assert p['label']==row['Val'] and p['footprint']==row['Package']
 dest=root.parent/'manufacturing'
+assert parts['R25']==dict(mpn='1206W4F1300T5E', label='130R', sku='C17914', xy=[40.65,39.45], footprint='Res_1206')
+assert parts['DS1']['sku']=='C18723026' and parts['U1']['sku']=='C17209540'
+assert len({p['sku'] for p in parts.values()})==28
 group={}
 with (dest/'CPL_Direct02_R3.csv').open('w',encoding='utf-8-sig',newline='') as out:
     w=csv.writer(out)
@@ -26,22 +29,12 @@ with (dest/'BOM_Direct02.csv').open('w',encoding='utf-8-sig',newline='') as out:
 # The release archive is built only from the checked route-mode drill and Gerber set.
 files=sorted((root/'checks/cam-review').iterdir())
 assert len(files)==11 and all(f.is_file() for f in files)
-with zipfile.ZipFile(dest/'Gerber_Direct02.zip','w',zipfile.ZIP_DEFLATED) as z:
-    for f in files:z.write(f,f.name)
+# Preserve an already verified ZIP exactly, including timestamps and compression.
+archive=dest/'Gerber_Direct02.zip'
+if not archive.exists():
+    with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
+        for f in files:z.write(f,f.name)
 with zipfile.ZipFile(dest/'Gerber_Direct02.zip') as z:
-    assert len(z.namelist())==11
+    assert sorted(z.namelist())==[f.name for f in files]
     for n in z.namelist(): assert z.read(n)==(root/'checks/cam-review'/n).read_bytes()
 print(len(group),'stock numbers',len(parts),'placements. All 11 Gerber/drill files match CAM inputs.')
-
-# Optional alternate quote only if the factory declines the post-reflow operation.
-alt=root/'checks/optional-without-display'
-alt.mkdir(exist_ok=True)
-for kind in ('CPL_Direct02_R3','BOM_Direct02'):
-    with (dest/(kind+'.csv')).open(encoding='utf-8-sig',newline='') as f:
-        rows=list(csv.DictReader(f))
-    extra=[r for r in rows if r['Designator']=='DS1']
-    assert len(extra)==1
-    with (alt/(kind+'_omit_DS1.csv')).open('w',encoding='utf-8-sig',newline='') as f:
-        w=csv.DictWriter(f,fieldnames=rows[0].keys())
-        w.writeheader()
-        w.writerows(r for r in rows if r['Designator']!='DS1')

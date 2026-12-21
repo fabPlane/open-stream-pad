@@ -1,13 +1,15 @@
 # Direct 02 readiness • 21 December 2026
 
-**Hold the batch.** The electronic design, firmware and manufacturing data were revised and checked. No powered results or assembler acceptance are on file. PCB `67f294570f35`, schematic `37b71423003a`, placement R3.
+**Hold the batch.** The electronic design, firmware and manufacturing data were revised and checked. No powered results or assembler acceptance are on file. PCB `b68f96476384`, schematic `cc9d8c38f1d9`, placement R3.
+
+The 21 December 2026 JLCPCB quote included all 28 part numbers and 76 placements per board. R25 now matches the selected UNI-ROYAL 1206W4F1300T5E (C17914, 130 Ω, 1%, 250 mW). Routing, drill files and placement are unchanged. Stock was available at the time of the quote. The OLED still requires special handling and factory approval.
 
 | Finding on Direct 01 | Change in Direct 02 | Before batch release |
 |---|---|---|
 | USB removal could collapse the display logic rail too early | D1 isolates C18/C19 from USB5. R25 limits charging. U6 senses USB5 independently of firmware. It asserts reset and U7 turns off the pump switch and bus pull-ups on undervoltage. | Capture reset, VDD, VBAT and VCC on active unplug, slow voltage loss and quick reconnect. Confirm discharge timing with the panel supplier. |
 | Divider voltage at the reset pin had limited margin | D2 now requests release at U6 MR. R22 pulls the open-drain reset directly to the OLED rail. | Measure reset at R22 pad 1. Verify high ≥ 0.8 × VDD and low ≤ 0.2 × VDD. |
 | Display blanking left the pump enabled, and diagnostics could relight during suspend | Both modes now send display-off and pump-disable commands, wait at least 120 ms and turn off the bias supply. Wake restarts initialization. | Check suspend current on a real host, both modes and repeated wakeups. |
-| Flex attachment required special handling | Prepared a [factory approval sheet](assembly-review.pdf) and a [separate local attachment option](../hardware/checks/optional-without-display/README.md). | Confirm tail orientation, contact face, retention method and the solder process before ordering. |
+| Flex attachment required special handling | Prepared a [factory approval sheet](assembly-review.pdf) requiring factory installation of all 76 components. | Confirm tail orientation, contact face, retention method and the solder process before ordering. |
 
 ## What passed
 

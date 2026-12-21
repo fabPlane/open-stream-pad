@@ -8,5 +8,6 @@ PASS all CPL datums and eight prescribed rotations. Confirm model offsets with a
 PASS no via drills in SMT lands. Smallest nominal drill-to-land gap 0.455 mm.
 PASS six 3.3 mm case fastener holes and matching case centers.
 PASS no vias under center of XIAO or glass. DS1 row pitch, contact stations and no-paste mask checked.
-PASS 28 BOM lines, 76 placements, alternate 75-part list omits DS1 only. 30 OLED mask openings, zero paste.
+PASS All 76 PCB part fields match design data. BOM, R3 placement and Gerber ZIP match the 21 Dec 2026 assembly selection.
+PASS 28 BOM lines, 76 placements, R25 C17914 130R, DS1 and U1 included. 30 OLED mask openings, zero paste.
 PASS UF2 build marker and 100 mA USB template. Confirm actual enumeration and current on a sample.

@@ -97,15 +97,31 @@ for bline in bom:
   assert bline['LCSC Part #']==part['fields']['LCSC']==p[ref]['sku']
   assert bline['Comment']==part['fields']['MPN']==p[ref]['mpn']
   assert bline['Footprint']==part['footprint'].split(':')[1]==p[ref]['footprint']
-for kind,rows in [('BOM_Direct02',bom),('CPL_Direct02_R3',cpl)]:
- assert csvrows('checks/optional-without-display/'+kind+'_omit_DS1.csv')==[r for r in rows if r['Designator']!='DS1']
+assert len(cpl)==len(set(r['Designator'] for r in cpl))==76
+assert len({b['LCSC Part #'] for b in bom})==28
+assert p['R25']==dict(mpn='1206W4F1300T5E', label='130R', sku='C17914', xy=[40.65,39.45], footprint='Res_1206')
+assert p['DS1']['sku']=='C18723026' and p['U1']['sku']=='C17209540'
 for layer,expected in [('F_Mask.gts',30),('F_Paste.gtp',0)]:
  ger=(out/'cam-review'/('board-'+layer)).read_text()
  groups=dict(re.findall(r'%TO.C,([^*]+)\*%(.*?)%TD\*%',ger,re.S))
  assert groups.get('DS1','').count('D03*')==expected
  assert groups['U1'].count('D03*')==14
  assert all(groups[r].count('D03*')==2 for r in ('D1','C18','C19'))
-print('PASS 28 BOM lines, 76 placements, alternate 75-part list omits DS1 only. 30 OLED mask openings, zero paste.')
+# The December 2026 assembly selection uses exactly this BOM, placement and fabrication set.
+# Recheck all part matches and placements before recording a new quote baseline.
+quoted={
+ 'BOM_Direct02.csv':'63bbe534833c648763c03e623989e7b6a2cd7235b26ddb29c6bebdf802d85f03',
+ 'CPL_Direct02_R3.csv':'c5b814deaccf84c2d77312302a8400c358d17202c57370ef602a472099b8f07d',
+ 'Gerber_Direct02.zip':'2dc2f03b1526b7f60417fe6be4d88f88de2d925e5995bb1be948b6e896bfa5f5',
+}
+for name,digest in quoted.items():
+ assert hashlib.sha256((root/'../manufacturing'/name).read_bytes()).hexdigest()==digest, name
+for fp in allof(b,'footprint'):
+ fields={v[1]:v[2] for v in allof(fp,'property')}
+ ref=fields['Reference']
+ assert (fields['LCSC'],fields['MPN'],fields['Value'])==(p[ref]['sku'],p[ref]['mpn'],p[ref]['label']),ref
+print('PASS All 76 PCB part fields match design data. BOM, R3 placement and Gerber ZIP match the 21 Dec 2026 assembly selection.')
+print('PASS 28 BOM lines, 76 placements, R25 C17914 130R, DS1 and U1 included. 30 OLED mask openings, zero paste.')
 uf=Path('../firmware/runtime/XIAO.uf2').read_bytes()
 blob=b''.join(uf[i+32:i+32+struct.unpack_from('<I',uf,i+16)[0]]for i in range(0,len(uf),512))
 assert b'Seeed XIAO nRF52840 Sense' in blob and b'Adafruit CircuitPython 10.3.1' in blob

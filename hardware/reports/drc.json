@@ -669,7 +669,7 @@
     "skippedExamples": []
   },
   "projectDependencies": {
-    "revision": "69dd2f95833ce2ca2ddfffc49012bc3a296fd8c7cf3b1feeb50ae17aeb079082",
+    "revision": "79ef661758aa03848e7a0afc1b75ad20b0f046bcb373f9b368df267ba0af423a",
     "files": [
       {
         "path": "board.kicad_dru",
@@ -681,11 +681,11 @@
       },
       {
         "path": "board.kicad_sch",
-        "sha256": "37b71423003ac70ff50032d01d9a2a51a61122a316379af05f8fce2e9db218c1"
+        "sha256": "cc9d8c38f1d9e7dfc2541472daa400b2e4a364beecd5f27c3df03b3f5c611fcd"
       },
       {
         "path": "circuit.netlist.json",
-        "sha256": "ea2d7f57d7253acc2eaee6a6940b5e36dac9c22ab94ad4b065f7ac12ff4201d2"
+        "sha256": "c9be6b3c049645c38879eb66a6f464e108cb117d5f36982d09930f4b80356152"
       },
       {
         "path": "fp-lib-table",
@@ -773,7 +773,7 @@
   },
   "schematicHierarchy": {
     "scope": "complete saved hierarchy",
-    "aggregateRevision": "0b928d96fba7e1079c64a82b671988fd3db031a438de87a0221110dd26809f98",
+    "aggregateRevision": "e79fb2d4f59bf532cb44834bc0abf355911dad81a42cd62c56acd574ef7dec46",
     "referencedSheetCount": 1,
     "complete": true,
     "source": {
@@ -1912,7 +1912,7 @@
   "raw": {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-21T18:24:59",
+    "date": "2026-12-21T19:30:56",
     "ignored_checks": [
       {
         "description": "Footprint has no courtyard defined",
@@ -1947,14 +1947,14 @@
   },
   "schematicParityChecked": true,
   "pcbRevision": {
-    "sha256": "67f294570f35915de6dcda19da9ff32f2382827426432f35a6aab7d38f6ae992",
-    "bytes": 903757
+    "sha256": "b68f9647638425a6dcdca55b27b6dc6ad9e30c2908cfe0a00e0d30d5fe7b1ecd",
+    "bytes": 903755
   },
   "checkScope": {
     "cli": "10.99.0",
     "severity": "project",
     "parity": true,
     "refill": true,
-    "dependencies": "69dd2f95833ce2ca2ddfffc49012bc3a296fd8c7cf3b1feeb50ae17aeb079082"
+    "dependencies": "79ef661758aa03848e7a0afc1b75ad20b0f046bcb373f9b368df267ba0af423a"
   }
 }

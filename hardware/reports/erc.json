@@ -7,7 +7,7 @@
   "raw": {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-21T18:25:01",
+    "date": "2026-12-21T19:30:58",
     "ignored_checks": [
       {
         "description": "Global label only appears once in the schematic",
@@ -42,7 +42,7 @@
     "source": "board.kicad_sch"
   },
   "projectDependencies": {
-    "revision": "69dd2f95833ce2ca2ddfffc49012bc3a296fd8c7cf3b1feeb50ae17aeb079082",
+    "revision": "79ef661758aa03848e7a0afc1b75ad20b0f046bcb373f9b368df267ba0af423a",
     "files": [
       {
         "path": "board.kicad_dru",
@@ -54,11 +54,11 @@
       },
       {
         "path": "board.kicad_sch",
-        "sha256": "37b71423003ac70ff50032d01d9a2a51a61122a316379af05f8fce2e9db218c1"
+        "sha256": "cc9d8c38f1d9e7dfc2541472daa400b2e4a364beecd5f27c3df03b3f5c611fcd"
       },
       {
         "path": "circuit.netlist.json",
-        "sha256": "ea2d7f57d7253acc2eaee6a6940b5e36dac9c22ab94ad4b065f7ac12ff4201d2"
+        "sha256": "c9be6b3c049645c38879eb66a6f464e108cb117d5f36982d09930f4b80356152"
       },
       {
         "path": "fp-lib-table",
@@ -149,10 +149,10 @@
     "source": "packaged-kicad-cli",
     "scope": "complete saved hierarchy",
     "applicability": true,
-    "checkedRevision": "0b928d96fba7e1079c64a82b671988fd3db031a438de87a0221110dd26809f98",
-    "currentRevision": "0b928d96fba7e1079c64a82b671988fd3db031a438de87a0221110dd26809f98",
+    "checkedRevision": "e79fb2d4f59bf532cb44834bc0abf355911dad81a42cd62c56acd574ef7dec46",
+    "currentRevision": "e79fb2d4f59bf532cb44834bc0abf355911dad81a42cd62c56acd574ef7dec46",
     "revisionStable": true,
-    "capturedAt": "2026-12-21T11:25:02.043Z",
+    "capturedAt": "2026-12-21T12:30:58.949Z",
     "kicadCli": {
       "path": "kicad-cli",
       "version": "10.99.0"
@@ -169,9 +169,7 @@
       "referencedFiles": [
         "board.kicad_sch"
       ],
-      "orphanFiles": [
-        ".fp-pcb/rejected/8e858ddd.kicad_sch"
-      ],
+      "orphanFiles": [],
       "sheets": [
         {
           "hierarchyPath": "/",

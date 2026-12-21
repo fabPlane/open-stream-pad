@@ -6,7 +6,7 @@ A 15-key USB-C macropad for streaming, editing and music, designed in [Fabdesk](
 
 [Simulated demo](renders/demo.mp4) · [Schematic](docs/schematic.pdf) · [PCB layout](renders/top.png) · [Printable case](enclosure/)
 
-> **Direct 02 prototype.** The board passes KiCad routing and electrical checks. No powered board has been verified yet. Confirm OLED and controller assembly with the factory, then test power and case fit on one unit before ordering a batch. [Review the checks before ordering.](docs/status.md)
+> **Direct 02 prototype.** The board passes KiCad routing and electrical checks. No powered board has been verified yet. The [full assembly files](manufacturing/) use R25 C17914. Get factory approval for the OLED and controller, then test one unit before ordering a batch. [Review the checks before ordering.](docs/status.md)
 
 ## Project files
 
