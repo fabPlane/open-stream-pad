@@ -1,5 +1,8 @@
 # Print the Direct 02 case (enclosure B)
 
+> [!CAUTION]
+> **Do not order Direct 02.** The two mounting slots for the volume encoder (ENC1) are too far apart. The encoder may not seat on the PCB. This affects all Direct 02 fabrication files, including the R25 update. Hold any saved quote and wait for a corrected revision. [Read the engineering notice.](../docs/status.md)
+
 Start with [the fit tests](fit-tests/), then print the [round case and caps](round/). The [square lid and keys](square/) are optional. [Label sheets](labels/) print at 100%.
 
 Use millimeters. The 148 × 114 mm enclosure fits the 140 × 106 mm Direct 02 design in CAD. The tray and lid are 20 mm high together, or 32.7 mm to the top of the dial. Each STL contains one physical piece. The default round version requires the following quantities.

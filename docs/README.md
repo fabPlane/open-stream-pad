@@ -1,5 +1,8 @@
 # Documentation
 
+> [!CAUTION]
+> **Do not order Direct 02.** The two mounting slots for the volume encoder (ENC1) are too far apart. The encoder may not seat on the PCB. This affects all Direct 02 fabrication files, including the R25 update. Hold any saved quote and wait for a corrected revision. [Read the engineering notice.](status.md)
+
 | Start here | What to check |
 | --- | --- |
 | [Prototype status](status.md) | Completed checks and open questions |

@@ -1,5 +1,12 @@
 # Direct 02 readiness • 21 December 2026
 
+> [!CAUTION]
+> **Do not order Direct 02.** The two mounting slots for the volume encoder (ENC1) are too far apart. The encoder may not seat on the PCB. This affects all Direct 02 fabrication files, including the R25 update. Hold any saved quote and wait for a corrected revision.
+
+The [ALPS EC11N1525404 mounting drawing](https://tech.alpsalpine.com/e/products/detail/EC11N1525404/) gives 12.5 mm across the two outer edges. With two 1.5 mm wide openings, the centers are 11.0 mm apart. Direct 02 used 12.5 mm between centers, an offset of 0.75 mm on each side. The drill file and copper pads need to change together. Passing electrical checks did not verify the fit.
+
+The dial underside also needs more clearance for the full push stroke. Hold off on printing the dial. The display attachment, complete factory soldering and powered operation remain unverified.
+
 **Hold the batch.** The electronic design, firmware and manufacturing data were revised and checked. No powered results or assembler acceptance are on file. PCB `b68f96476384`, schematic `cc9d8c38f1d9`, placement R3.
 
 The 21 December 2026 JLCPCB quote included all 28 part numbers and 76 placements per board. R25 now matches the selected UNI-ROYAL 1206W4F1300T5E (C17914, 130 Ω, 1%, 250 mW). Routing, drill files and placement are unchanged. Stock was available at the time of the quote. The OLED still requires special handling and factory approval.

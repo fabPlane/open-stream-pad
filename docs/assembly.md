@@ -1,5 +1,8 @@
 # Direct 02 assembly review • full build
 
+> [!CAUTION]
+> **Do not order Direct 02.** The two mounting slots for the volume encoder (ENC1) are too far apart. The encoder may not seat on the PCB. This affects all Direct 02 fabrication files, including the R25 update. Hold any saved quote and wait for a corrected revision. [Read the engineering notice.](status.md)
+
 Use this draft to review assembly with the manufacturer. [Placement drawing](placement.svg) · [BOM](../manufacturing/BOM_Direct02.csv) · [CPL R3](../manufacturing/CPL_Direct02_R3.csv)
 
 Please confirm that all five 140 × 106 mm boards will be delivered depaneled, with every one of the 76 components installed and soldered. Do not ship loose components or substitute parts. Please flag any additional steps and charges before proceeding.

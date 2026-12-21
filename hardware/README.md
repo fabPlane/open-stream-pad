@@ -1,5 +1,8 @@
 # Hardware
 
+> [!CAUTION]
+> **Do not order Direct 02.** The two mounting slots for the volume encoder (ENC1) are too far apart. The encoder may not seat on the PCB. This affects all Direct 02 fabrication files, including the R25 update. Hold any saved quote and wait for a corrected revision. [Read the engineering notice.](../docs/status.md)
+
 Open this folder in [Fabdesk](https://github.com/fabPlane/fabdesk), or open [board.kicad_pro](board.kicad_pro) in KiCad. These files were checked with KiCad 10.99.0. Keep the local footprint and symbol libraries beside the project.
 
 | Top | Bottom |
