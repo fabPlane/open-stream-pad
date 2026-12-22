@@ -117,8 +117,8 @@ note(102,'03   /   Check before release',[
     'Bank LED common anode is the lower right',
     'inner lead marked +. Fit R25 as C17914.',
     'ENC1 slots on 11 mm centers. Solder both.'])
-rect(156,131,71,10,'#fce9c8',1)
-text(191.5,137.1,'HOLD   /   FACTORY REVIEW + POWER TEST',2.28,'#764008',700,'middle')
+rect(156,131,71,10,'#dfeae3',1)
+text(191.5,137.1,'PENDING   /   FACTORY REVIEW + POWER TEST',2.28,'#19352b',700,'middle')
 text(8,150,'Top left is (0, 0) mm. X increases right. Y increases down. The placement CSV uses negative Y. Component outlines are nominal.',2.38,muted)
 svg.append('</svg>')
 (root.parent/'docs/placement.svg').write_text(''.join(svg))
