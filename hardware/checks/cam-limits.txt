@@ -1,15 +1,15 @@
 Nominal, no growth. XY per axis 0.00000, copper edge +0.000 mm.
-Minimum hole-to-edge distance, mm. Component 0.2999, via 0.1745.
-Maximum via ring breaks per layer, F/In1/In2/B. 0 0 0 0
+Minimum hole-to-edge distance, mm. Component 0.2999, via 0.1749.
+Maximum via ring breaks per layer, F/B. 0 0
 Radial limit and etch loss. XY per axis 0.05303, copper edge -0.022 mm.
-Minimum hole-to-edge distance, mm. Component 0.1379, via 0.0125.
-Maximum via ring breaks per layer, F/In1/In2/B. 0 0 0 0
+Minimum hole-to-edge distance, mm. Component 0.1379, via 0.0130.
+Maximum via ring breaks per layer, F/B. 0 0
 Independent axes, no etch loss. XY per axis 0.07500, copper edge +0.000 mm.
-Minimum hole-to-edge distance, mm. Component 0.1289, via 0.0035.
-Maximum via ring breaks per layer, F/In1/In2/B. 0 0 0 0
+Minimum hole-to-edge distance, mm. Component 0.1289, via 0.0039.
+Maximum via ring breaks per layer, F/B. 0 0
 Independent axes and etch loss. XY per axis 0.07500, copper edge -0.022 mm.
 Minimum hole-to-edge distance, mm. Component 0.1069, via 0.0000.
-Maximum via ring breaks per layer, F/In1/In2/B. 217 109 109 219
+Maximum via ring breaks per layer, F/B. 57 57
 LIMIT. Simultaneous 0.075 mm errors on both axes move a drill 0.106 mm radially.
 At +0.13 mm diameter and 0.022 mm loss per copper edge this exceeds some via lands.
 A broken ring in this model does not by itself prove an electrical open.

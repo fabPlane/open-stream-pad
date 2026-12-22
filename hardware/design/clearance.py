@@ -1,4 +1,4 @@
-"""Independent manufacturing geometry review of the saved four-layer board. Dimensions in mm.
+"""Independent manufacturing geometry review of the saved two-layer board. Dimensions in mm.
 Also checks same-net edge pairs that ordinary DRC need not cover. Use alongside review.py and CAM probes.
 """
 import sys,json,math,itertools
@@ -38,7 +38,7 @@ def survey(project):
    areas.extend(list(sh.get_parts(p)))
   assert len(areas)>0 and one(z,'net')=='GND'
   planes[layer]=sh.union_all(areas)
- assert set(planes)=={'In1.Cu','In2.Cu'}
+ assert set(planes)=={'F.Cu','B.Cu'}
  for i,t in enumerate(many(doc,'segment')):
   name=one(t,'net')+'#'+str(i)
   signals[name]=LineString([coords(t,'start'),coords(t,'end')]).buffer(one(t,'width')/2,quad_segs=12)
@@ -70,8 +70,10 @@ def survey(project):
   assert (w-d)/2>=.17
  for i,p in enumerate(many(doc,'gr_circle')):
   ctr=Point(*coords(p,'center'))
-  holes['M'+str(i)]=ctr.buffer(1.65,quad_segs=32)
- assert (len(pads),len(paste),len(holes),len(npth),len(ring))==(365,244,127,30,91)
+  radius=math.dist(coords(p,'center'),coords(p,'end'))
+  assert min(abs(radius-1.65),abs(radius-2.10))<.0001
+  holes['M'+str(i)]=ctr.buffer(radius,quad_segs=32)
+ assert (len(pads),len(paste),len(holes),len(npth),len(ring))==(230,135,133,30,95)
  assert len([k for k in paste if k.startswith('U1.')])==14 and not any(k.startswith('DS1.') for k in paste)
  def minimum(a,b=None):
   second=b if b is not None else a

@@ -1,7 +1,24 @@
-PASS 150 RGB bank-transfer cuts. No two groups enabled, invalid settings rejected, full-white bounded.
-PASS OLED at all 133 transfer positions, before acceptance and after lost ACK, including sleep.
-PASS 1,751 one-millisecond suspend and wake offsets through startup and the first frame.
-PASS retry edge holds, dispatch recheck for queued keyboard and media, direct hold timing, held resume and double shutdown NACK.
-PASS RGB interlock on NACK, lost ACK and corrupt registers. Direct OLED restart during U3 failure. Slow standby within drain.
-PASS HID loss and release retries, unplug with queued chord, simultaneous bank+key, stuck inputs, expander and OLED recovery, high-rate encoder.
-Virtual elapsed 24.03 hours. Seed 53509 {'key-init': 2, 'key': 8417, 'scans': 22399007, 'rgb': 7683, 'checks': 251595, 'oled-init': 1, 'chunks': 3154128, 'awake': 10503, 'down-before': 7939, 'down': 218830, 'down-after': 7787, 'up': 218830, 'release-before': 8008, 'release-after': 1, 'off': 13540, 'rgb-lost': 7976, 'readback': 7957, 'after-color': 4, 'off-lost': 4, 'standby': 14983, 'oled': 7627}
+ENC1 at -0.08 mm finished width and +/-0.075 mm on BOTH axes.
+Nominal ALPS rectangular cutout 0.05487 mm. Nominal lead 0.05533 mm.
+Before component variation. Tight fit. Require an actual EC11N1525404 insertion test.
+Nominal rings on F. Component 0.2999 mm, via 0.1744 mm.
+Assumed global drill diameter growth +0.130 mm. Radial registration 0.075 mm.
+All-layer minimum annular margin lower estimate before etch 0.0349 mm.
+With 0.022 mm per-side copper loss 0.0129 mm. No allowance for an additional layer shift.
+For +/-0.075 mm independently on both axes, before etch 0.0039 mm.
+These are stress margins, not a guaranteed finished ring. Confirm tool compensation with the fabricator.
+Pass 48 angles. Copper edge -0.022 mm, drill radius -0.040 mm, smallest ring 0.1179 mm.
+Pass 48 angles. Copper edge -0.022 mm, drill radius +0.065 mm, smallest ring 0.0129 mm.
+Pass 48 angles. Copper edge +0.022 mm, drill radius -0.040 mm, smallest ring 0.1619 mm.
+Pass 48 angles. Copper edge +0.022 mm, drill radius +0.065 mm, smallest ring 0.0569 mm.
+All 192 cases retained 51 contact sets. Correlated offsets only.
+Model only. 159 vias, 95 component holes and 30 locators.
+Offsets independently +/-0.075 mm on each axis. No additional layer misalignment.
+Component and locator diameter changes -0.08 or +0.13 mm. Via 0.35 or 0.40 mm.
+The two via sizes are assumptions. JLCPCB controls pad hole and via tooling differently.
+PASS 64 sets. Copper edge -0.022 mm, via drill 0.35 mm. Minimum ring 0.0469 mm.
+PASS 64 sets. Copper edge -0.022 mm, via drill 0.40 mm. Minimum ring 0.0219 mm.
+PASS 64 sets. Copper edge +0.022 mm, via drill 0.35 mm. Minimum ring 0.0909 mm.
+PASS 64 sets. Copper edge +0.022 mm, via drill 0.40 mm. Minimum ring 0.0659 mm.
+PASS 256 independent drill scenarios with the same 51 net groups, annular rings intact.
+See cam_limits.py for the separate hypothetical 0.48 mm via case where ring loss occurs.

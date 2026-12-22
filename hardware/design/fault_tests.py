@@ -36,11 +36,10 @@ def oled_fault(n=None,post=False,delay=None):
         @value.setter
         def value(self,v):
             nonlocal powered,last_off,disabled,enable,blanks
-            if not self.active and not v:return  # cancelled before the bias switch rose
+            if not self.active and not v:return  # cancelled before the supply rose
             assert self.active!=v
             if v:
-                assert c.t-start>=750
-                if last_off is not None:assert c.t-last_off>=240
+                if last_off is not None:assert c.t-last_off>=120
                 powered=c.t
                 enable=disabled=None
                 blanks=0
@@ -54,7 +53,7 @@ def oled_fault(n=None,post=False,delay=None):
         def deinit(self):assert not self.lock
         def writeto(self,addr,data):
             nonlocal enabled,blanks,go,writes,shutdown,enable,disabled
-            assert self.lock and addr==0x3c and powered is not None and c.t-powered>=520
+            assert self.lock and addr==0x3c and powered is not None and c.t-powered>=200
             if data==bytes([0,0xe3]):
                 assert enable is not None and go>0
                 return  # Probed separately, outside the 133 transition transfers.
@@ -100,8 +99,8 @@ def panel_edges():
     for i in range(1,first+1):
         for sent in (False,True):oled_fault(i,sent)
     print('PASS OLED at all 133 transfer positions, before acceptance and after lost ACK, including sleep.')
-    for i in range(0,1751):oled_fault(delay=i)
-    print('PASS 1,751 one-millisecond suspend and wake offsets through startup and the first frame.')
+    for i in range(0,901):oled_fault(delay=i)
+    print('PASS 901 one-millisecond suspend and wake offsets through startup and the first frame.')
 def rgb_edges():
     class Bus(Device):
         def __init__(self):
@@ -109,8 +108,8 @@ def rgb_edges():
             self.saved=bytearray(24)
             self.budget=None
         def writeto_then_readfrom(self,addr,command,buf):
-            assert self.lock and addr==0x14 and command==bytes(1) and len(buf)==23
-            buf[:]=self.saved[:23]
+            assert self.lock and addr==0x14 and command==bytes(1) and len(buf)==20
+            buf[:]=self.saved[:20]
         def writeto(self,addr,value):
             assert self.lock and addr==0x14
             for k,v in enumerate(value[1:],value[0]):
@@ -118,24 +117,24 @@ def rgb_edges():
                 if self.budget is not None:self.budget-=1
                 self.saved[k]=v
                 assert sum(any(self.saved[j:j+3])for j in (11,14,17,20))<=1
-                assert not any(self.saved[20:23])
+                assert not any(self.saved[20:]) and self.saved[10]==0
     checked=0
     with patch.object(rgb,'time',Clock()):
         for a in range(3):
             for b in range(3):
                 if a==b:continue
-                for cut in range(25):
+                for cut in range(19):
                     bus=Bus()
                     leds=rgb.Lamps(bus,colors)
                     assert bus.saved[:3]==b'\x40\x1c\x00'
-                    assert bus.saved[7:11]==bytes([255]*4)
+                    assert bus.saved[7:10]==bytes([255]*3)
                     leds.show(a)
                     bus.budget=cut
                     try:
                         leds.show(b)
-                        assert cut==24
+                        assert cut==18
                     except OSError:
-                        assert cut<24 and not bus.lock
+                        assert cut<18 and not bus.lock
                         bus.budget=None
                         leds=rgb.Lamps(bus,colors)
                         leds.show(b)
@@ -153,8 +152,8 @@ def system_test(hours=0,seed=53509):
     t=Clock()
     stats=collections.Counter()
     held=set()
-    led=bytes(12)
-    registers=bytearray(23)
+    led=bytes(9)
+    registers=bytearray(20)
     user=NS(usb_connected=False)
     dial=NS(position=0)
     assigned=set()
@@ -194,14 +193,15 @@ def system_test(hours=0,seed=53509):
                     assert t.t-down>=120 and user.usb_connected
                     up=t.t
                 else:
-                    assert assigned=={2,3} and not values['PANEL_ON']
-                    led=bytes(12)
+                    assert assigned-{0,1}=={2,3}
+                    led=bytes(9)
                     suspend.append(('D2',t.t))
                     stats['off']+=1
                     down=t.t
             if not v and values.get('PANEL_ON') and self.name=='PANEL_ON':suspend.append(('D3',t.t))
             if v and self.name=='PANEL_ON':
-                assert t.t-up>=750
+                assert t.t-up>=20
+                stats['awake']+=1
             values[self.name]=v
     class Bus(Device):
         def __init__(self,a,b,frequency):
@@ -221,7 +221,7 @@ def system_test(hours=0,seed=53509):
         def writeto_then_readfrom(self,addr,command,buf):
             if lost_bus:raise OSError('U3 blocked')
             if addr==0x14:
-                assert self.lock and not self.display and command==bytes(1) and len(buf)==23
+                assert self.lock and not self.display and command==bytes(1) and len(buf)==20
                 trigger('readback')
                 buf[:]=registers
                 stats['checks']+=1
@@ -233,13 +233,13 @@ def system_test(hours=0,seed=53509):
             buf[:]=int(65535^m).to_bytes(2,'little')
         def writeto(self,addr,data):
             nonlocal led
-            assert self.lock and values['ARM_CTL']
+            assert self.lock and values['PANEL_ON' if self.display else 'ARM_CTL']
             if self.display:
                 assert addr==0x3c and values['PANEL_ON']
                 if data==b'\x00\xae':
                     trigger('off-lost')
                 trigger('oled')
-                if data==b'\x00\xaf':stats['awake']+=1
+                if data==b'\x00\xaf':stats['lit']+=1
                 if data==b'\x00\x8d\x10':suspend.append(('off',t.t))
                 if data[0]==64:
                     assert len(data)==33
@@ -251,11 +251,11 @@ def system_test(hours=0,seed=53509):
                 trigger('rgb')
                 registers[data[0]:data[0]+len(data)-1]=data[1:]
                 if data==bytes((0,0)):
-                    led=bytes(12)
+                    led=bytes(9)
                     stats['standby']+=1
                 if data[0]==11:
                     led=bytes(data[1:])
-                    assert len(led)==12 and sum(any(led[i:i+3])for i in range(0,12,3))<=1
+                    assert len(led)==9 and sum(any(led[i:i+3])for i in range(0,9,3))<=1
                     if any(led) and failures.get('after-color',0):
                         fault_time.append(t.t)
                         trigger('after-color')
@@ -356,7 +356,7 @@ def system_test(hours=0,seed=53509):
             assert len(sent)==before+1 and sent[-1]==controls.report(profiles[1][0]['send'])
         # An acknowledged device can silently reset or corrupt a channel.
         # Interlock each key on the actual registers, not the cached selection.
-        for reg in (0,1,2,7,8,10,11,14,15,21,22):
+        for reg in (0,1,2,7,8,9,*range(11,20)):
             before=len(sent)
             registers[reg]^={0:64,1:8}.get(reg,1)
             yield from press(('KEY01',))
@@ -381,9 +381,9 @@ def system_test(hours=0,seed=53509):
         failures['rgb']=2
         user.usb_connected=False
         yield from step(400)
-        assert [x[0] for x in suspend]==['off','D3','D2'],suspend
-        first,bias,logic=(x[1] for x in suspend)
-        assert min(bias-first,logic-bias)>=120 and logic-first<=282,suspend
+        assert [x[0] for x in suspend]==['off','D2','D3'],suspend
+        first,logic,bias=(x[1] for x in suspend)
+        assert logic-first<=41 and 120<=bias-first<=161,suspend
         failures.clear()
         latency=0
         user.usb_connected=True
@@ -404,7 +404,7 @@ def system_test(hours=0,seed=53509):
             yield from press(('KEY05',))
             assert len(sent)==before+1 and sent[-1]==controls.report(profiles[1][4]['send'])
         # Repeat in Stream, dropping a second queued macro even for consumer
-        # controls after a silent LP5012 reset or silent change to bank 2.
+        # controls after a silent LP5009 reset or silent change to bank 2.
         yield from press(('BANK1',))
         for second in ('KEY05','KEY11'):
             for corrupt in (0,1):
@@ -415,7 +415,7 @@ def system_test(hours=0,seed=53509):
                     if pending is not None:break
                 assert pending and len(sent)==before+1
                 held.clear()
-                led=bytes(3)+bytes(colors[1])+bytes(6) if corrupt else bytes(12)
+                led=bytes(3)+bytes(colors[1])+bytes(3) if corrupt else bytes(9)
                 registers[11:]=led
                 yield from step(800)
                 assert not pending and len(sent)==before+1 and any(led[:3])
@@ -436,8 +436,8 @@ def system_test(hours=0,seed=53509):
             user.usb_connected=False
             yield from step(600)
             assert failures['off-lost']==0
-            assert [k for k,_ in suspend]==['off','off','D3','D2'],suspend
-            assert suspend[2][1]-suspend[1][1]>=120
+            assert [k for k,_ in suspend]==['off','off','D2','D3'],suspend
+            assert suspend[3][1]-suspend[1][1]>=120
             user.usb_connected=True
             yield from step(4000)
             held.clear()
@@ -502,6 +502,7 @@ def system_test(hours=0,seed=53509):
             except End:pass
     finally:os.chdir(old)
     print('PASS retry edge holds, dispatch recheck for queued keyboard and media, direct hold timing, held resume and double shutdown NACK.')
+    assert stats['lit']>stats['awake']/2
     print('PASS RGB interlock on NACK, lost ACK and corrupt registers. Direct OLED restart during U3 failure. Slow standby within drain.')
     print('PASS HID loss and release retries, unplug with queued chord, simultaneous bank+key, stuck inputs, expander and OLED recovery, high-rate encoder.')
     print('Virtual elapsed %.2f hours.'%((t.t-start)/3600000),'Seed',seed,dict(stats))

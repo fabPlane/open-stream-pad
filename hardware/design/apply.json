@@ -21,12 +21,12 @@
         }
       ],
       "layers": [
-        "In1.Cu"
+        "F.Cu"
       ],
       "net": "GND",
-      "name": "Ground In1",
-      "clearance": 0.25,
-      "minThickness": 0.25,
+      "name": "Ground F",
+      "clearance": 0.2,
+      "minThickness": 0.2,
       "holes": [
         [
           {
@@ -44,6 +44,60 @@
           {
             "x": 104.9,
             "y": 17.7
+          }
+        ],
+        [
+          {
+            "x": 96.5,
+            "y": 7.4
+          },
+          {
+            "x": 96.5,
+            "y": 11.5
+          },
+          {
+            "x": 99.7,
+            "y": 11.5
+          },
+          {
+            "x": 99.7,
+            "y": 7.4
+          }
+        ],
+        [
+          {
+            "x": 100.0,
+            "y": 0.95
+          },
+          {
+            "x": 100.0,
+            "y": 5.95
+          },
+          {
+            "x": 105.0,
+            "y": 5.95
+          },
+          {
+            "x": 105.0,
+            "y": 0.95
+          }
+        ],
+        [
+          {
+            "x": 105.25,
+            "y": 18.4
+          },
+          {
+            "x": 105.25,
+            "y": 21.5
+          },
+          {
+            "x": 109.0,
+            "y": 21.5
+          },
+          {
+            "x": 109.0,
+            "y": 18.4
           }
         ]
       ]
@@ -68,12 +122,12 @@
         }
       ],
       "layers": [
-        "In2.Cu"
+        "B.Cu"
       ],
       "net": "GND",
-      "name": "Ground In2",
-      "clearance": 0.25,
-      "minThickness": 0.25,
+      "name": "Ground B",
+      "clearance": 0.2,
+      "minThickness": 0.2,
       "holes": [
         [
           {
@@ -123,7 +177,7 @@
         "x": 12,
         "y": 26
       },
-      "size": 0.9,
+      "size": 1.0,
       "thickness": 0.16,
       "layer": "F.SilkS"
     },
@@ -133,7 +187,7 @@
         "x": 28,
         "y": 26
       },
-      "size": 0.9,
+      "size": 1.0,
       "thickness": 0.16,
       "layer": "F.SilkS"
     },
@@ -143,7 +197,7 @@
         "x": 44,
         "y": 24.75
       },
-      "size": 0.9,
+      "size": 1.0,
       "thickness": 0.16,
       "layer": "F.SilkS"
     },
@@ -151,29 +205,39 @@
       "text": "USB-C",
       "position": {
         "x": 102.5,
-        "y": 26.6
+        "y": 24.0
       },
       "size": 1,
       "thickness": 0.16,
       "layer": "F.SilkS"
     },
     {
-      "text": "OLED  /  SSD1315",
+      "text": "OLED  4 PIN  3.3 V",
       "position": {
         "x": 70,
-        "y": 3.2
+        "y": 13
       },
-      "size": 0.94,
+      "size": 1.0,
       "thickness": 0.16,
       "layer": "F.SilkS"
     },
     {
-      "text": "DIRECT   03",
+      "text": "CHECK PIN ORDER",
+      "position": {
+        "x": 70,
+        "y": 15.25
+      },
+      "size": 1.0,
+      "thickness": 0.16,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "VALUE   07",
       "position": {
         "x": 111,
         "y": 40
       },
-      "size": 1,
+      "size": 1.0,
       "thickness": 0.16,
       "layer": "F.SilkS"
     }

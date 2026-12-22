@@ -210,34 +210,24 @@
     "footprint": "Res_0603"
   },
   "DS1": {
-    "mpn": "X096-2864KSWPG01-H30",
-    "label": "X096-2864KSWPG01-H30",
-    "sku": "C18723026",
+    "mpn": "HS96L03W2C03",
+    "label": "HS96L03W2C03",
+    "sku": "C5248080",
     "xy": [
       70,
-      35.52
+      2.5
     ],
-    "footprint": "X096_H30"
+    "footprint": "OLED_4PIN"
   },
-  "C1": {
-    "mpn": "CL10A105KB8NNNC",
-    "label": "1uF",
-    "sku": "C15849",
+  "J1": {
+    "mpn": "PZ254V-11-04P",
+    "label": "PZ254V-11-04P",
+    "sku": "C492403",
     "xy": [
-      61.8,
-      39.8
+      70,
+      2.5
     ],
-    "footprint": "Cap_0603"
-  },
-  "C2": {
-    "mpn": "CL10A105KB8NNNC",
-    "label": "1uF",
-    "sku": "C15849",
-    "xy": [
-      58.3,
-      40.9
-    ],
-    "footprint": "Cap_0603"
+    "footprint": "HDR_1X4_DS1"
   },
   "C5": {
     "mpn": "CL10A105KB8NNNC",
@@ -250,59 +240,19 @@
     "footprint": "Cap_0603"
   },
   "C17": {
-    "mpn": "CC0603KRX7R9BB104",
-    "label": "100nF",
-    "sku": "C14663",
+    "mpn": "CL10A105KB8NNNC",
+    "label": "1uF",
+    "sku": "C15849",
     "xy": [
       115.2,
       8.25
     ],
     "footprint": "Cap_0603"
   },
-  "C6": {
-    "mpn": "CL10A105KB8NNNC",
-    "label": "1uF",
-    "sku": "C15849",
-    "xy": [
-      69.2,
-      39.65
-    ],
-    "footprint": "Cap_0603"
-  },
-  "C7": {
-    "mpn": "CL10A105KB8NNNC",
-    "label": "1uF",
-    "sku": "C15849",
-    "xy": [
-      65.45,
-      39.65
-    ],
-    "footprint": "Cap_0603"
-  },
-  "C8": {
-    "mpn": "GCM21BR71E225KA73L",
-    "label": "2.2uF",
-    "sku": "C126591",
-    "xy": [
-      80.7,
-      40.95
-    ],
-    "footprint": "Cap0805"
-  },
-  "C9": {
-    "mpn": "HGC0805R7475K350NSLJ",
-    "label": "4.7uF",
-    "sku": "C33546011",
-    "xy": [
-      76.65,
-      40.95
-    ],
-    "footprint": "Cap0805"
-  },
   "C10": {
-    "mpn": "CC0603KRX7R9BB104",
-    "label": "100nF",
-    "sku": "C14663",
+    "mpn": "CL10A105KB8NNNC",
+    "label": "1uF",
+    "sku": "C15849",
     "xy": [
       102.25,
       31.1
@@ -319,33 +269,23 @@
     ],
     "footprint": "Res_0603"
   },
-  "R5": {
-    "mpn": "RS-03K6203FT",
-    "label": "620k",
-    "sku": "C310283",
-    "xy": [
-      73.0,
-      40.95
-    ],
-    "footprint": "Res_0603"
-  },
   "R6": {
-    "mpn": "0603WAF4701T5E",
-    "label": "4.7k",
-    "sku": "C23162",
+    "mpn": "0603WAF1002T5E",
+    "label": "10k",
+    "sku": "C25804",
     "xy": [
-      85.55,
-      15.1
+      86.2,
+      4.5
     ],
     "footprint": "Res_0603"
   },
   "R7": {
-    "mpn": "0603WAF4701T5E",
-    "label": "4.7k",
-    "sku": "C23162",
+    "mpn": "0603WAF1002T5E",
+    "label": "10k",
+    "sku": "C25804",
     "xy": [
-      85.55,
-      18.4
+      86.2,
+      9.6
     ],
     "footprint": "Res_0603"
   },
@@ -364,8 +304,8 @@
     "label": "10k",
     "sku": "C25804",
     "xy": [
-      48.85,
-      7.1
+      90.35,
+      4.9
     ],
     "footprint": "Res_0603"
   },
@@ -400,9 +340,9 @@
     "footprint": "Cap0805"
   },
   "R10": {
-    "mpn": "0603WAF2102T5E",
-    "label": "21k",
-    "sku": "C22956",
+    "mpn": "0603WAF4702T5E",
+    "label": "47k",
+    "sku": "C25819",
     "xy": [
       54.25,
       40.1
@@ -410,9 +350,9 @@
     "footprint": "Res_0603"
   },
   "R11": {
-    "mpn": "0603WAF4701T5E",
-    "label": "4.7k",
-    "sku": "C23162",
+    "mpn": "0603WAF1002T5E",
+    "label": "10k",
+    "sku": "C25804",
     "xy": [
       50,
       41.55
@@ -429,136 +369,6 @@
     ],
     "footprint": "Cap_0603"
   },
-  "U5": {
-    "mpn": "AP2127K-ADJTRG1",
-    "label": "AP2127K-ADJTRG1",
-    "sku": "C96343",
-    "xy": [
-      50,
-      28.4
-    ],
-    "footprint": "SOT23_5"
-  },
-  "C14": {
-    "mpn": "CL10A105KB8NNNC",
-    "label": "1uF",
-    "sku": "C15849",
-    "xy": [
-      45.75,
-      27.7
-    ],
-    "footprint": "Cap_0603"
-  },
-  "C15": {
-    "mpn": "GCM21BR71E225KA73L",
-    "label": "2.2uF",
-    "sku": "C126591",
-    "xy": [
-      54.25,
-      27.4
-    ],
-    "footprint": "Cap0805"
-  },
-  "R12": {
-    "mpn": "FRC0603F3742TS",
-    "label": "37.4k",
-    "sku": "C2933211",
-    "xy": [
-      54.25,
-      30.5
-    ],
-    "footprint": "Res_0603"
-  },
-  "R13": {
-    "mpn": "0603WAF1002T5E",
-    "label": "10k",
-    "sku": "C25804",
-    "xy": [
-      50,
-      31.95
-    ],
-    "footprint": "Res_0603"
-  },
-  "C16": {
-    "mpn": "CL10B102KB8NNNC",
-    "label": "1nF",
-    "sku": "C1588",
-    "xy": [
-      54.25,
-      24.4
-    ],
-    "footprint": "Cap_0603"
-  },
-  "U9": {
-    "mpn": "TPS22917DBVR",
-    "label": "TPS22917DBVR",
-    "sku": "C2681320",
-    "xy": [
-      53.45,
-      18.25
-    ],
-    "footprint": "TPS22917_DBV"
-  },
-  "U10": {
-    "mpn": "TPS22917DBVR",
-    "label": "TPS22917DBVR",
-    "sku": "C2681320",
-    "xy": [
-      53.0,
-      7.5
-    ],
-    "footprint": "TPS22917_DBV"
-  },
-  "C23": {
-    "mpn": "CL10B102KB8NNNC",
-    "label": "1nF",
-    "sku": "C1588",
-    "xy": [
-      54.6,
-      21.7
-    ],
-    "footprint": "Cap_0603"
-  },
-  "C24": {
-    "mpn": "CL10B103KB8NNNC",
-    "label": "10nF",
-    "sku": "C1589",
-    "xy": [
-      53.1,
-      11.1
-    ],
-    "footprint": "Cap_0603"
-  },
-  "U11": {
-    "mpn": "TPS22917DBVR",
-    "label": "TPS22917DBVR",
-    "sku": "C2681320",
-    "xy": [
-      90.2,
-      16.4
-    ],
-    "footprint": "TPS22917_DBV"
-  },
-  "C27": {
-    "mpn": "CL10A105KB8NNNC",
-    "label": "1uF",
-    "sku": "C15849",
-    "xy": [
-      90.2,
-      19.97
-    ],
-    "footprint": "Cap_0603"
-  },
-  "C25": {
-    "mpn": "CL10A105KB8NNNC",
-    "label": "1uF",
-    "sku": "C15849",
-    "xy": [
-      49.45,
-      13.75
-    ],
-    "footprint": "Cap_0603"
-  },
   "R14": {
     "mpn": "0603WAF1002T5E",
     "label": "10k",
@@ -566,16 +376,6 @@
     "xy": [
       90.35,
       34.55
-    ],
-    "footprint": "Res_0603"
-  },
-  "R15": {
-    "mpn": "0603WAF4701T5E",
-    "label": "4.7k",
-    "sku": "C23162",
-    "xy": [
-      50.75,
-      22.45
     ],
     "footprint": "Res_0603"
   },
@@ -670,9 +470,9 @@
     "footprint": "Res_0603"
   },
   "U2": {
-    "mpn": "LP5012PWR",
-    "label": "LP5012PWR",
-    "sku": "C1518705",
+    "mpn": "LP5009PWR",
+    "label": "LP5009PWR",
+    "sku": "C2866302",
     "xy": [
       23,
       33
@@ -698,166 +498,6 @@
       38.25
     ],
     "footprint": "Cap_0603"
-  },
-  "D1": {
-    "mpn": "BAT54W",
-    "label": "BAT54W",
-    "sku": "C7502705",
-    "xy": [
-      40.65,
-      26.85
-    ],
-    "footprint": "SOD123"
-  },
-  "R25": {
-    "mpn": "1206W4F1300T5E",
-    "label": "130R",
-    "sku": "C17914",
-    "xy": [
-      40.65,
-      39.45
-    ],
-    "footprint": "Res_1206"
-  },
-  "C18": {
-    "mpn": "FVH010ADA221M0654",
-    "label": "220uF 10V",
-    "sku": "C7469982",
-    "xy": [
-      32.23,
-      34.15
-    ],
-    "footprint": "Al_6x5"
-  },
-  "C19": {
-    "mpn": "FVH010ADA221M0654",
-    "label": "220uF 10V",
-    "sku": "C7469982",
-    "xy": [
-      7.5,
-      34.15
-    ],
-    "footprint": "Al_6x5"
-  },
-  "C26": {
-    "mpn": "FVH010ADA221M0654",
-    "label": "220uF 10V",
-    "sku": "C7469982",
-    "xy": [
-      36,
-      6.25
-    ],
-    "footprint": "Al_6x5"
-  },
-  "U6": {
-    "mpn": "TPS3808G01DBVR",
-    "label": "TPS3808G01DBVR",
-    "sku": "C19653",
-    "xy": [
-      85.55,
-      8
-    ],
-    "footprint": "TPS3808_DBV"
-  },
-  "R22": {
-    "mpn": "0603WAF1202T5E",
-    "label": "12k",
-    "sku": "C22790",
-    "xy": [
-      85.55,
-      3.6
-    ],
-    "footprint": "Res_0603"
-  },
-  "R23": {
-    "mpn": "RMC060395.3K1%N",
-    "label": "95.3k",
-    "sku": "C269518",
-    "xy": [
-      90.35,
-      9.55
-    ],
-    "footprint": "Res_0603"
-  },
-  "R24": {
-    "mpn": "0603WAF1002T5E",
-    "label": "10k",
-    "sku": "C25804",
-    "xy": [
-      85.55,
-      11.8
-    ],
-    "footprint": "Res_0603"
-  },
-  "C20": {
-    "mpn": "CC0603KRX7R9BB104",
-    "label": "100nF",
-    "sku": "C14663",
-    "xy": [
-      89.7,
-      3.8
-    ],
-    "footprint": "Cap_0603"
-  },
-  "U7": {
-    "mpn": "SN74LVC1G97DBVR",
-    "label": "SN74LVC1G97DBVR",
-    "sku": "C128411",
-    "xy": [
-      85.55,
-      23.5
-    ],
-    "footprint": "AND_DBV"
-  },
-  "C21": {
-    "mpn": "CC0603KRX7R9BB104",
-    "label": "100nF",
-    "sku": "C14663",
-    "xy": [
-      90.35,
-      22.8
-    ],
-    "footprint": "Cap_0603"
-  },
-  "U8": {
-    "mpn": "TPS3808G01DBVR",
-    "label": "TPS3808G01DBVR",
-    "sku": "C19653",
-    "xy": [
-      85.55,
-      29
-    ],
-    "footprint": "TPS3808_DBV"
-  },
-  "C22": {
-    "mpn": "CC0603KRX7R9BB104",
-    "label": "100nF",
-    "sku": "C14663",
-    "xy": [
-      89.7,
-      25.65
-    ],
-    "footprint": "Cap_0603"
-  },
-  "R26": {
-    "mpn": "0603WAF1202T5E",
-    "label": "12k",
-    "sku": "C22790",
-    "xy": [
-      85.55,
-      32.55
-    ],
-    "footprint": "Res_0603"
-  },
-  "R27": {
-    "mpn": "RMC060395.3K1%N",
-    "label": "95.3k",
-    "sku": "C269518",
-    "xy": [
-      90.35,
-      28.6
-    ],
-    "footprint": "Res_0603"
   },
   "U12": {
     "mpn": "TPS22917DBVR",
@@ -900,73 +540,33 @@
     "footprint": "Cap_0603"
   },
   "R28": {
-    "mpn": "0603WAF2802T5E",
-    "label": "28k",
-    "sku": "C22989",
+    "mpn": "0603WAF4702T5E",
+    "label": "47k",
+    "sku": "C25819",
     "xy": [
-      89.15,
-      39.1
+      86.2,
+      6.2
     ],
     "footprint": "Res_0603"
   },
   "R29": {
-    "mpn": "0603WAF2802T5E",
-    "label": "28k",
-    "sku": "C22989",
+    "mpn": "0603WAF4702T5E",
+    "label": "47k",
+    "sku": "C25819",
     "xy": [
-      93.65,
-      41.25
+      86.2,
+      11.3
     ],
     "footprint": "Res_0603"
   },
   "C31": {
-    "mpn": "CC0603KRX7R9BB104",
-    "label": "100nF",
-    "sku": "C14663",
+    "mpn": "CL10A105KB8NNNC",
+    "label": "1uF",
+    "sku": "C15849",
     "xy": [
       115.2,
       3.6
     ],
     "footprint": "Cap_0603"
-  },
-  "C32": {
-    "mpn": "CL10B103KB8NNNC",
-    "label": "10nF",
-    "sku": "C1589",
-    "xy": [
-      53.25,
-      14.35
-    ],
-    "footprint": "Cap_0603"
-  },
-  "C33": {
-    "mpn": "CC0603KRX7R9BB104",
-    "label": "100nF",
-    "sku": "C14663",
-    "xy": [
-      56.35,
-      3.45
-    ],
-    "footprint": "Cap_0603"
-  },
-  "C34": {
-    "mpn": "CL10B103KB8NNNC",
-    "label": "10nF",
-    "sku": "C1589",
-    "xy": [
-      90.2,
-      12.4
-    ],
-    "footprint": "Cap_0603"
-  },
-  "R30": {
-    "mpn": "0603WAF2001T5E",
-    "label": "2k",
-    "sku": "C22975",
-    "xy": [
-      49.45,
-      10.55
-    ],
-    "footprint": "Res_0603"
   }
 }

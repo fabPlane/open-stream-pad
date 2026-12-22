@@ -1,5 +1,5 @@
 (footprint "Cap0805"(version 20240108)(generator "one")(layer "F.Cu")
-(property "Reference" "REF**" (at 0 -1.64)(layer "F.SilkS")(effects(font(size 0.8 0.8)(thickness 0.13))))
+(property "Reference" "REF**" (at 0 -1.64)(layer "F.SilkS")(effects(font(size 1 1)(thickness 0.15))))
 (property "Value" "Cap0805" (at 0 0)(layer "F.Fab") hide (effects(font(size 1 1)(thickness 0.15))))
 (attr smd)
 (fp_rect (start -1.8 -0.97)(end 1.8 0.97)(stroke(width 0.05)(type default))(fill none)(layer "F.CrtYd"))

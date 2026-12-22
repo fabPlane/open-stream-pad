@@ -5,26 +5,27 @@ Run from any directory with optional path to a checked CAM directory or uploaded
 from itertools import combinations,product
 from math import hypot,cos,sin,radians
 from pathlib import Path
-from fit_verify import M,project,positions,holes,box,cyl,read,shift,clear
+from fit_verify import M,project,positions,holes,box,cyl,read,shift,clear,display,header
 from supports import supports,feet
 from hole_audit import holes as parse_drills
 import json,sys
 import manifold3d as mf
 parts=json.loads((project/'Build/parts.json').read_text())
-assert len(parts)==97 and set(parts)==set(positions)
+assert len(parts)==57 and set(parts)==set(positions)
 for ref,(x,y) in positions.items():
  assert hypot(x+70-parts[ref]['xy'][0],53-y-parts[ref]['xy'][1])<.001
 # Nominal package envelopes with an allowance for the body, leads and mounting height.
 # All installed at 0 degrees in the PCB source. The manufacturer uses its own library rotations.
 dims={'Res_0603':(1.97,1.23,.9),'Cap_0603':(2.04,1.28,1.35),
- 'Cap0805':(2.48,1.83,1.85),'Res_1206':(3.73,2.06,1.00),
- 'SOD123':(4.40,2.12,1.70),'PW0024A':(6.95,8.15,1.50),'TCA9555PW':(6.95,8.15,1.50),
- 'Al_6x5':(7.40,7.40,6.2),'B3F_4055':(12.65,12.65,4.6),'TSL06151_RGB':(7.95,7.95,4.90)}
-for fp in ('AND_DBV','TPS22917_DBV','TPS3808_DBV','SOT23_5'):dims[fp]=(3.48,3.40,1.75)
+ 'Cap0805':(2.48,1.83,1.85),'PW0024A':(6.95,8.15,1.50),'TCA9555PW':(6.95,8.15,1.50),
+ 'B3F_4055':(12.65,12.65,4.6),'TSL06151_RGB':(7.95,7.95,4.90)}
+for fp in ('TPS22917_DBV','SOT23_5'):dims[fp]=(3.48,3.40,1.75)
 def envelope(ref):
  x,y=positions[ref]
  if ref=='DS1':
-  return box(0,38.7,25.64,17.5,.02,1.7)+box(0,24.1,22.5,16.4,.02,1.15)
+  # Header pins pass through the module holes. They belong to J1.
+  return display()-header()
+ if ref=='J1':return header()
  if ref=='U1':
   return box(x,42.26346,18.38,21.56,0,5.05)+box(x-.0073,50.6179,9.54,7.90,0,5.05)
  if ref=='ENC1':
@@ -51,24 +52,25 @@ def check(archive):
   clear(whole,part,'all packages against bare case')
   for dx,dy in product((-.28,.28),repeat=2):
    clear(whole,shift(part,dx,dy),'all packages vs shifted case')
- print('97 part envelopes agree with Fabdesk. No body overlaps or case clashes in either lid at nominal and +/-0.28 XY.')
+ print('57 part envelopes agree with Fabdesk. No body overlaps or case clashes in either lid at nominal and +/-0.28 XY.')
  drills=parse_drills(archive)
  plated=[a for a in drills if a.width>.55 and a.plated]
  other=[a for a in drills if not a.plated]
  vias=[a for a in drills if a.width<.55]
- assert len(plated)==91 and len(other)==30 and len(vias)>0
+ assert len(plated)==95 and len(other)==30 and len(vias)>0
  # Solder envelopes include exposed pad corners, allowance for a fillet, and registration.
  # Maximum height below the carrier is 3.40 including terminal and solder. Gauge real PCBA.
  def radius(a):
   if a.width==.35:return .35
   if not a.plated:return 1.10
-  return {1.20:1.72,1.00:1.48,.8:1.24,1.30:1.64,1.80:1.62}[a.width]
+  return {1.20:1.72,1.00:1.48,.8:1.24,1.40:1.64,1.90:1.67}[a.width]
  def gap(x,y,a):
   dx=abs(x-a.x);dy=max(0.,abs(y-a.y)-(a.height-a.width)/2)
   return hypot(dx,dy)-radius(a)
  def fillet(a):
   x,y=a.x-70,53-a.y
-  if a.height>a.width:return box(x,y,3.34,5.5,-5,-1.6)
+  if a.height>a.width:return box(x,y,3.44,5.6,-5,-1.6)
+  if abs(a.y-2.5)<.001:return cyl(x,y,.95,-6.20,-1.6,40)  # J1, long pin side down
   return cyl(x,y,radius(a),-5 if a.plated else -3.75,-1.6,40)
  underside=join(fillet(a)for a in plated+other)
  for dx,dy in product((-.28,.28),repeat=2):
@@ -89,7 +91,7 @@ def check(archive):
   print('%s  nearest via copper %.3f  solder or locator envelope %.3f.'%(name,vgap[0],lgap[0]))
   assert vgap[0]>.40,(name,vgap)
   assert lgap[0]>.40,(name,lgap)
- print('91 solder joints and 30 locator pins clear the ribbed tray down to 3.40 mm lead protrusion. Six 8 mm foot pockets.')
+ print('95 solder joints and 30 locator pins clear the ribbed tray down to 3.40 mm lead protrusion, 4.60 mm at the display header. Six 8 mm foot pockets.')
  # Independent main switch projected tip heights 1.8 +/-0.2. Check nominal bore, shortest shoulder, full travel.
  for a in caps:
   clear(a,cyl(0,0,3.84,4.3,5.70),'shoulder under key socket')

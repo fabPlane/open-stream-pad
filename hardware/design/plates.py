@@ -39,7 +39,7 @@ def assemble(name,positions):
   target+=obj.volume;facets+=len(obj.faces)
  for a,b in combinations(bounds,2):
   assert max(b[0]-a[2],a[0]-b[2],b[1]-a[3],a[1]-b[3])>=4,(a,b)
- document=f'<model unit="millimeter" xml:lang="en-US" xmlns="{core}"><metadata name="Title">Open Stream Pad Direct 03 / {name}</metadata><resources>'+''.join(library)+'</resources><build>'+''.join(items)+'</build></model>'
+ document=f'<model unit="millimeter" xml:lang="en-US" xmlns="{core}"><metadata name="Title">Open Stream Pad Value 07 / {name}</metadata><resources>'+''.join(library)+'</resources><build>'+''.join(items)+'</build></model>'
  path=out/(name+'.3mf')
  with zipfile.ZipFile(path,'w') as z:
   for filename,data in [('[Content_Types].xml',types),('_rels/.rels',relations),('3D/3dmodel.model',document)]:

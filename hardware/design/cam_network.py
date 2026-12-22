@@ -1,5 +1,5 @@
 """Reconstruct connectivity from delivered Gerber solids and drills, independent of X2 net labels.
-Direct 03 apertures only. Check nominal and optional process offsets, in mm.
+Value 07 apertures only. Check nominal and optional process offsets, in mm.
 """
 import math, sys, collections, json, warnings
 from pathlib import Path
@@ -14,7 +14,7 @@ from itertools import combinations
 here=Path(__file__).resolve().parents[1]
 pack=here/'JLCPCB'
 if not pack.exists():pack=here.parent/'manufacturing'
-with ZipFile(pack/'Gerber_Direct03.zip') as z:
+with ZipFile(pack/'Gerber_Value07.zip') as z:
     files={k:z.read(k).decode() for k in z.namelist()}
 
 def layer(name):
@@ -64,32 +64,35 @@ def solids(geom):
     else:
         for p in getattr(geom,'geoms',[]):yield from solids(p)
 
-front,mid1,mid2,back=(layer(x) for x in ('F_Cu.gtl','In1_Cu.g1','In2_Cu.g2','B_Cu.gbl'))
+front,back=(layer(x) for x in ('F_Cu.gtl','B_Cu.gbl'))
 vias=layer('PTH.drl')
 locators=layer('NPTH.drl')
-assert len(vias)==310 and len(locators)==30
+assert len(vias)==254 and len(locators)==30
 holes={xy(o):figure(o)for o in vias}
-assert len(holes)==310
+assert len(holes)==254
 drills=np.array(list(holes.values()))
 locator=np.array([figure(o) for o in locators])
-pins={xy(o):'.'.join(o.attrs['.P'][:2]) for o in front if '.P' in o.attrs}
-assert len(set(pins.values()))==len(pins)==365
-pads={xy(o):figure(o) for o in front if '.P' in o.attrs}
+pins={xy(o):'.'.join(o.attrs['.P'][:2]) for o in front if type(o).__name__=='Flash' and '.P' in o.attrs}
+assert len(set(pins.values()))==len(pins)==230
+pads={xy(o):figure(o) for o in front if type(o).__name__=='Flash' and '.P' in o.attrs}
 schematic=json.loads((here/'circuit.netlist.json').read_text())['netlist']['nets']
 expected={n['name']:frozenset(q['ref']+'.'+q['pin']for q in n['nodes']) for n in schematic}
 used=set().union(*expected.values())
-assert len(used)==355 and used<=set(pins.values())
+assert len(used)==226 and used<=set(pins.values())
 for nc in sorted(set(pins.values())-used):expected['NC '+nc]=frozenset([nc])
-assert len(expected)==78 and sum(map(len,expected.values()))==365
+assert len(expected)==51 and sum(map(len,expected.values()))==230
 outline=layer('Edge_Cuts.gm1')
 rings=collections.Counter(tuple(round(x,5)for x in q.center)for q in outline if type(q).__name__=='Arc')
-assert rings==collections.Counter({(x,y):2 for x in (5,135)for y in (-5,-53,-101)})
-assert all(math.isclose(math.hypot(a.cx,a.cy),1.65) for a in outline if type(a).__name__=='Arc')
+screws={(x,y):1.65 for x in (5,135)for y in (-5,-53,-101)}
+posts={(60.8,-26.9):2.10,(79.2,-26.9):2.10}  # case posts that back the display module
+cutouts={**screws,**posts}
+assert rings==collections.Counter({k:2 for k in cutouts})
+assert all(math.isclose(math.hypot(a.cx,a.cy),cutouts[tuple(round(x,5)for x in a.center)]) for a in outline if type(a).__name__=='Arc')
 frame=box(0,-106,140,0)
 edges=[LineString([(o.x1,o.y1),(o.x2,o.y2)])for o in outline if type(o).__name__=='Line']
 assert s.union_all(edges).equals(frame.boundary)
-for p in rings:frame=frame.difference(Point(p).buffer(1.65,quad_segs=64))
-arts=[np.array([figure(o) for o in items]) for items in (front,mid1,mid2,back)]
+for p,r in cutouts.items():frame=frame.difference(Point(p).buffer(r,quad_segs=64))
+arts=[np.array([figure(o) for o in items]) for items in (front,back)]
 def solder():
     for side in ('F','B'):
         suffix='t' if side=='F' else 'b'
@@ -102,7 +105,7 @@ def solder():
         assert set(ms)==stations|set(map(xy,locators))
         cuts={xy(o):figure(o)for o in paste}
         need={k for k in stations if k not in holes and not pins[k].startswith('DS1.')}
-        assert set(cuts)==need and len(cuts)==(244 if side=='F' else 0)
+        assert set(cuts)==need and len(cuts)==(135 if side=='F' else 0)
         for k in stations:
             assert ms[k].hausdorff_distance(pads[k])<.00001
             if k in need:assert cuts[k].hausdorff_distance(pads[k])<.00001
@@ -127,6 +130,16 @@ def surfaces(etch):
         layers.append(raw)
     return layers
 
+# Even a drill surrounded by a large ground pour must land inside its own pad.
+# Check each annulus independently, before copper union can hide a shifted hole.
+flashes={xy(o):figure(o) for o in front if type(o).__name__=='Flash'}
+annuli=[]
+for center in holes:
+    k,=[k for k in flashes if math.dist(center,k)<.0008]
+    annuli.append(flashes[k])
+@lru_cache(maxsize=8)
+def local_lands(etch):
+    return s.buffer(annuli,etch,quad_segs=16) if etch else np.array(annuli)
 def verify(etch=0,extra=0,dx=0,dy=0,report=False,*,individual=None):
     from shapely.affinity import translate
     # Positive etch adds copper. extra is a radial drill change.
@@ -143,7 +156,8 @@ def verify(etch=0,extra=0,dx=0,dy=0,report=False,*,individual=None):
         sized=s.buffer(items,[row[0] for row in individual],quad_segs=16)
         cuts=np.array([translate(a,x,y)for a,(_,x,y)in zip(sized,individual)])
         plated,unplated=cuts[:len(drills)],cuts[len(drills):]
-        assert len(plated)==310 and len(unplated)==30
+        assert len(plated)==254 and len(unplated)==30
+    assert np.all(s.contains(local_lands(etch),plated)),('breakout of named land',etch,extra,dx,dy)
     cutters=s.union_all(np.concatenate([plated,unplated]))
     combined={}
     def root(x):
@@ -181,10 +195,10 @@ def verify(etch=0,extra=0,dx=0,dy=0,report=False,*,individual=None):
     assert set(map(frozenset,groups.values()))==set(expected.values()),('net mismatch',etch,extra,dx,dy)
     assert all(root(('barrel',n)) in groups for n in range(len(plated)))
     if report:
-        print('Drilled copper islands F, In1, In2, B',n_islands)
-        print('Minimum copper to profile incl. six cutouts %.4f mm'%min(edge_dist))
+        print('Drilled copper islands F, B',n_islands)
+        print('Minimum copper to profile incl. eight cutouts %.4f mm'%min(edge_dist))
         print('Minimum annular margin %.4f mm'%min(ring))
-        print('Reconstructed 68 routed nets and 10 isolated pins. All 365 contact sets and 310 barrels match.')
+        print('Reconstructed 47 routed nets and 4 isolated pins. All 230 contacts and 254 barrels match.')
     return float(min(ring))
 
 if __name__=='__main__':

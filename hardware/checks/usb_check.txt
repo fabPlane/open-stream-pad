@@ -1,4 +1,0 @@
-UF2 2593 blocks, nRF52840, CircuitPython 10.3.1. Configuration template copies 1
-Matched stock keyboard and consumer control report descriptors in the UF2.
-PASS 75 valid shortcut encodings and six invalid strings. The 45 default slots are unique within each bank.
-Physical enumeration, bootloader 0.6.1 or later, bank labels, host shortcuts and measured current require a device.

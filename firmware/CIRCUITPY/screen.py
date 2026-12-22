@@ -1,4 +1,4 @@
-"""Small 128 x 64 SSD1315 I2C driver. All fonts are local five-column bitmaps."""
+"""Small 128 x 64 SSD1315 I2C driver for a four-pin OLED module. All fonts are local five-column bitmaps."""
 import time
 
 FONT = {
@@ -12,6 +12,8 @@ FONT = {
  '0':'3e5149453e','1':'00427f4000','2':'6251494946','3':'2241494936',
  '4':'1814127f10','5':'2745454539','6':'3e49494932','7':'0161090503',
  '8':'3649494936','9':'264949493e',' ':'0000000000'}
+# HS96L03W2C03 data sheet page 15, page mode, with contrast 7F instead of CF. SSD1306 modules accept the same list.
+SETTINGS=(0x20,2,0x40,0x81,0x7f,0xa1,0xa4,0xa6,0xa8,63,0xc8,0xd3,0,0xd5,0x80,0xd9,0xf1,0xda,18,0xdb,0x30)
 class Panel:
     def __init__(self,bus):
         self.bus=bus
@@ -23,9 +25,7 @@ class Panel:
             self.buf[0]=64
             self.offset=0
             self.on=False
-            # Page mode. Wisevision 4.4.2, reduced contrast.
-            self.cmd(0xae,0x20,2,0x00,0x10,0x40,0xb0,0x81,0x45,0xa1,0xa4,
-                     0xa6,0xa8,63,0xc8,0xd3,0,0xd5,0x90,0xd9,0x22,0xda,18,0xdb,0x30)
+            self.cmd(0xae,*SETTINGS)
             # Clear display RAM in small bursts in the main loop, with the pump off.
         finally:
             bus.unlock()
@@ -61,10 +61,20 @@ class Panel:
         finally:
             self.bus.unlock()
 
+    def renew(self):
+        # Repeat every setting and the charge pump command. A working panel is
+        # unchanged. A panel that lost its setup in a supply dip gets it back.
+        if not self.bus.try_lock():
+            raise OSError('OLED bus busy')
+        try:
+            self.cmd(*SETTINGS,0x8d,0x14)
+        finally:
+            self.bus.unlock()
+
     def check_bus(self):
         # SSD1315 1.2.21. NOP leaves a working panel and its RAM untouched.
-        # A missing ACK during a supervisor reset enters the normal retry path.
-        # ACK alone cannot tell us whether the OLED is actually illuminated.
+        # A missing ACK enters the normal retry path. ACK alone cannot tell us
+        # whether the OLED is actually illuminated, so renew() runs as well.
         if not self.bus.try_lock():
             raise OSError('OLED bus busy')
         try:
@@ -73,7 +83,7 @@ class Panel:
             self.bus.unlock()
 
     def shutdown(self):
-        # SSD1315 §6.9.2, internal pump. The caller retains VBAT for 120 ms.
+        # Module data sheet page 14. The caller keeps the supply on for 120 ms.
         if not self.bus.try_lock():
             raise OSError('OLED bus busy')
         try:
@@ -118,40 +128,46 @@ class Panel:
 
 
 class DisplayPower:
-    """Keep scanning keys throughout rail settling, shutdown and rapid wake requests."""
+    """Keep scanning keys throughout supply settling, shutdown and rapid wake requests.
+
+    D3 enables U4, the 3.0 V supply of DS1 and of its bus pull-ups. Turning U4 off
+    also discharges the module, so every power-up is a real power-on reset.
+    """
+    RENEW=5000  # ms between repeats of the settings and the picture
     def __init__(self, power, open_bus):
         self.power=power
         self.open_bus=open_bus
         self.bus=self.panel=self.visible=None
         self.phase='off'
-        # Add one tick to minimum rail delays. The clock is floored to ms.
+        # Add one tick to minimum delays. The clock is floored to ms.
         self.deadline=0
         self.fault=False
         self.failures=0
         self.retry=0
         self.check_at=0
+        self.renew_at=0
+        self.renewing=0
 
     def cut_power(self):
-        # Release the peripheral before U11 opens the pull-up supply and U9 opens.
+        # Release the peripheral before U4 drops the pull-ups with the display.
         if self.bus is not None:
             self.bus.deinit()
             self.bus=None
         self.power.value=False
         self.panel=self.visible=None
-        # U9 is now open. Keep U10 and the display logic powered for 120 ms
-        # more before allowing the host to drop the shared D2 supply.
-        self.phase='hold_logic'
+        self.renewing=0
+        # U4 discharges the module now. Stay off long enough for a full reset.
+        self.phase='rest'
         self.deadline=time.monotonic_ns()//1000000+121
 
     def restart(self):
-        # Explicit recovery for a silent reset between transfers. The serial
-        # interface has no display-status read. Complete both off delays even
-        # when a fresh frame is requested immediately after the button release.
+        # Explicit recovery with a full power cycle. Complete the drain and rest
+        # delays even when a fresh frame is requested right after the button release.
         self.update(None)
 
     def can_sleep(self):
-        # Only the host power manager releases D2, which also feeds the key circuit.
-        return self.phase=='off'
+        # True once U4 is disabled and the display no longer draws USB current.
+        return self.phase in ('off','rest')
 
     def update(self, state):
         now=time.monotonic_ns()//1000000
@@ -161,10 +177,9 @@ class DisplayPower:
         if self.fault and self.failures<3 and now>=self.retry:
             self.fault=False
         try:
-            if self.phase=='hold_logic':
+            if self.phase=='rest':
                 if now>=self.deadline:
                     self.phase='off'
-                    self.deadline=time.monotonic_ns()//1000000+121
                 return
             if self.phase=='drain':
                 # Finish shutdown even if the host has already resumed.
@@ -172,10 +187,6 @@ class DisplayPower:
                     self.cut_power()
                 return
             if state is None:
-                if self.phase=='armed':
-                    # Bias never rose and any prior logic hold is complete.
-                    self.phase='off'
-                    self.deadline=0
                 if self.phase=='off':
                     return
                 if self.panel is not None:
@@ -189,17 +200,12 @@ class DisplayPower:
             if self.fault or now<self.deadline:
                 return
             if self.phase=='off':
-                self.phase='armed'
-                # D2 is already high. Allow for R25, U4 and U6 settling.
-                # The rest of the keyboard is live throughout this delay.
-                self.deadline=time.monotonic_ns()//1000000+751
-            elif self.phase=='armed':
                 self.power.value=True
-                # U8 holds RES# low until after actual VBAT and PUMP_EN.
-                # CT to VDD via R27 gives 180..420 ms. Allow 100 ms extra.
-                self.phase='bias'
-                self.deadline=time.monotonic_ns()//1000000+521
-            elif self.phase=='bias':
+                # U4 soft start, then the module's own reset. Its data sheet
+                # code waits 200 ms. The keyboard is live throughout.
+                self.phase='settle'
+                self.deadline=time.monotonic_ns()//1000000+201
+            elif self.phase=='settle':
                 self.bus=self.open_bus()
                 self.panel=Panel(self.bus)
                 self.phase='clear'
@@ -212,7 +218,9 @@ class DisplayPower:
             elif self.phase=='pump':
                 self.panel.enable(True)
                 self.phase='ready'
+                self.renewing=0
                 self.deadline=time.monotonic_ns()//1000000+121
+                self.renew_at=self.deadline+self.RENEW
             elif self.phase=='ready':
                 if state!=self.visible:
                     self.panel.draw(*state)
@@ -220,18 +228,32 @@ class DisplayPower:
                 if self.panel.offset<1024:
                     self.panel.service()
                     self.check_at=now+80
+                elif self.renewing==1:
+                    # The picture is back in display RAM. Repeat the setup and
+                    # allow the pump the same 120 ms as a cold start.
+                    self.panel.renew()
+                    self.renewing=2
+                    self.renew_at=time.monotonic_ns()//1000000+121
+                elif self.renewing==2:
+                    if now>=self.renew_at:
+                        self.panel.enable(True)
+                        self.renewing=0
+                        self.renew_at=time.monotonic_ns()//1000000+self.RENEW
+                elif now>=self.renew_at:
+                    self.renewing=1
+                    self.panel.offset=0
                 elif now>=self.check_at:
                     self.panel.check_bus()
                     self.check_at=now+80
                 if self.panel.offset==1024:
                     self.failures=0
         except (OSError,ValueError,RuntimeError) as err:
-            # A missing or failed display must leave the keyboard usable. Hold
-            # reset on a failed transaction. Allow at most two powered retries
+            # A missing or failed display must leave the keyboard usable. Cut its
+            # power on a failed transaction. Allow at most two powered retries
             # until a successful frame or a sleep/resume cycle.
             if self.panel is not None:
                 # A lost ACK does not prove the last command failed. Try to send
-                # AE and pump-off, then wait before cutting VBAT even on a NACK.
+                # AE and pump-off, then wait before cutting power even on a NACK.
                 try:
                     self.panel.shutdown()
                 except (OSError,ValueError,RuntimeError):

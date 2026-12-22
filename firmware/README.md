@@ -24,4 +24,4 @@ Save a layout on the [website](https://claude.ai/artifact/FGnbiLGNkh1FTLCgxxZKTJ
 
 Supported names are F1 through F24, Shift F1 through Shift F24, Numpad 0 through Numpad 9, Prev Track, Next Track, Play/Pause, Volume Up, Volume Down, Mute and Stop. Labels use up to ten uppercase letters, digits, spaces, hyphens or slashes. [colors.json](CIRCUITPY/colors.json) contains three RGB triples from 0 to 255. Use at least one nonzero channel per mode. Firmware bounds the total duty.
 
-The OLED shows the last local action, without feedback from the computer. An acknowledged LED register write cannot verify actual light output. This version has been exercised with simulated devices. A physical test is still required.
+The OLED shows the last local action, without feedback from the computer. An acknowledged LED register write cannot verify actual light output. The display settings are sent again every five seconds, so a screen that resets by itself should come back. This version has been exercised with simulated devices. A physical test is still required.

@@ -1,4 +1,4 @@
-"""Check drill registration and artwork offsets against the packaged Direct 03 Gerbers.
+"""Check drill registration and artwork offsets against the packaged Value 07 Gerbers.
 These are hypothetical stresses. JLCPCB publishes hole limits, not a promise
 that its processes, tooling compensation, mask and etch reach these corners.
 Run python design/cam_corners.py or use --sweep to vary the displacement direction.
@@ -7,9 +7,9 @@ from cam_network import *
 from hole_audit import holes as tool_shapes, corner
 
 def process():
-    tools=tool_shapes(pack/'Gerber_Direct03.zip')
+    tools=tool_shapes(pack/'Gerber_Value07.zip')
     tabs=[d for d in tools if d.plated and d.height>d.width]
-    pins5=[d for d in tools if d.plated and d.width==1.3]
+    pins5=[d for d in tools if d.plated and d.width==1.4]
     assert len(tabs)==2 and len(pins5)==5
     # Assume maximum XY offset simultaneously, a conservative square.
     span=min(corner(q,q.x,q.y,1.50,2.60,.08,.075)for q in tabs)
@@ -38,7 +38,7 @@ def process():
     print('These are stress margins, not a guaranteed finished ring. Confirm tool compensation with the fabricator.')
 
 def sweep():
-    # Each sweep checks all 365 points as sets, without net attributes.
+    # Each sweep checks all 230 points as sets, without net attributes.
     # The radial position error is stepped at 7.5 degrees. Width changes
     # are stress assumptions of +/-20 percent on the narrowest 0.22 trace.
     for etch in (-.022,.022):
@@ -48,7 +48,7 @@ def sweep():
                 angle=math.tau*a/48
                 results.append(verify(etch,extra,.075*math.cos(angle),.075*math.sin(angle)))
             print('Pass 48 angles. Copper edge %+0.3f mm, drill radius %+0.3f mm, smallest ring %.4f mm.'%(etch,extra,min(results)),flush=True)
-    print('All 192 cases retained 78 contact sets. Correlated offsets only.')
+    print('All 192 cases retained 51 contact sets. Correlated offsets only.')
 if __name__=='__main__':
     process()
     if '--sweep' in sys.argv:sweep()

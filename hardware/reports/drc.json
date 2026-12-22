@@ -7,80 +7,6 @@
     "channels": [],
     "power": [
       {
-        "net": "CHARGE",
-        "amps": 0.045,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              42.25,
-              27.625
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          },
-          {
-            "layer": "B.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              42.75,
-              28.125
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "DISPLAY5",
-        "amps": 0.09,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.22,
-            "at": [
-              49.75,
-              20.5
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          },
-          {
-            "layer": "B.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              43,
-              34.125
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "IO_PULL",
-        "amps": 0.01,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.22,
-            "at": [
-              91.375,
-              15.625
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
         "net": "KEY_3V",
         "amps": 0.04,
         "layers": [
@@ -88,8 +14,8 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              16.375,
-              13.5
+              31.5,
+              5
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -98,8 +24,8 @@
             "layer": "B.Cu",
             "minWidthMm": 0.25,
             "at": [
-              39.625,
-              32.5
+              93.75,
+              29.875
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -109,25 +35,25 @@
         "signalWidthWarning": null
       },
       {
-        "net": "OLED_LOGIC",
-        "amps": 0.03,
+        "net": "OLED_3V",
+        "amps": 0.05,
         "layers": [
           {
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              88.875,
-              25.125
+              50.375,
+              38.625
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
           },
           {
             "layer": "B.Cu",
-            "minWidthMm": 0.25,
+            "minWidthMm": 0.36,
             "at": [
-              74,
-              33.125
+              84.375,
+              8.75
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -144,8 +70,8 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              49.875,
-              8.625
+              30.125,
+              22.125
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -154,18 +80,8 @@
             "layer": "B.Cu",
             "minWidthMm": 0.22,
             "at": [
-              34.75,
-              19.875
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          },
-          {
-            "layer": "In2.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              83.25,
-              6.375
+              45.75,
+              21.25
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -182,92 +98,18 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              21.25,
-              33.375
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "VBAT",
-        "amps": 0.05,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.25,
-            "at": [
-              59.875,
-              21.75
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          },
-          {
-            "layer": "B.Cu",
-            "minWidthMm": 0.25,
-            "at": [
-              85.625,
+              108.125,
               30
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "VKEEP",
-        "amps": 0.045,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.3,
-            "at": [
-              32.625,
-              35.125
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
           },
           {
             "layer": "B.Cu",
-            "minWidthMm": 0.22,
+            "minWidthMm": 0.25,
             "at": [
-              32.625,
-              19.125
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          },
-          {
-            "layer": "In2.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              27.375,
-              30.25
-            ],
-            "thicknessMm": null,
-            "fullCurrentWidthMm": null
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "VRAW",
-        "amps": 0.05,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.22,
-            "at": [
-              52.5,
-              17.25
+              27.5,
+              36
             ],
             "thicknessMm": null,
             "fullCurrentWidthMm": null
@@ -278,17 +120,6 @@
       }
     ],
     "decoupling": [
-      {
-        "pin": "U6.6",
-        "pinName": "VDD",
-        "rail": "OLED_LOGIC",
-        "kind": "supply",
-        "limitMm": 5,
-        "nearest": {
-          "ref": "C20",
-          "mm": 3.810852922903223
-        }
-      },
       {
         "pin": "U1.12",
         "pinName": "3V3",
@@ -301,72 +132,6 @@
         }
       },
       {
-        "pin": "U10.6",
-        "pinName": "VOUT",
-        "rail": "DISPLAY5",
-        "kind": "supply",
-        "limitMm": 5,
-        "nearest": {
-          "ref": "C33",
-          "mm": 3.320557182160851
-        }
-      },
-      {
-        "pin": "U8.6",
-        "pinName": "VDD",
-        "rail": "OLED_LOGIC",
-        "kind": "supply",
-        "limitMm": 5,
-        "nearest": {
-          "ref": "C22",
-          "mm": 3.1177074910902154
-        }
-      },
-      {
-        "pin": "U11.6",
-        "pinName": "VOUT",
-        "rail": "IO_PULL",
-        "kind": "supply",
-        "limitMm": 5,
-        "nearest": {
-          "ref": "C34",
-          "mm": 3.081574272997487
-        }
-      },
-      {
-        "pin": "U9.6",
-        "pinName": "VOUT",
-        "rail": "VBAT",
-        "kind": "supply",
-        "limitMm": 5,
-        "nearest": {
-          "ref": "C32",
-          "mm": 3.0186255150316357
-        }
-      },
-      {
-        "pin": "U11.1",
-        "pinName": "VIN",
-        "rail": "OLED_LOGIC",
-        "kind": "bulk",
-        "limitMm": 8,
-        "nearest": {
-          "ref": "C27",
-          "mm": 4.54136543343519
-        }
-      },
-      {
-        "pin": "U7.5",
-        "pinName": "VCC",
-        "rail": "OLED_LOGIC",
-        "kind": "supply",
-        "limitMm": 5,
-        "nearest": {
-          "ref": "C21",
-          "mm": 2.7312268305653418
-        }
-      },
-      {
         "pin": "U2.4",
         "pinName": "VCC",
         "rail": "V3V3",
@@ -375,17 +140,6 @@
         "nearest": {
           "ref": "C3",
           "mm": 2.686489344851383
-        }
-      },
-      {
-        "pin": "U9.1",
-        "pinName": "VIN",
-        "rail": "VRAW",
-        "kind": "bulk",
-        "limitMm": 8,
-        "nearest": {
-          "ref": "C25",
-          "mm": 3.998512223315069
         }
       },
       {
@@ -433,20 +187,9 @@
         }
       },
       {
-        "pin": "U5.5",
-        "pinName": "OUT",
-        "rail": "VRAW",
-        "kind": "supply",
-        "limitMm": 5,
-        "nearest": {
-          "ref": "C15",
-          "mm": 1.9906280415989341
-        }
-      },
-      {
         "pin": "U4.5",
         "pinName": "OUT",
-        "rail": "OLED_LOGIC",
+        "rail": "OLED_3V",
         "kind": "supply",
         "limitMm": 5,
         "nearest": {
@@ -455,35 +198,13 @@
         }
       },
       {
-        "pin": "U10.1",
+        "pin": "U4.1",
         "pinName": "VIN",
         "rail": "USB5",
         "kind": "bulk",
         "limitMm": 8,
         "nearest": {
-          "ref": "C5",
-          "mm": 3.103159680068043
-        }
-      },
-      {
-        "pin": "U4.1",
-        "pinName": "VIN",
-        "rail": "VKEEP",
-        "kind": "bulk",
-        "limitMm": 8,
-        "nearest": {
           "ref": "C11",
-          "mm": 2.1048990474604747
-        }
-      },
-      {
-        "pin": "U5.1",
-        "pinName": "VIN",
-        "rail": "DISPLAY5",
-        "kind": "bulk",
-        "limitMm": 8,
-        "nearest": {
-          "ref": "C14",
           "mm": 2.1048990474604747
         }
       }
@@ -492,69 +213,33 @@
   "cam": {
     "scope": "GEOS planar CAM geometry (curved regions, macros, arcs, clear polarity, routed slots). Gerber XY mm (Y up). Checks connectivity, annular rings, hole-to-copper, hole-to-hole, SMD pad-to-pad, copper spacing, track width, and outer-pair reference planes.",
     "samples": 0,
-    "probes": 456,
+    "probes": 325,
     "missingCount": 0,
     "missing": [],
     "opens": [],
     "shorts": [],
-    "holes": 340,
+    "holes": 284,
     "gaps": [
       {
         "rule": "viaOuter",
         "limitMm": 0.2,
-        "minimumMm": 0.4056513048276667,
+        "minimumMm": 0.3754988970685701,
         "below": 0,
         "xy": [
-          53.5,
-          -4.625
+          106.625,
+          -32
         ],
         "layer": 1,
-        "other": "DISPLAY5"
-      },
-      {
-        "rule": "viaInner",
-        "limitMm": 0.2,
-        "minimumMm": 0.4221067811865458,
-        "below": 0,
-        "xy": [
-          24.5,
-          -33
-        ],
-        "layer": 3,
-        "other": "BANK2_R"
+        "other": "GND"
       },
       {
         "rule": "componentOuter",
         "limitMm": 0.28,
-        "minimumMm": 0.5500000000000007,
+        "minimumMm": 0.5004990959133168,
         "below": 0,
         "xy": [
-          27.1,
+          28.9,
           -22.1
-        ],
-        "layer": 4,
-        "other": "USB5"
-      },
-      {
-        "rule": "componentInner",
-        "limitMm": 0.3,
-        "minimumMm": 0.5504998229685751,
-        "below": 0,
-        "xy": [
-          27.1,
-          -15.9
-        ],
-        "layer": 2,
-        "other": "GND"
-      },
-      {
-        "rule": "npthInner",
-        "limitMm": 0.2,
-        "minimumMm": 0.25049996989875606,
-        "below": 0,
-        "xy": [
-          93,
-          -88.5
         ],
         "layer": 2,
         "other": "GND"
@@ -562,25 +247,25 @@
       {
         "rule": "npthOuter",
         "limitMm": 0.2,
-        "minimumMm": 0.3400000000000034,
+        "minimumMm": 0.2504996132839229,
         "below": 0,
         "xy": [
-          70,
-          -46.5
+          93,
+          -55.5
         ],
-        "layer": 1,
-        "other": "KEY02"
+        "layer": 2,
+        "other": "GND"
       }
     ],
     "holeGaps": [
       {
         "rule": "viaToVia",
         "limitMm": 0.2,
-        "minimumMm": 0.6020127783867978,
+        "minimumMm": 0.6020127783867949,
         "below": 0,
         "xy": [
-          89.8125,
-          -33.3125
+          92.1875,
+          -25.4375
         ],
         "holes": [
           "via 0.35",
@@ -590,15 +275,15 @@
       {
         "rule": "padHoleInvolved",
         "limitMm": 0.45,
-        "minimumMm": 0.5305010737986464,
+        "minimumMm": 1,
         "below": 0,
         "xy": [
-          93.0625,
-          -45.6875
+          12,
+          -15.9
         ],
         "holes": [
-          "via 0.35",
-          "npth 1.85"
+          "component 0.80",
+          "component 0.80"
         ]
       }
     ],
@@ -608,59 +293,44 @@
       "minimumMm": 0.21999999999999176,
       "below": 0,
       "xy": [
-        20.1,
-        -32.349999999999994
+        93.6,
+        -32.7
       ],
       "layer": 1,
       "between": [
-        "U2.5",
-        "U2.6"
+        "U3.4",
+        "U3.5"
       ]
     },
     "copperSpacing": [
       {
         "rule": "copperSpacing",
-        "limitMm": 0.09,
-        "minimumMm": 0.21999999999999176,
+        "limitMm": 0.127,
+        "minimumMm": 0.20049836579359567,
         "below": 0,
         "xy": [
-          20.099999999999998,
-          -32.349999999999994
+          52.9375,
+          -64.8125
         ],
         "layer": 1,
         "between": [
-          "RGB_SDA",
+          "KEY11",
           "GND"
         ]
       },
       {
         "rule": "copperSpacing",
-        "limitMm": 0.09,
-        "minimumMm": 0.2471067811865424,
+        "limitMm": 0.127,
+        "minimumMm": 0.2004979220948672,
         "below": 0,
         "xy": [
-          92.4375,
-          -33.3125
+          48,
+          -39
         ],
-        "layer": 3,
+        "layer": 2,
         "between": [
-          "KEY02",
-          "KEY01"
-        ]
-      },
-      {
-        "rule": "copperSpacing",
-        "limitMm": 0.09,
-        "minimumMm": 0.23210678118654218,
-        "below": 0,
-        "xy": [
-          85.8125,
-          -30.6875
-        ],
-        "layer": 4,
-        "between": [
-          "GND",
-          "VBAT"
+          "USB5",
+          "GND"
         ]
       }
     ],
@@ -668,38 +338,36 @@
       {
         "rule": "viaRing",
         "limitMm": 0.05,
-        "minimumMm": 0.17434209809996423,
+        "minimumMm": 0.17478920483589563,
         "below": 0,
         "xy": [
-          85.049,
-          -9.81
+          106.625,
+          -32
         ],
-        "layer": 1,
+        "layer": 2,
         "holeDiameterMm": 0.35
       },
       {
         "rule": "componentRing",
-        "limitMm": 0.15,
-        "minimumMm": 0.2996386368615446,
+        "limitMm": 0.18,
+        "minimumMm": 0.2996386368615414,
         "below": 0,
         "xy": [
-          27.1,
-          -22.1
+          121.5,
+          -13
         ],
-        "layer": 2,
-        "holeDiameterMm": 0.8
+        "layer": 1,
+        "holeDiameterMm": 1.4
       }
     ],
     "minTrackWidthMm": 0.22,
     "tracksBelowLimit": 0,
     "referenceExceptions": [],
     "inputs": {
-      "checks/cam-review/board-NPTH.drl": "544f85eaa6a742c2e4c0008ed3be2ea2d1617be6d8b6ace22c0340976cff9a22",
-      "checks/cam-review/board-F_Cu.gtl": "813882f6d8e7bf41b5aeecd65b26ce1567b6e741aa0b73a42b6252ab76a1f705",
-      "checks/cam-review/board-B_Cu.gbl": "b45c2d80c656ecd8a18c9fbdc936bdd6072b42d7626eb4efc16ae3114e496057",
-      "checks/cam-review/board-In1_Cu.g1": "381a1b7456bb282e56e9cc34d93f23c90559c462a52b826503b15356e52ef0b1",
-      "checks/cam-review/board-In2_Cu.g2": "78133b40720e8a1218596d51b0909da8b40683824f7392cac4da0faddc99ffb9",
-      "checks/cam-review/board-PTH.drl": "a201f3afabd4a3abf18a225ffd6c09c6872158ebd99ea18c05e3a36ebdef3dd2"
+      "checks/cam-review/board-NPTH.drl": "36891c59ff5d1373920c4cdf7a8d098fe814104f605de8859cc41e1d1eeef961",
+      "checks/cam-review/board-F_Cu.gtl": "74d25a9f8ba4a74b3bd19a65da921e49cf8a524f220951d89e20c5291696ff88",
+      "checks/cam-review/board-B_Cu.gbl": "cc575af51ce12aa1f7236827e5d6a6f19ecce7069b61003e58c3d2ee46695ddb",
+      "checks/cam-review/board-PTH.drl": "509e28b6c4570f94c0a949d90ebfdbee6d5a7e935554c1439a86a2cfee85cfa9"
     }
   },
   "lint": {
@@ -707,368 +375,368 @@
     "findings": [],
     "fanout": [
       {
-        "ref": "U9",
+        "ref": "U1",
         "pin": "1",
         "from": {
-          "x": 52.15,
-          "y": 17.3
+          "x": 94.445,
+          "y": 3.18
         },
         "to": {
-          "x": 52.15,
-          "y": 16.8
+          "x": 94.445,
+          "y": 1.9800000000000002
         }
       },
       {
-        "ref": "U9",
+        "ref": "U1",
         "pin": "2",
         "from": {
-          "x": 52.15,
-          "y": 18.25
+          "x": 94.445,
+          "y": 5.72
         },
         "to": {
-          "x": 51.4,
-          "y": 18.25
+          "x": 92.86999999999999,
+          "y": 5.72
         }
       },
       {
-        "ref": "U9",
+        "ref": "U1",
         "pin": "3",
         "from": {
-          "x": 52.15,
-          "y": 19.2
+          "x": 94.445,
+          "y": 8.26
         },
         "to": {
-          "x": 52.15,
-          "y": 19.7
+          "x": 92.86999999999999,
+          "y": 8.26
         }
       },
       {
-        "ref": "U9",
+        "ref": "U1",
         "pin": "4",
         "from": {
-          "x": 54.75,
-          "y": 19.2
+          "x": 94.445,
+          "y": 10.8
         },
         "to": {
-          "x": 54.75,
-          "y": 19.7
+          "x": 92.86999999999999,
+          "y": 10.8
         }
       },
       {
-        "ref": "U9",
+        "ref": "U1",
         "pin": "5",
         "from": {
-          "x": 54.75,
-          "y": 18.25
+          "x": 94.445,
+          "y": 13.34
         },
         "to": {
-          "x": 55.5,
-          "y": 18.25
+          "x": 92.86999999999999,
+          "y": 13.34
         }
       },
       {
-        "ref": "U9",
+        "ref": "U1",
         "pin": "6",
         "from": {
-          "x": 54.75,
-          "y": 17.3
+          "x": 94.445,
+          "y": 15.88
         },
         "to": {
-          "x": 54.75,
-          "y": 16.8
+          "x": 92.86999999999999,
+          "y": 15.88
         }
       },
       {
-        "ref": "U11",
+        "ref": "U1",
+        "pin": "7",
+        "from": {
+          "x": 94.445,
+          "y": 18.42
+        },
+        "to": {
+          "x": 94.445,
+          "y": 19.62
+        }
+      },
+      {
+        "ref": "U1",
+        "pin": "8",
+        "from": {
+          "x": 110.61,
+          "y": 18.42
+        },
+        "to": {
+          "x": 110.61,
+          "y": 19.62
+        }
+      },
+      {
+        "ref": "U1",
+        "pin": "9",
+        "from": {
+          "x": 110.61,
+          "y": 15.88
+        },
+        "to": {
+          "x": 112.185,
+          "y": 15.88
+        }
+      },
+      {
+        "ref": "U1",
+        "pin": "10",
+        "from": {
+          "x": 110.61,
+          "y": 13.34
+        },
+        "to": {
+          "x": 112.185,
+          "y": 13.34
+        }
+      },
+      {
+        "ref": "U1",
+        "pin": "11",
+        "from": {
+          "x": 110.61,
+          "y": 10.8
+        },
+        "to": {
+          "x": 112.185,
+          "y": 10.8
+        }
+      },
+      {
+        "ref": "U1",
+        "pin": "12",
+        "from": {
+          "x": 110.61,
+          "y": 8.26
+        },
+        "to": {
+          "x": 112.185,
+          "y": 8.26
+        }
+      },
+      {
+        "ref": "U1",
+        "pin": "13",
+        "from": {
+          "x": 110.61,
+          "y": 5.72
+        },
+        "to": {
+          "x": 112.185,
+          "y": 5.72
+        }
+      },
+      {
+        "ref": "U1",
+        "pin": "14",
+        "from": {
+          "x": 110.61,
+          "y": 3.18
+        },
+        "to": {
+          "x": 110.61,
+          "y": 1.9800000000000002
+        }
+      },
+      {
+        "ref": "U3",
         "pin": "1",
         "from": {
-          "x": 88.9,
-          "y": 15.45
+          "x": 93.6,
+          "y": 30.425
         },
         "to": {
-          "x": 88.9,
-          "y": 14.95
+          "x": 93.6,
+          "y": 30.01
         }
       },
       {
-        "ref": "U11",
+        "ref": "U3",
         "pin": "2",
         "from": {
-          "x": 88.9,
-          "y": 16.4
+          "x": 93.6,
+          "y": 31.075
         },
         "to": {
-          "x": 88.15,
-          "y": 16.4
+          "x": 92.64999999999999,
+          "y": 31.075
         }
       },
       {
-        "ref": "U11",
+        "ref": "U3",
         "pin": "3",
         "from": {
-          "x": 88.9,
-          "y": 17.35
+          "x": 93.6,
+          "y": 31.725
         },
         "to": {
-          "x": 88.9,
-          "y": 17.85
+          "x": 92.64999999999999,
+          "y": 31.725
         }
       },
       {
-        "ref": "U11",
+        "ref": "U3",
         "pin": "4",
         "from": {
-          "x": 91.5,
-          "y": 17.35
+          "x": 93.6,
+          "y": 32.375
         },
         "to": {
-          "x": 91.5,
-          "y": 17.85
+          "x": 92.64999999999999,
+          "y": 32.375
         }
       },
       {
-        "ref": "U11",
+        "ref": "U3",
         "pin": "5",
         "from": {
-          "x": 91.5,
-          "y": 16.4
+          "x": 93.6,
+          "y": 33.025
         },
         "to": {
-          "x": 92.25,
-          "y": 16.4
+          "x": 92.64999999999999,
+          "y": 33.025
         }
       },
       {
-        "ref": "U11",
+        "ref": "U3",
         "pin": "6",
         "from": {
-          "x": 91.5,
-          "y": 15.45
+          "x": 93.6,
+          "y": 33.675
         },
         "to": {
-          "x": 91.5,
-          "y": 14.95
+          "x": 92.64999999999999,
+          "y": 33.675
         }
       },
       {
-        "ref": "U7",
-        "pin": "1",
+        "ref": "U3",
+        "pin": "7",
         "from": {
-          "x": 84.25,
-          "y": 22.55
+          "x": 93.6,
+          "y": 34.325
         },
         "to": {
-          "x": 84.25,
-          "y": 22.05
+          "x": 92.64999999999999,
+          "y": 34.325
         }
       },
       {
-        "ref": "U7",
-        "pin": "2",
+        "ref": "U3",
+        "pin": "8",
         "from": {
-          "x": 84.25,
-          "y": 23.5
+          "x": 93.6,
+          "y": 34.975
         },
         "to": {
-          "x": 83.5,
-          "y": 23.5
+          "x": 92.64999999999999,
+          "y": 34.975
         }
       },
       {
-        "ref": "U7",
-        "pin": "3",
+        "ref": "U3",
+        "pin": "9",
         "from": {
-          "x": 84.25,
-          "y": 24.45
+          "x": 93.6,
+          "y": 35.625
         },
         "to": {
-          "x": 84.25,
-          "y": 24.95
+          "x": 92.64999999999999,
+          "y": 35.625
         }
       },
       {
-        "ref": "U7",
-        "pin": "4",
+        "ref": "U3",
+        "pin": "10",
         "from": {
-          "x": 86.85,
-          "y": 24.45
+          "x": 93.6,
+          "y": 36.275
         },
         "to": {
-          "x": 86.85,
-          "y": 24.95
+          "x": 92.64999999999999,
+          "y": 36.275
         }
       },
       {
-        "ref": "U7",
-        "pin": "5",
+        "ref": "U3",
+        "pin": "11",
         "from": {
-          "x": 86.85,
-          "y": 23.5
+          "x": 93.6,
+          "y": 36.925
         },
         "to": {
-          "x": 87.6,
-          "y": 23.5
+          "x": 92.64999999999999,
+          "y": 36.925
         }
       },
       {
-        "ref": "U7",
-        "pin": "6",
+        "ref": "U3",
+        "pin": "12",
         "from": {
-          "x": 86.85,
-          "y": 22.55
+          "x": 93.6,
+          "y": 37.575
         },
         "to": {
-          "x": 86.85,
-          "y": 22.05
+          "x": 93.6,
+          "y": 37.99000000000001
         }
       },
       {
-        "ref": "U6",
-        "pin": "1",
+        "ref": "U3",
+        "pin": "13",
         "from": {
-          "x": 84.25,
-          "y": 7.05
+          "x": 99.4,
+          "y": 37.575
         },
         "to": {
-          "x": 84.25,
-          "y": 6.55
+          "x": 99.4,
+          "y": 37.99000000000001
         }
       },
       {
-        "ref": "U6",
-        "pin": "2",
+        "ref": "U3",
+        "pin": "14",
         "from": {
-          "x": 84.25,
-          "y": 8
+          "x": 99.4,
+          "y": 36.925
         },
         "to": {
-          "x": 83.5,
-          "y": 8
+          "x": 100.35000000000001,
+          "y": 36.925
         }
       },
       {
-        "ref": "U6",
-        "pin": "3",
+        "ref": "U3",
+        "pin": "15",
         "from": {
-          "x": 84.25,
-          "y": 8.95
+          "x": 99.4,
+          "y": 36.275
         },
         "to": {
-          "x": 84.25,
-          "y": 9.45
+          "x": 100.35000000000001,
+          "y": 36.275
         }
       },
       {
-        "ref": "U6",
-        "pin": "4",
+        "ref": "U3",
+        "pin": "16",
         "from": {
-          "x": 86.85,
-          "y": 8.95
+          "x": 99.4,
+          "y": 35.625
         },
         "to": {
-          "x": 86.85,
-          "y": 9.45
-        }
-      },
-      {
-        "ref": "U6",
-        "pin": "5",
-        "from": {
-          "x": 86.85,
-          "y": 8
-        },
-        "to": {
-          "x": 87.6,
-          "y": 8
-        }
-      },
-      {
-        "ref": "U6",
-        "pin": "6",
-        "from": {
-          "x": 86.85,
-          "y": 7.05
-        },
-        "to": {
-          "x": 86.85,
-          "y": 6.55
-        }
-      },
-      {
-        "ref": "U2",
-        "pin": "1",
-        "from": {
-          "x": 20.1,
-          "y": 29.425
-        },
-        "to": {
-          "x": 20.1,
-          "y": 29.01
-        }
-      },
-      {
-        "ref": "U2",
-        "pin": "2",
-        "from": {
-          "x": 20.1,
-          "y": 30.075
-        },
-        "to": {
-          "x": 19.150000000000002,
-          "y": 30.075
-        }
-      },
-      {
-        "ref": "U2",
-        "pin": "3",
-        "from": {
-          "x": 20.1,
-          "y": 30.725
-        },
-        "to": {
-          "x": 19.150000000000002,
-          "y": 30.725
-        }
-      },
-      {
-        "ref": "U2",
-        "pin": "4",
-        "from": {
-          "x": 20.1,
-          "y": 31.375
-        },
-        "to": {
-          "x": 19.150000000000002,
-          "y": 31.375
-        }
-      },
-      {
-        "ref": "U2",
-        "pin": "5",
-        "from": {
-          "x": 20.1,
-          "y": 32.025
-        },
-        "to": {
-          "x": 19.150000000000002,
-          "y": 32.025
-        }
-      },
-      {
-        "ref": "U2",
-        "pin": "6",
-        "from": {
-          "x": 20.1,
-          "y": 32.675
-        },
-        "to": {
-          "x": 19.150000000000002,
-          "y": 32.675
+          "x": 100.35000000000001,
+          "y": 35.625
         }
       }
     ],
     "placement": {
-      "hpwlMm": 3345.2000000000007,
+      "hpwlMm": 2883.98,
       "metric": "Sum of net bounding-box half perimeters, lower is shorter"
     },
     "scope": "Advisory straight segments and pad boxes. Zone contacts, arc continuity, via spans and planes unverified. Escape candidates are independent and unrouted."
@@ -1076,36 +744,36 @@
   "drillScreen": {
     "status": "within_limits",
     "scope": "Nominal via drills by type. Rings and gaps cover centered round and oval/slotted through drills and simple lands. This drill screen excludes copper clearances, return paths and exported CAM.",
-    "layers": 4,
-    "profile": "jlcpcb-multilayer-1oz",
+    "layers": 2,
+    "profile": "jlcpcb-2layer-1oz",
     "limits": {
       "source": "https://jlcpcb.com/capabilities/pcb-capabilities (2026-12-17)",
-      "platedRingMm": 0.15,
+      "platedRingMm": 0.18,
       "viaRingMm": 0.05,
       "platedSlotWidthMm": 0.35,
       "padHoleGapMm": 0.45,
       "viaHoleGapMm": 0.2
     },
-    "holes": 340,
+    "holes": 284,
     "failedRules": [],
     "results": [
       {
         "rule": "platedRingMm",
-        "count": 91,
+        "count": 95,
         "minimumMm": 0.29999999999999993,
-        "limitMm": 0.15,
+        "limitMm": 0.18,
         "belowLimit": 0,
         "worst": [
           {
-            "id": "SW18.L1",
-            "x": 44.9,
+            "id": "SW16.L1",
+            "x": 12.9,
             "y": 22.1,
             "a": [
-              44.9,
+              12.9,
               22.1
             ],
             "b": [
-              44.9,
+              12.9,
               22.1
             ],
             "radius": 0.4,
@@ -1117,7 +785,7 @@
       {
         "rule": "platedSlotWidthMm",
         "count": 2,
-        "minimumMm": 1.8,
+        "minimumMm": 1.9,
         "limitMm": 0.35,
         "belowLimit": 0,
         "worst": [
@@ -1133,30 +801,30 @@
               118.5,
               21.15
             ],
-            "radius": 0.9,
-            "halfX": 0.9,
+            "radius": 0.95,
+            "halfX": 0.95,
             "via": false
           }
         ]
       },
       {
         "rule": "viaDrillMm",
-        "count": 219,
+        "count": 159,
         "minimumMm": 0.35,
         "limitMm": null,
         "belowLimit": null,
         "worst": [
           {
-            "id": "02a586b9-8ac0-49a5-be52-c44c333453d4",
-            "x": 85.0488,
-            "y": 9.8104,
+            "id": "e8a16ccf-0740-4111-9022-8f9fa17f84a3",
+            "x": 122,
+            "y": 33.75,
             "a": [
-              85.0488,
-              9.8104
+              122,
+              33.75
             ],
             "b": [
-              85.0488,
-              9.8104
+              122,
+              33.75
             ],
             "radius": 0.175,
             "halfX": 0.175,
@@ -1166,22 +834,22 @@
       },
       {
         "rule": "viaRingMm",
-        "count": 219,
+        "count": 159,
         "minimumMm": 0.175,
         "limitMm": 0.05,
         "belowLimit": 0,
         "worst": [
           {
-            "id": "02a586b9-8ac0-49a5-be52-c44c333453d4",
-            "x": 85.0488,
-            "y": 9.8104,
+            "id": "e8a16ccf-0740-4111-9022-8f9fa17f84a3",
+            "x": 122,
+            "y": 33.75,
             "a": [
-              85.0488,
-              9.8104
+              122,
+              33.75
             ],
             "b": [
-              85.0488,
-              9.8104
+              122,
+              33.75
             ],
             "radius": 0.175,
             "halfX": 0.175,
@@ -1191,79 +859,79 @@
       },
       {
         "rule": "padHoleGapMm",
-        "count": 1340,
-        "minimumMm": 0.5298006013006622,
+        "count": 1126,
+        "minimumMm": 0.9999999999999972,
         "limitMm": 0.45,
         "belowLimit": 0,
         "worst": [
           {
-            "id": "SW4.NPTH",
-            "x": 93,
-            "y": 46.5,
+            "id": "SW17.L3",
+            "x": 27.1,
+            "y": 22.1,
             "a": [
-              93,
-              46.5
+              27.1,
+              22.1
             ],
             "b": [
-              93,
-              46.5
+              27.1,
+              22.1
             ],
-            "radius": 0.925,
-            "halfX": 0.925,
+            "radius": 0.4,
+            "halfX": 0.4,
             "via": false
           },
           {
-            "id": "c7804fb5-8472-41fb-9884-49bb40117da3",
-            "x": 93.125,
-            "y": 44.875,
+            "id": "SW17.L1",
+            "x": 28.9,
+            "y": 22.1,
             "a": [
-              93.125,
-              44.875
+              28.9,
+              22.1
             ],
             "b": [
-              93.125,
-              44.875
+              28.9,
+              22.1
             ],
-            "radius": 0.175,
-            "halfX": 0.175,
-            "via": true
+            "radius": 0.4,
+            "halfX": 0.4,
+            "via": false
           }
         ]
       },
       {
         "rule": "viaHoleGapMm",
-        "count": 1049,
+        "count": 708,
         "minimumMm": 0.6019716382329885,
         "limitMm": 0.2,
         "belowLimit": 0,
         "worst": [
           {
-            "id": "fd41ec8e-2da5-4c2b-a8d1-7d5ba25acffd",
-            "x": 33.875,
-            "y": 19.5,
+            "id": "d01d8ddf-a84a-42b2-b325-dbfd8bd64cc1",
+            "x": 91.75,
+            "y": 25.25,
             "a": [
-              33.875,
-              19.5
+              91.75,
+              25.25
             ],
             "b": [
-              33.875,
-              19.5
+              91.75,
+              25.25
             ],
             "radius": 0.175,
             "halfX": 0.175,
             "via": true
           },
           {
-            "id": "c0a4dcc0-9a64-4a3a-862c-8a76f9fbdb88",
-            "x": 34.75,
-            "y": 19.875,
+            "id": "84ce905d-e090-4ee6-afe7-b7579e82c59d",
+            "x": 92.625,
+            "y": 25.625,
             "a": [
-              34.75,
-              19.875
+              92.625,
+              25.625
             ],
             "b": [
-              34.75,
-              19.875
+              92.625,
+              25.625
             ],
             "radius": 0.175,
             "halfX": 0.175,
@@ -1281,7 +949,7 @@
     "skippedExamples": []
   },
   "projectDependencies": {
-    "revision": "d593059541487d07340f7e7cc57082f462d618782ea417533348afa01aad118b",
+    "revision": "d5a2b72a84e5c1325dd002909c088ad0d6405e78bd1349423bb99c3dcf4ae970",
     "files": [
       {
         "path": "board.kicad_dru",
@@ -1289,15 +957,15 @@
       },
       {
         "path": "board.kicad_pro",
-        "sha256": "9a5df50a60a01d914257db6e001f2b22ae84d2c36e10c45fe21f2554d96397d7"
+        "sha256": "52bce9e02fd020a366c5ec34153e228421bc15545bdcbb0054881742cc13322b"
       },
       {
         "path": "board.kicad_sch",
-        "sha256": "70274e085ceb148a3308240cc2ecc85df33fe31b09930f41c2e3aa3f9d61b77b"
+        "sha256": "3c588c00e51f941aa5a5510f82d7d746569f8fcac3bac017a63f4356ef2a40a1"
       },
       {
         "path": "circuit.netlist.json",
-        "sha256": "bc2053926565ff8bdb602a80c34a266115a9d5a8db0406e809c17cb35cdfe311"
+        "sha256": "6d5fd37690b786126299c79979922fdb0de2aedeb694445732921868ce3aae94"
       },
       {
         "path": "fp-lib-table",
@@ -1305,75 +973,59 @@
       },
       {
         "path": "One.kicad_sym",
-        "sha256": "e12dadb9195bb83fdbe93638b95346341dfe1ebafd8c84ea9a49da1a9af8f335"
-      },
-      {
-        "path": "One.pretty/Al_6x5.kicad_mod",
-        "sha256": "bf82fa09acb1006184c6beda88a86ae8dee2ed0c18ea4d605ff9fccc8c1a014c"
-      },
-      {
-        "path": "One.pretty/AND_DBV.kicad_mod",
-        "sha256": "38bd7c7ff91f88c6c3d03124d181c7a9b111ba9dc1d51fc657a3ef271bce4e81"
+        "sha256": "639885b301e0ea4f162ebf7c2d11df47de7336c707711bde1087d2f1d510a610"
       },
       {
         "path": "One.pretty/B3F_4055.kicad_mod",
-        "sha256": "788ea98b8a6559120c2a9c56acec2a87d746b59533ff05976961a4c9eda20b75"
+        "sha256": "54a88162bacb57fd1e882109596d71b2b59a6fdd0df96e34e4578ebb2d40a222"
       },
       {
         "path": "One.pretty/Cap_0603.kicad_mod",
-        "sha256": "21bb038bda24757d2aee23df48dca8c5c5f968dfbc9c4fee225b0bc45a176c6e"
+        "sha256": "f4bb154e64c190a705ff64d1979b45e3aef157c2318f77e3d394f8437102075d"
       },
       {
         "path": "One.pretty/Cap0805.kicad_mod",
-        "sha256": "d3a01e25e7bfcd59259704c22808c423374672664f611eba23545bbee72452c2"
+        "sha256": "6308dbb03c4832a17595fc8335445a16e8c889595b1cd5a7edc8c5856171169a"
       },
       {
         "path": "One.pretty/EC11N.kicad_mod",
-        "sha256": "8cd946ee200ca7fd34d0b1d29cd3232b09151fadc759b1ef3a3e4874649c0044"
+        "sha256": "842d224ebb42a01faa967523e8f21c2d59863e227d31da4d0e70a908c71e2b75"
+      },
+      {
+        "path": "One.pretty/HDR_1X4_DS1.kicad_mod",
+        "sha256": "e3ea7c9d5431ee04eece2f1a60956c37059e5243181787ede80055159fe6e8af"
+      },
+      {
+        "path": "One.pretty/OLED_4PIN.kicad_mod",
+        "sha256": "18ac9df03d7de4f7dc27518f4423ea45a5d759fdc81778ee1cf8a3f8c65cd191"
       },
       {
         "path": "One.pretty/PW0024A.kicad_mod",
-        "sha256": "15f0287510d819195eed0bdec25d0951d5ef5e95acc4bd5c2381addd0defd3d4"
+        "sha256": "0bbf86c92afc8152715a01a9f80dd306ccecec8641630923b67ac2d78fb023bb"
       },
       {
         "path": "One.pretty/Res_0603.kicad_mod",
-        "sha256": "36af32b5630eec0e9c7a8027c254e02e03d4960b5bbe8bbed831c4ea3becf793"
-      },
-      {
-        "path": "One.pretty/Res_1206.kicad_mod",
-        "sha256": "c7e3f199b8f8f223ca0fc7769c3b888006a244c5a18591b9ed2734b10d0ae533"
-      },
-      {
-        "path": "One.pretty/SOD123.kicad_mod",
-        "sha256": "71c05897343c65cd74c85c351f579a711cd271017dd73b4a0bf6a1df5c082435"
+        "sha256": "a10020553a360303d4c59f1741a86811d40013baf5c1b549d7712e47f6659aeb"
       },
       {
         "path": "One.pretty/SOT23_5.kicad_mod",
-        "sha256": "c4e93ce0fd4a5ab018124d64fb42a2a3dd8167e1db984683d272b047662adff5"
+        "sha256": "4d114d23d8611c2bba649a75a865022ec148eaa97bcf582714331983a6d58eb6"
       },
       {
         "path": "One.pretty/TCA9555PW.kicad_mod",
-        "sha256": "28a065be5556c80e5a9daf73065c86e6d77fd44e815b461a2dc81b0ec545a34a"
+        "sha256": "b3f2010bd0aa5e82fbf85b2b9c077c2d2f55d5dd769b2a064fb990566ca8c050"
       },
       {
         "path": "One.pretty/TPS22917_DBV.kicad_mod",
-        "sha256": "415a1b6e654e318f4c61ede19540289b9e4321e70a50ce10b5012c5197c0d48d"
-      },
-      {
-        "path": "One.pretty/TPS3808_DBV.kicad_mod",
-        "sha256": "cc9dd04d653f2778cbb2fc8e1ceed61db38f3a5fa41288c4507a5d0ff1a8306b"
+        "sha256": "e9d991c6f8a142ca5401a5ef603e70743b3b219ceff4f18bb874f9648c42014f"
       },
       {
         "path": "One.pretty/TSL06151_RGB.kicad_mod",
-        "sha256": "89617d4c323932911a3c8dd6d41ff451dcb1ca9e3ecfd7092cafb770bc619e19"
-      },
-      {
-        "path": "One.pretty/X096_H30.kicad_mod",
-        "sha256": "f6ac3d6094364df5bc127458bb19b1fb30c806a92baf4fe5573de0a06feb34cb"
+        "sha256": "6ff5f8e19e9d4dfee7af769593ec7e076e9e27f466049523d53aeb2edf2bf296"
       },
       {
         "path": "One.pretty/XIAO_NRF52840.kicad_mod",
-        "sha256": "8d23923325b4b6fa0bcfc52eaa2e4883e5c347347ae96863c6a8fa28c3f11bea"
+        "sha256": "acad64d87602d4a15e9bcd54310af4ad78159dcd93d5850a103cd3585135a892"
       },
       {
         "path": "sym-lib-table",
@@ -1385,14 +1037,14 @@
   },
   "schematicHierarchy": {
     "scope": "complete saved hierarchy",
-    "aggregateRevision": "525f93c926637f9bbe2516d69952a8123793de8a3d07cc863eb565c99ade7d73",
+    "aggregateRevision": "fb392f49901ecd544a28cd69c2273531335ece7df803a16825fb9811e49071ee",
     "referencedSheetCount": 1,
     "complete": true,
     "source": {
       "hierarchy": "native-kicad-project",
       "electrical": "packaged-kicad-cli-netlist",
       "kicadCli": {
-        "path": "kicad-cli",
+        "path": ".orbit-runtime/kicad-cli/kicad-cli",
         "version": "10.99.0"
       }
     }
@@ -2254,360 +1906,44 @@
         {
           "target": {
             "pad": "1",
-            "x": 59.85,
-            "y": 35.52
+            "x": 66.19,
+            "y": 2.5
           },
-          "x": 59.85,
-          "y": 35.52,
-          "axisDeg": 90,
+          "x": 66.19,
+          "y": 2.5,
           "errorMm": 0,
           "status": "match"
         },
         {
           "target": {
             "pad": "2",
-            "x": 60.550000000000004,
-            "y": 35.52
+            "x": 68.73,
+            "y": 2.5
           },
-          "x": 60.55,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 7.105427357601002e-15,
+          "x": 68.73,
+          "y": 2.5,
+          "errorMm": 0,
           "status": "match"
         },
         {
           "target": {
             "pad": "3",
-            "x": 61.25,
-            "y": 35.52
+            "x": 71.27,
+            "y": 2.5
           },
-          "x": 61.25,
-          "y": 35.52,
-          "axisDeg": 90,
+          "x": 71.27,
+          "y": 2.5,
           "errorMm": 0,
           "status": "match"
         },
         {
           "target": {
             "pad": "4",
-            "x": 61.95,
-            "y": 35.52
+            "x": 73.81,
+            "y": 2.5
           },
-          "x": 61.95,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "5",
-            "x": 62.65,
-            "y": 35.52
-          },
-          "x": 62.65,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "6",
-            "x": 63.35,
-            "y": 35.52
-          },
-          "x": 63.35,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "7",
-            "x": 64.05,
-            "y": 35.52
-          },
-          "x": 64.05,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "8",
-            "x": 64.75,
-            "y": 35.52
-          },
-          "x": 64.75,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "9",
-            "x": 65.45,
-            "y": 35.52
-          },
-          "x": 65.45,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "10",
-            "x": 66.15,
-            "y": 35.52
-          },
-          "x": 66.15,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "11",
-            "x": 66.85,
-            "y": 35.52
-          },
-          "x": 66.85,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "12",
-            "x": 67.55,
-            "y": 35.52
-          },
-          "x": 67.55,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "13",
-            "x": 68.25,
-            "y": 35.52
-          },
-          "x": 68.25,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "14",
-            "x": 68.95,
-            "y": 35.52
-          },
-          "x": 68.95,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "15",
-            "x": 69.65,
-            "y": 35.52
-          },
-          "x": 69.65,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "16",
-            "x": 70.35,
-            "y": 35.52
-          },
-          "x": 70.35,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "17",
-            "x": 71.05,
-            "y": 35.52
-          },
-          "x": 71.05,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "18",
-            "x": 71.75,
-            "y": 35.52
-          },
-          "x": 71.75,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "19",
-            "x": 72.45,
-            "y": 35.52
-          },
-          "x": 72.45,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "20",
-            "x": 73.15,
-            "y": 35.52
-          },
-          "x": 73.15,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "21",
-            "x": 73.85,
-            "y": 35.52
-          },
-          "x": 73.85,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "22",
-            "x": 74.55,
-            "y": 35.52
-          },
-          "x": 74.55,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "23",
-            "x": 75.25,
-            "y": 35.52
-          },
-          "x": 75.25,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "24",
-            "x": 75.95,
-            "y": 35.52
-          },
-          "x": 75.95,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "25",
-            "x": 76.65,
-            "y": 35.52
-          },
-          "x": 76.65,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "26",
-            "x": 77.35,
-            "y": 35.52
-          },
-          "x": 77.35,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "27",
-            "x": 78.05,
-            "y": 35.52
-          },
-          "x": 78.05,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "28",
-            "x": 78.75,
-            "y": 35.52
-          },
-          "x": 78.75,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "29",
-            "x": 79.45,
-            "y": 35.52
-          },
-          "x": 79.45,
-          "y": 35.52,
-          "axisDeg": 90,
-          "errorMm": 0,
-          "status": "match"
-        },
-        {
-          "target": {
-            "pad": "30",
-            "x": 80.15,
-            "y": 35.52
-          },
-          "x": 80.15,
-          "y": 35.52,
-          "axisDeg": 90,
+          "x": 73.81,
+          "y": 2.5,
           "errorMm": 0,
           "status": "match"
         }
@@ -3568,7 +2904,7 @@
   "raw": {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-22T04:14:44",
+    "date": "2026-12-22T12:11:17",
     "ignored_checks": [
       {
         "description": "Footprint has no courtyard defined",
@@ -3604,20 +2940,14 @@
   "schematicParityChecked": true,
   "severity": "project",
   "pcbRevision": {
-    "sha256": "e5069e18e92ee1d7fa9298ef4e2edf4d58ff80f50257d4e37b8fd3f537f78cdb",
-    "bytes": 1091676
+    "sha256": "a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b",
+    "bytes": 894840
   },
   "checkScope": {
     "cli": "10.99.0",
     "severity": "project",
     "parity": true,
     "refill": true,
-    "dependencies": "d593059541487d07340f7e7cc57082f462d618782ea417533348afa01aad118b"
-  },
-  "changes": {
-    "from": "e5069e18e92ee1d7fa9298ef4e2edf4d58ff80f50257d4e37b8fd3f537f78cdb",
-    "added": [],
-    "retained": 0,
-    "removed": 0
+    "dependencies": "d5a2b72a84e5c1325dd002909c088ad0d6405e78bd1349423bb99c3dcf4ae970"
   }
 }

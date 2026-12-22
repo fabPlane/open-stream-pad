@@ -1,4 +1,4 @@
-"""Open Stream Pad Direct 03, preview and assembly model in mm.
+"""Open Stream Pad Value 07, preview and assembly model in mm.
 Geometry for printing comes from the supplied STL solids. Purchased parts and solder
 are representative envelopes. Do not print this assembled GLB or manufacture from it.
 """
@@ -17,7 +17,7 @@ project=args.project.resolve()
 out=args.dest.resolve()
 out.mkdir(parents=True,exist_ok=True)
 sys.path.insert(0,str(project/'design'))
-from case_one import pt,ks,ds,ls,hs,box,rr,cyl,M,pi,union,tm,hexagon
+from case_one import props,AREA_Y,GLASS_Y,MOD_Y,pt,ks,ds,ls,hs,box,rr,cyl,M,pi,union,tm,hexagon
 from fit_verify import read,positions
 from supports import feet
 firmware=project/'firmware'
@@ -31,7 +31,7 @@ kicad=sx.loads((project/'board.kicad_pcb').read_text())
 def many(o,k):return [e for e in o if type(e)==list and str(e[0])==k]
 def one(o,k):return next((e[1:]for e in many(o,k)),[])
 fps={one(f,'property')[1]:f for f in many(kicad,'footprint')}
-assert set(fps)==set(parts)==set(positions) and len(parts)==97
+assert set(fps)==set(parts)==set(positions) and len(parts)==57
 for ref,f in fps.items():
  t=one(f,'transform');assert one(t,'rotate')==[0] and math.dist(one(t,'translate'),parts[ref]['xy'])<.0001
 assert ks==[positions['SW'+str(i)]for i in range(1,16)] and ls==[positions['SW'+str(i)]for i in range(16,19)]
@@ -51,7 +51,7 @@ def stroke(a,b,width,z0,z1):
  h=math.dist(a,b)
  return box(0,0,h,width,z0,z1).rotate([0,0,math.degrees(math.atan2(b[1]-a[1],b[0]-a[0]))]).translate([.5*(a[0]+b[0]),.5*(a[1]+b[1]),0])
 def board():
- holes=[cyl(x,y,1.65,-2,.4,48)for x,y in hs]
+ holes=[cyl(x,y,1.65,-2,.4,48)for x,y in hs]+[cyl(x,y,2.10,-2,.4,48)for x,y in props]
  n=0
  for ref,f in fps.items():
   x,y=positions[ref]
@@ -69,6 +69,7 @@ def board():
     # Underside fillets and the rectangular tails are illustrative.
     solder=slot(X,Y,.86*w,.86*h,-1.855,-1.639,16)
     piece('Solder',silver,solder)
+    if ref=='DS1':continue  # J1 supplies these pins
     if ref=='ENC1':
      w,h=(.45,2.4) if aa!=bb else (.76,.3)
     elif ref in ('SW16','SW17','SW18'):w,h=(.48,.22)if aa>=1 else(.37,.20)
@@ -77,7 +78,7 @@ def board():
    else:
     piece('Lands',gold,rounded(X,Y,w,h,min(.10,min(w,h)/5),.005,.045))
    n+=1
- assert n==365
+ assert n==230-4
  v=many(kicad,'via')
  for a in v:
   x,y=pt(one(a,'at'));r=one(a,'drill')[0]/2;od=one(a,'size')[0]/2
@@ -90,25 +91,15 @@ def board():
    p1=pt(one(t,'start'));p2=pt(one(t,'end'));z=.004 if side=='F.Cu'else -1.61
    piece('Tracks','25674E',stroke(p1,p2,one(t,'width')[0],z,z+.006))
  piece('PCB',green,box(0,0,140,106,-1.6,0)-union(holes))
- print(n,'numbered contacts',len(holes)-len(v),'mechanical and land openings',len(v),'vias')
+ print(n+4,'numbered contacts',len(holes)-len(v),'mechanical and land openings',len(v),'vias')
 def discretes():
  done=set()
  for ref,f in fps.items():
   x,y=positions[ref]
   def single(c,s):piece('Discretes',c,s)
-  if ref in ('C18','C19','C26'):
-   single(charcoal,rounded(x,y,6.6,6.6,.72,.055,.7))
-   single(silver,cyl(x,y,3.15,.7,5.38,48))
-   single(steel,cyl(x,y,2.88,5.38,5.43,48))
-   single(coal,cyl(x,y,2.87,5.43,5.46,48)^box(x+2.35,y,1.8,6,5.427,5.48))
-   single(ivory,box(x+2.08,y,.25,1.43,5.46,5.48))
-   for sign in (-1,1):single(silver,box(x+sign*2.98,y,1.34,1.1,.05,.26))
-  elif ref=='D1':
-   single(coal,rounded(x,y,2.7,1.6,.18,.16,1.18))
-   single(silver,box(x-.88,y,.29,1.6,1.18,1.2))
-   for sign in (-1,1):single(silver,box(x+sign*1.55,y,.74,.6,.05,.31))
-  elif ref[0]in 'RC':
-   w,h,z=(3.2,1.6,.6)if ref=='R25' else (2,1.25,1.17)if '0805'in parts[ref]['footprint'] else (1.6,.8,.52 if ref[0]=='R'else .8)
+  if ref=='J1':continue
+  if ref[0]in 'RC':
+   w,h,z=(2,1.25,1.17)if '0805'in parts[ref]['footprint'] else (1.6,.8,.52 if ref[0]=='R'else .8)
    single('AD8052' if ref[0]=='C' else coal,box(x,y,w-.38,h,.105,z))
    for sign in (-1,1):single(silver,box(x+sign*(w/2-.1),y,.24,h+.015,.05,z+.009))
   elif ref[0]=='U'and ref!='U1':
@@ -126,7 +117,7 @@ def discretes():
     single(silver,M.batch_hull([a,box(x+dx-s*foot*.6,y-dy,.14,lead,.1,.22)])+b+M.batch_hull([c,box(x+dx-s*foot*.6,y-dy,.14,lead,.43,.57)]))
   else:continue
   done.add(ref)
- assert len(done)==76,(len(done),set(fps)-done)
+ assert len(done)==35,(len(done),set(fps)-done)
 def controls_3d():
  def part(c,s):piece('Hardware',c,s)
  for x,y in ks:
@@ -190,20 +181,25 @@ def module():
   add(coal,box(35.35+(i-2)*.88,46.25,.63,.54,1.35,1.89))
 def panel():
  def add(c,s):piece('OLED',c,s)
- # 0.15 mm mounting allowance, 1.3 mm glass stack and optical surface.
- add(charcoal,box(0,38.70,24.74,16.60,.04,.15))
- add('060B12',rounded(0,38.70,24.74,16.60,.25,.15,1.45,18))
- add('121820',box(0,40.2125,22.74,12.175,1.45,1.475))
- add('181919',box(0,31.85,22.6,1.37,1.45,1.476))
- add('A4652C',box(0,27.7,8,6,.11,.2))
- add('A4652C',M.batch_hull([box(0,25.1,8,.2,.11,.2),box(0,21,22,.2,.11,.2)]))
- add('A4652C',box(0,19.83,22,2.76,.11,.2))
- for i in range(30):
-  a=(i-14.5)*.7
-  add(gold,box(a,17.48,.4,2.05,.045,.21))
-  add('B97939',stroke((a,18.4),(a,21.04),.115,.201,.219))
-  add('BD833D',stroke((a,21.04),(a*.35,25.20),.12,.201,.216))
-  add('B97939',stroke((a*.35,25.2),(a*.35,30.55),.10,.201,.219))
+ x0,y0=positions['DS1']
+ pins=[x0-3.81+2.54*i for i in range(4)]
+ # J1, plastic body and four square pins. Short side up here, either side fits the case.
+ for x in pins:
+  add(coal,M.batch_hull([box(x,y0,2.54,1.9,0,2.5),box(x,y0,1.9,2.5,0,2.5)]))
+  add(gold,box(x,y0,.64,.64,-6.1,5.5))
+  add(silver,M.batch_hull([cyl(x,y0,.75,3.73,3.76,20),cyl(x,y0,.40,4.35,4.4,20)]))
+ # HS96L03W2C03 module board with its holes and flex cutout, then the glass.
+ board=box(0,MOD_Y,27.3,27.8,2.5,3.7)-box(0,MOD_Y-13.9,14.5,4,2,4)
+ for sx in (-1,1):
+  for y in (MOD_Y-11.9,MOD_Y+11.9):
+   board-=cyl(sx*11.65,y,1.25,2,4,32)
+   add(silver,cyl(sx*11.65,y,1.6,3.7,3.73,32)-cyl(sx*11.65,y,1.25,3,4,32))
+ for x in pins:board-=cyl(x,y0,.5,2,4,24)
+ add('14507E',board)
+ for x in pins:add(gold,cyl(x,y0,.85,3.7,3.735,24)-cyl(x,y0,.5,3,4,24))
+ add('060B12',rounded(0,GLASS_Y,24.74,16.90,.25,3.72,5.10,18))
+ add('121820',box(0,AREA_Y,22.74,11.86,5.10,5.115))
+ add('A4652C',box(0,MOD_Y-10.1,12,5.6,3.72,3.9))
  class SimBus:
   def try_lock(self):return True
   def unlock(self):pass
@@ -216,7 +212,7 @@ def panel():
    lit=x<128 and d.buf[1+x+128*(y//8)]&(1<<(y%8))
    if lit and start is None:start=x
    if start is not None and not lit:
-    add('D9FAFF',box((start+x-128)*21.74/256,40.2125+(31.5-y)*11.175/64,(x-start)*21.74/128,.165,1.485,1.505))
+    add('D9FAFF',box((start+x-128)*21.74/256,AREA_Y+(31.5-y)*10.86/64,(x-start)*21.74/128,.155,5.115,5.135))
     start=None
 def shell():
  piece('Tray','20232A',read('01-Tray',-10,False))
@@ -274,7 +270,7 @@ def make():
   label.visual=tr.visual.TextureVisuals(uv=np.array([[0,1],[0,0],[1,0],[1,1]],float),material=mat)
   name='Legend_'+str(i+1).zfill(2)
   scene.add_geometry(label,node_name=name,geom_name=name)
- glb=out/('Direct-03-square.glb' if args.square else 'Direct-03.glb')
+ glb=out/('Value-07-square.glb' if args.square else 'Value-07.glb')
  glb.write_bytes(tr.exchange.gltf.export_glb(scene,include_normals=True))
  check=tr.load_scene(glb)
  assert np.allclose(check.extents*1e3,[148,33.70,114],atol=.015)

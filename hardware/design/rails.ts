@@ -7,7 +7,7 @@ const {electricalScreen} = await import(join(dir,"release/electrical-screen.ts")
 let rows=[]
 for(const b of ["Direct"]){
   let p=await Bun.file(join(process.argv[2],"board.kicad_pcb")).text()
-  const amps={USB5:0.15,IO_PULL:0.010,KEY_3V:0.04,DISPLAY5:0.09,V3V3:0.12,OLED_LOGIC:0.03,VRAW:0.05,VBAT:0.05,VKEEP:0.045,CHARGE:0.045}
+  const amps={USB5:0.15,KEY_3V:0.04,V3V3:0.12,OLED_3V:0.05}
   if(/\(stackup\b/.test(p)) throw Error("Check new stackup first")
   const layers=p.includes("In2.Cu")?["F.Cu","In1.Cu","In2.Cu","B.Cu"]:["F.Cu","B.Cu"]
   p=p.replace("(setup","(setup (stackup "+layers.map(x=>'(layer "'+x+'" (type "copper") (thickness '+(x.startsWith("In")?'0.015':'0.035')+'))').join(" ")+")")

@@ -1,4 +1,0 @@
-Round 44.4 m at 1.75 mm, 132.4 g at 1.24 g/cc, no waste allowance
-Square 44.46 m at 1.75 mm, 132.6 g at 1.24 g/cc, no waste allowance
-15 STLs, generic 0.40 mm nozzle, three perimeter lines, 0.12, 0.16, 0.20 and 0.24 mm layers. Counter({'arachne': 60, 'classic': 60})
-120 geometry-only slices. No stability alerts, slicer error messages or generated support material. Print samples still needed.

@@ -1,5 +1,5 @@
 (footprint "TCA9555PW"(version 20240108)(generator "one")(layer "F.Cu")
-(property "Reference" "REF**" (at 0 -5.12)(layer "F.SilkS")(effects(font(size .8 .8)(thickness .13))))
+(property "Reference" "REF**" (at 0 -5.12)(layer "F.SilkS")(effects(font(size 1 1)(thickness 0.15))))
 (property "Value" "TCA9555PW" (at 0 0)(layer "F.Fab") hide (effects(font(size 1 1)(thickness 0.15))))
 (attr smd)
 (fp_rect (start -3.95 -4.24)(end 3.95 4.24)(stroke(width 0.05)(type default))(fill none)(layer "F.CrtYd"))

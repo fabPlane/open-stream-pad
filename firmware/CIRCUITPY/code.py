@@ -1,4 +1,4 @@
-"""Open Stream Pad Direct 03. CircuitPython 10.3.1, stock keyboard and consumer HID."""
+"""Open Stream Pad Value 07. CircuitPython 10.3.1, stock keyboard and consumer HID."""
 import time
 import json
 import board
@@ -239,16 +239,21 @@ while True:
     if not supervisor.runtime.usb_connected:
         hid.cancel()
         stable=hold=None
+        # Start the OLED drain interval before a potentially slow U2 write.
+        display.update(None)
         if armed:
-            # Start the OLED drain interval before a potentially slow U2 write.
-            display.update(None)
             release_inputs()
-            if display.can_sleep():
-                arm.value=False
-                armed=False
-                # Allow U12 QOD to discharge KEY_3V before a new power cycle.
-                wake_after=millis()+121
-        time.sleep(.02 if armed else .1)
+            # The display has its own supply, so the key supply can drop at once.
+            arm.value=False
+            armed=False
+            # Allow U12 QOD to discharge KEY_3V before a new power cycle.
+            wake_after=millis()+121
+        # Keep serving the display until D3 is low, and stop at its deadline.
+        if display.can_sleep():
+            time.sleep(.1)
+        else:
+            remaining=display.deadline-millis()
+            time.sleep(max(1,min(20,remaining))/1000)
         continue
     if not armed:
         if now<wake_after:
@@ -258,7 +263,7 @@ while True:
         armed=True
         rail_ready=millis()+21
         retry_input=0
-        # Defer RGB start until after the reservoir charging transient.
+        # Let the key supply and the display settle before the bank lights start.
         retry_light=millis()+550
     if local is not None:
         direct_bits=poll_modes(now)

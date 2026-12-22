@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "id": "prj_mxxhaho793ee1bba05",
-  "name": "Open Stream Pad Direct 03",
-  "createdAt": "2026-12-21T16:17:33.945Z",
-  "updatedAt": "2026-12-21T21:26:57.102Z",
+  "id": "prj_r5exdersycd18e81ld",
+  "name": "Open Stream Pad Value 07 • Engineering hold",
+  "createdAt": "2026-12-22T04:24:26.000Z",
+  "updatedAt": "2026-12-22T04:30:03.839Z",
   "board": {
-    "layers": 4,
+    "layers": 2,
     "widthMm": 140,
     "heightMm": 106
   },
-  "allowedDrcWarnings": [],
-  "agent": {}
+  "agent": {},
+  "allowedDrcWarnings": []
 }

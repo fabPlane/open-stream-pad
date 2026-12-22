@@ -1,0 +1,317 @@
+Gerber_Value07.zip: OK
+BOM_Value07.csv: OK
+CPL_Value07.csv: OK
+Running review
+PASS Fabdesk live mating 56
+PASS Fabdesk live pinChecks 226
+PASS 325 probes, 284 drills incl. slots, no CAM failures, min copper spacing 0.200 mm, track 0.220 mm
+PASS All packaged CAM outputs match regenerated content except timestamps. Route-mode Excellon.
+PASS all 8 IC supply checks in Fabdesk
+PASS four rail width estimates at declared currents with 0.035 mm copper
+PASS all CPL datums and four prescribed rotations. Confirm model offsets with assembler.
+PASS no via drills in SMT lands. Smallest nominal drill-to-land gap 0.280 mm.
+PASS six 3.3 mm case fastener holes, two 4.2 mm post holes and matching case centers.
+PASS no vias under center of XIAO. Vias below the display module are tented.
+PASS quote input SHA-256 manifest.
+PASS All 57 PCB part fields match the design and the manufacturing inputs.
+PASS 17 BOM lines, 57 placements, DS1, J1 and U1 included. 4 display pins open on both sides, zero paste.
+Excellon check on Gerber_Value07.zip
+60 main key holes, 30 NPTH locators, 24 bank button holes and 4 display header holes checked.
+ENC1 tabs at [(118.5, 20.0), (129.5, 20.0)] width x length [(1.9, 4.2), (1.9, 4.2)]
+Rectangular corner margin nominal 0.1851 mm, drill stress 0.05487 mm
+Lead diameter 1.400 mm. Nominal corner margin 0.1969 mm, drill stress 0.05533 mm
+PASS Slot pitch 11.00, centered on shaft
+PASS Slot length at least twice tool width
+PASS ALPS rectangular openings fit nominal capsules
+PASS ALPS rectangular openings fit with drill undersize and location bounds
+PASS Five lead solids fit nominal holes
+PASS Five lead solids fit undersize and independent XY location bounds
+Stress screen uses -0.08 mm on diameter, ±0.075 mm on both axes. Part variation and elastic deformation need real samples.
+UF2 2593 blocks, nRF52840, CircuitPython 10.3.1. Configuration template copies 1
+Matched stock keyboard and consumer control report descriptors in the UF2.
+PASS 75 valid shortcut encodings and six invalid strings. The 45 default slots are unique within each bank.
+Physical enumeration, bootloader 0.6.1 or later, bank labels, host shortcuts and measured current require a device.
+Running clearance
+Pads 230 paste 135 drills + routed holes 292 tracks 574 vias 159
+        antenna   0.2900   RF PANEL_ON#160
+       land_web   0.2200   U3.4 U3.5
+      paste_web   0.2200   U3.4 U3.5
+     via_to_pad   0.2800   V9 R29.1
+   via_to_paste   0.2800   V9 R29.1
+      drill_web   0.6020   V21 V131
+       pth_ring   0.2999   ENC1.A
+           edge   0.5005   outline B.Cu
+        no_mask   2.0000   outside search
+Running cam_network
+F mask openings 260 paste 135 smallest mask web 0.2200 mm
+Silk primitives 2669 touching openings 0
+B mask openings 125 paste 0 smallest mask web 0.4000 mm
+Drilled copper islands F, B [117, 74]
+Minimum copper to profile incl. eight cutouts 0.5005 mm
+Minimum annular margin 0.1749 mm
+Reconstructed 47 routed nets and 4 isolated pins. All 230 contacts and 254 barrels match.
+Geometry only. No process capability, fabrication or functional guarantee.
+Running cam_faults
+Detected a short across U1.1 and U1.2
+Detected an open KEY01 trace
+Detected a displaced via drill
+Detected a missing top paste aperture
+Detected a missing top mask opening
+All negative tests used temporary geometry. No fabrication files modified.
+Running cam_corners
+ENC1 at -0.08 mm finished width and +/-0.075 mm on BOTH axes.
+Nominal ALPS rectangular cutout 0.05487 mm. Nominal lead 0.05533 mm.
+Before component variation. Tight fit. Require an actual EC11N1525404 insertion test.
+Nominal rings on F. Component 0.2999 mm, via 0.1744 mm.
+Assumed global drill diameter growth +0.130 mm. Radial registration 0.075 mm.
+All-layer minimum annular margin lower estimate before etch 0.0349 mm.
+With 0.022 mm per-side copper loss 0.0129 mm. No allowance for an additional layer shift.
+For +/-0.075 mm independently on both axes, before etch 0.0039 mm.
+These are stress margins, not a guaranteed finished ring. Confirm tool compensation with the fabricator.
+Running cam_variation
+Model only. 159 vias, 95 component holes and 30 locators.
+Offsets independently +/-0.075 mm on each axis. No additional layer misalignment.
+Component and locator diameter changes -0.08 or +0.13 mm. Via 0.35 or 0.40 mm.
+The two via sizes are assumptions. JLCPCB controls pad hole and via tooling differently.
+PASS 1 sets. Copper edge -0.022 mm, via drill 0.35 mm. Minimum ring 0.0469 mm.
+PASS 1 sets. Copper edge -0.022 mm, via drill 0.40 mm. Minimum ring 0.0219 mm.
+PASS 1 sets. Copper edge +0.022 mm, via drill 0.35 mm. Minimum ring 0.0909 mm.
+PASS 1 sets. Copper edge +0.022 mm, via drill 0.40 mm. Minimum ring 0.0659 mm.
+PASS 4 independent drill scenarios with the same 51 net groups, annular rings intact.
+See cam_limits.py for the separate hypothetical 0.48 mm via case where ring loss occurs.
+Running cam_limits
+Nominal, no growth. XY per axis 0.00000, copper edge +0.000 mm.
+Minimum hole-to-edge distance, mm. Component 0.2999, via 0.1749.
+Maximum via ring breaks per layer, F/B. 0 0
+Radial limit and etch loss. XY per axis 0.05303, copper edge -0.022 mm.
+Minimum hole-to-edge distance, mm. Component 0.1379, via 0.0130.
+Maximum via ring breaks per layer, F/B. 0 0
+Independent axes, no etch loss. XY per axis 0.07500, copper edge +0.000 mm.
+Minimum hole-to-edge distance, mm. Component 0.1289, via 0.0039.
+Maximum via ring breaks per layer, F/B. 0 0
+Independent axes and etch loss. XY per axis 0.07500, copper edge -0.022 mm.
+Minimum hole-to-edge distance, mm. Component 0.1069, via 0.0000.
+Maximum via ring breaks per layer, F/B. 57 57
+LIMIT. Simultaneous 0.075 mm errors on both axes move a drill 0.106 mm radially.
+At +0.13 mm diameter and 0.022 mm loss per copper edge this exceeds some via lands.
+A broken ring in this model does not by itself prove an electrical open.
+Confirm actual via tooling, etch allowance and registration with fabrication review.
+Running power_check
+Value 07 electrical screen. All values below are estimates. No instrument data.
+Display supply U4 3.135 nominal, 3.018..3.255 V at the corners. DS1 allows 2.80..3.30 V.
+At a 5.00 V port U4 keeps 1515 mV above its dropout.
+At a 4.40 V port U4 keeps 915 mV above its dropout.
+U4 regulates down to 3.38 V on its input. The XIAO 3.3 V supply fails in the same region.
+U4 output capacitor 2.2 uF plus 3.1 uF on the module. Feed-forward pole 3048..3801 Hz.
+U4 heat at 5.50 V 83 mW, about 17 C rise at 200 C/W.
+U4 enable. D3 high at least 2.73 V. Unpowered or booting XIAO leaves 10 mV, so the display stays off.
+U12 enable 2.27 V high, 0.0002 V low.
+Display inrush at a 0.3 ms ramp 69 mA for that time only.
+Capacitance on USB 5 V at attach 3 uF on this board. The limit including the XIAO is 10 uF.
+Display supply falls below 0.1 V in 3.3 ms. Firmware waits 121 ms before a restart.
+Single selected bank, three channels. Nominal peak 7.35 mA/channel. Sum 22.05 mA.
+PASS declared assumptions. Bench-check DS1 supply at full brightness, inrush, USB current, start and recovery.
+Running bus_check
+Internal pull-up bus model. Seeed 3V3 +/-5 percent, U4 at its corners, module pull-ups none, 10k and 4.7k, +/-5 uA per line.
+R28/R29 removed would put the high level up to 0.240 V above the display supply.
+R28/R29 included. OLED high 2.676..3.150 V. 192 corners.
+Worst high margin 0.200 V. Minimum distance below the display supply 0.042 V.
+Controller sinks up to 1.34 mA for a low. Worst low margin 0.171 V with the weakest nRF52840 output.
+OLED limit 44.1 pF for 300 ns 30-70 percent (both domains). At 42 pF, maximum 286 ns. Time from 0 to VIH 605 ns.
+Key/LED bus limit 95.2 pF at 300 ns. At 75 pF, maximum 236 ns.
+Check actual bus capacitance, overshoot, ACK level, timing and startup at DS1 and U2/U3.
+LP5009 and nRF low threshold screen uses 0.4 V. Verify margin under real pulsed current.
+U12 enabled. Encoder contact current 1.54..2.06 mA (including internal rotary pull-ups at maximum).
+KEY_3V. Typical rise 1.60 ms, turn-on 3.80 ms, loaded fall 0.47 ms. Discharge through QOD to 0.2 V 1.64 ms.
+Test U12 switch and TCA9555 power reset at the rail. 20 ms settle and at least 120 ms restart delay in firmware.
+Per-board USB budget excluding XIAO core, charger, flash, indicator and USB circuitry.
+Keys, held contacts and serial bus low 11.69 mA. Display up to 35.15 mA. RGB capped average 12.33 mA, peak 24.56 mA.
+Active average 65.17 mA, peak 77.40 mA. Remaining for the XIAO within 100 mA 22.60 mA at peak.
+USB 2.0 sections 7.1.7.6, 7.2.3 + Suspend Current ECN. The limit is 2.5 mA averaged over 1 s, after 10 ms entry.
+While the display drains the board draws 0.530 mA. After D3 falls 0.016 mA. No permanent load on USB 5 V.
+Normal entry. Board 0.73 mA averaged over the first 1 s. Later seconds 0.016 mA.
+With a 40 ms bus timeout at entry. Board 3.34 mA averaged over the first 1 s. Later seconds 0.016 mA.
+XIAO module estimate 1.8 to 4.0 mA, not measured. Whole pad asleep 1.8 to 4.0 mA after the first second.
+HOLD. The 2.5 mA limit is likely to be exceeded because of the XIAO module, not the carrier. Measure the whole board.
+Bench gates include plug-in charge, RGB pulses, full panel, XIAO current and timing throughout suspend. No USB compliance result.
+Running trace_budget
+Copper estimate from routed board. mV, positive lead only. Both outer layers 30 um, via wall 18 um.
+USB5 begins at U1.14. Excludes USB cable, controller, regulator, local pads and ground.
+feed_mV upper estimates across the three selectable banks
+  USBtoU4              10.307
+  U4toPanel             2.072
+  USBtoBank            12.317
+  sourceToKeyGate       1.351
+stress_mV upper estimates across the three selectable banks
+  USBtoU4              14.172
+  U4toPanel             2.849
+  USBtoBank            16.898
+  sourceToKeyGate       1.822
+Stress assumes 20 percent width loss plus 10 percent resistivity increase. Capacitance is estimated, excluding device pins and the display module.
+SDA 23.65 mm, 0 vias and 1.7 pF on the carrier.
+SCL 29.18 mm, 2 vias and 3.3 pF on the carrier.
+RGB_SDA 106.80 mm, 4 vias and 8.5 pF on the carrier.
+RGB_SCL 105.10 mm, 6 vias and 9.7 pF on the carrier.
+Running fit_verify
+15 individual STL solids read back as closed and positively oriented. No embedded assembly mesh.
+Sharp PCB corners clear with +0.20 mm profile per edge, 0.10 mm print allowance per edge and +/-0.28 mm XY together.
+Tray, rim, PCB and six nut traps. PCB 1.44 to 1.76 mm, lid XY offsets +/-0.28 mm per axis.
+M3 x 18 mm hardware. Nominal thread overlap 2.4 mm. Short-screw stack >=2.28 mm before thread chamfers.
+All 15 keys in each style and three bank controls captured in CAD. Nominal stems seat and controls depress.
+Main apertures cleared 0.65 mm radial displacement, banks 0.55 mm, with eight directions and three heights.
+RGB central light path ends at the 1.0 mm translucent face. Dial clears the bushing at 2.30 mm effective travel.
+XIAO with overhanging USB passes. Use a plug no larger than 16 x 9 mm.
+Screen window at +/-0.50 mm registration budget, image plane Z4.40. Clear 37 deg front, 26 rear, 25 sides.
+Display module, both header directions and two tray posts pass. Post to module gap 0.14 to 0.46 mm.
+These are geometric checks on the meshes. Real fit, printer variation, nut engagement, optical quality and click force need samples.
+Running registration
+6 mount centers, X 130 mm, Y 96 mm with a mid-point at 48 mm. Nominal PCB holes 3.30 mm.
+Main cap center span 92 x 42 mm. Mode buttons on 16 mm centers, total span 32 mm.
+01-Tray nut, nominal path gap 0.1542 mm, remaining radial budget 0.0201 mm.
+01-Tray screw, nominal path gap 0.2691 mm, remaining radial budget 0.1365 mm.
+02-Direct-round screw, nominal path gap 0.2110 mm, remaining radial budget 0.0785 mm.
+Alt-OLED-square screw, nominal path gap 0.2110 mm, remaining radial budget 0.0785 mm.
+PASS centered +/-0.10 percent scale on each axis. 64 lid/tray/thickness combinations.
+0.05 mm radial gauge allowance. Centered nominal screws, fixed PCB datum. Shifted outline checked separately.
+Detected screw interference with a simulated 0.8 percent undersized cover.
+Measure all six holes, pocket fit and straight screw insertion. Printer distortion and actual screw fit remain unverified.
+Running assembly_fit
+57 part envelopes agree with Fabdesk. No body overlaps or case clashes in either lid at nominal and +/-0.28 XY.
+interior rests  nearest via copper 1.427  solder or locator envelope 1.219.
+screw seats  nearest via copper 1.645  solder or locator envelope 5.253.
+95 solder joints and 30 locator pins clear the ribbed tray down to 3.40 mm lead protrusion, 4.60 mm at the display header. Six 8 mm foot pockets.
+Cap height 11.92 width 20.00. Centered free lift to retainer 1.157 mm.
+Cap height 11.92 width 19.82. Centered free lift to retainer 1.159 mm.
+Cap height 12.10 width 15.00. Centered free lift to retainer 1.110 mm.
+Both cap sets checked at all 18 stations. Tested +/-4 degrees at +0.25 Z with radial offset 0.55 main / 0.45 bank.
+Simulated fit only. Measure actual flatness, socket fit, caps, solder tails and feet before installing.
+Running screen_fit
+DS1 pins 1 to 4 are GND, OLED_3V, SCL, SDA. This matches HS96L03W2C03, order GND VCC SCL SDA.
+A module marked VCC GND SCL SDA would be reverse powered. Its use must be prevented by the label and the build notes.
+0.64 mm square pin in a 1.00 mm hole. Corner margin 0.0475 mm.
+0.64 mm square pin in a 0.92 mm hole. Corner margin 0.0075 mm.
+Solder land around each pin 0.40 mm, wide enough for a hand iron.
+No other part or exposed pad lies under the module. Next part centre is 2.05 mm from its outline plus 0.5 mm.
+Rear parts of the module end 1.50 mm above the board. Tented vias and mask remain below them.
+J1 and DS1 share the same four holes. The factory must fit J1 first and DS1 on top of it.
+Running usb_check
+UF2 2593 blocks, nRF52840, CircuitPython 10.3.1. Configuration template copies 1
+Matched stock keyboard and consumer control report descriptors in the UF2.
+PASS 75 valid shortcut encodings and six invalid strings. The 45 default slots are unique within each bank.
+Physical enumeration, bootloader 0.6.1 or later, bank labels, host shortcuts and measured current require a device.
+Running simulate
+PASS simulated USB suspend. From pump off, key supply off after 0.000 ms, display supply off after 121.000 ms
+PASS 3-second active bank recovery, lock preserved, complete OLED restart, no extra HID. 2 screen renewals in service
+PASS timed USB arm, display supply and reset, OLED shutdown and wake, extended and rapid USB suspend, suspend during startup, held-key suppression, diagnostic False
+PASS simulated OLED True | all 45 slots, bank lock, debounce, RGB, encoder, mute, 50 HID actions and releases, idle timeout
+Check OLED and power absent
+Check OLED and power absent
+Check OLED and power absent
+PASS simulated OLED False | all 45 slots, bank lock, debounce, RGB, encoder, mute, 50 HID actions and releases, idle timeout
+TEST MODE. No keyboard or volume reports until reboot.
+Bank 1 key 1
+Bank 1 key 2
+Bank 1 key 3
+Bank 1 key 4
+Bank 1 key 5
+Bank 1 key 6
+Bank 1 key 7
+Bank 1 key 8
+Bank 1 key 9
+Bank 1 key 10
+Bank 1 key 11
+Bank 1 key 12
+Bank 1 key 13
+Bank 1 key 14
+Bank 1 key 15
+Bank 2 key 1
+Bank 2 key 2
+Bank 2 key 3
+Bank 2 key 4
+Bank 2 key 5
+Bank 2 key 6
+Bank 2 key 7
+Bank 2 key 8
+Bank 2 key 9
+Bank 2 key 10
+Bank 2 key 11
+Bank 2 key 12
+Bank 2 key 13
+Bank 2 key 14
+Bank 2 key 15
+Bank 3 key 1
+Bank 3 key 2
+Bank 3 key 3
+Bank 3 key 4
+Bank 3 key 5
+Bank 3 key 6
+Bank 3 key 7
+Bank 3 key 8
+Bank 3 key 9
+Bank 3 key 10
+Bank 3 key 11
+Bank 3 key 12
+Bank 3 key 13
+Bank 3 key 14
+Bank 3 key 15
+Bank 3 key 1
+Bank 2 key 1
+PASS simulated USB suspend. From pump off, key supply off after 0.000 ms, display supply off after 121.000 ms
+PASS 3-second active bank recovery, lock preserved, complete OLED restart, no extra HID. 2 screen renewals in service
+PASS timed USB arm, display supply and reset, OLED shutdown and wake, extended and rapid USB suspend, suspend during startup, held-key suppression, diagnostic True
+PASS diagnostics with volume knob held at boot. Zero USB HID reports.
+Running gesture_test
+PASS 768 timed button cases. All banks, locked and unlocked, 0.801 ms start offset.
+Injected 0, 0.500, 1.075 and 2.173 ms expander transactions. Short tap, lock, no-op and refresh, with and without release bounce.
+Running display_reset_test
+PASS 400 resets with a 180 ms NACK window. 400 silent resets came back by themselves within 5.5 s.
+Verified pump sequencing and all 1024 bytes returned. Renewals leave a working panel lit and unchanged.
+An ACK cannot prove the panel is lit. Confirm recovery on a powered sample.
+Running jlc_limits
+via sizes [(0.7, 0.35)] track widths {0.22: 402, 0.28: 10, 0.36: 107, 0.32: 17, 0.3: 9, 0.25: 8, 0.46: 13, 0.4: 6, 0.5: 2}
+edge ['gr_line', 'gr_line', 'gr_line', 'gr_line', 'gr_circle', 'gr_circle', 'gr_circle', 'gr_circle', 'gr_circle', 'gr_circle', 'gr_circle', 'gr_circle'] (0.0, 0.0, 140.0, 106.0)
+ok    track width                                          0.220  limit 0.10  
+ok    F.Cu copper gap pth-pth                              0.400  limit 0.10  SW18.L1 / SW18.L3
+ok    F.Cu copper gap pth-track                            0.222  limit 0.10  ENC1.L / track[126.5, 24.5]
+ok    F.Cu copper gap smd-smd                              0.220  limit 0.15  U3.4 / U3.5
+ok    F.Cu copper gap smd-track                            0.208  limit 0.10  U1.6 / track[94.125, 13.375]
+ok    F.Cu copper gap smd-via                              0.234  limit 0.10  U4.3 / via@47.625,38.5
+ok    F.Cu copper gap track-track                          0.210  limit 0.10  track[85.25, 2.75] / track[83.875, 2.25]
+ok    F.Cu copper gap track-via                            0.213  limit 0.10  via@90.5,24.5 / track[90.375, 23.5]
+ok    F.Cu copper gap via-via                              0.252  limit 0.10  via@93.75,28.375 / via@93.375,27.5
+ok    F.Cu via hole wall to other-net copper               0.388  limit 0.20  via@90.5,24.5 / track[90.375, 23.5]
+ok    F.Cu thru_hole hole wall to other-net copper         0.530  limit 0.28  SW16.L2 / track[13.5, 16.75]
+ok    F.Cu np_thru_hole hole wall to other-net copper      0.340  limit 0.20  SW11. / track[25.375, 89.125]
+ok    B.Cu copper gap pth-pth                              0.400  limit 0.10  SW18.L1 / SW18.L3
+ok    B.Cu copper gap pth-track                            0.226  limit 0.10  SW2.1 / track[41.375, 68.0]
+ok    B.Cu copper gap track-track                          0.222  limit 0.10  track[78.875, 53.5] / track[65.0, 68.0]
+ok    B.Cu copper gap track-via                            0.220  limit 0.10  via@112.625,14.5 / track[111.875, 11.75]
+ok    B.Cu copper gap via-via                              0.252  limit 0.10  via@93.75,28.375 / via@93.375,27.5
+ok    B.Cu via hole wall to other-net copper               0.395  limit 0.20  via@112.625,14.5 / track[111.875, 11.75]
+ok    B.Cu thru_hole hole wall to other-net copper         0.530  limit 0.28  SW18.L4 / track[42.5, 16.75]
+ok    B.Cu np_thru_hole hole wall to other-net copper      0.340  limit 0.20  SW4. / track[95.875, 56.875]
+ok    via annular ring                                     0.175  limit 0.05  via@100.75,33.875
+ok    thru_hole annular ring                               0.300  limit 0.18  ENC1.A
+ok    via hole                                             0.350  limit 0.15  
+ok    via diameter                                         0.700  limit 0.25  
+ok    slot ENC1.L width                                    1.900  limit 0.50  
+ok    slot ENC1.L length/width                             2.211  limit 2.00  
+ok    slot ENC1.R width                                    1.900  limit 0.50  
+ok    slot ENC1.R length/width                             2.211  limit 2.00  
+ok    hole to hole pad/other                               1.000  limit 0.45  SW16.L1 / SW16.L3
+ok    hole to hole via-via                                 0.602  limit 0.20  via@92.5,27.125 / via@93.375,27.5
+ok    front mask web                                       0.220  limit 0.10  U3.4 / U3.5
+ok    via hole to SMD mask opening                         0.280  limit 0.00  via@84.375,11.25 / R29.1
+ok    F.Cu copper to board edge                            0.945  limit 0.20  track[54.25, 1.125]
+ok    B.Cu copper to board edge                            0.640  limit 0.20  track[86.25, 1.25]
+ok    legend text height                                   1.000  limit 1.00  0 of 78 under 1.0
+ok    legend line width                                    0.150  limit 0.15  R2
+0 under the published limit
+PASS 114 RGB bank-transfer cuts. No two groups enabled, invalid settings rejected, full-white bounded.
+PASS OLED at all 133 transfer positions, before acceptance and after lost ACK, including sleep.
+PASS 901 one-millisecond suspend and wake offsets through startup and the first frame.
+PASS retry edge holds, dispatch recheck for queued keyboard and media, direct hold timing, held resume and double shutdown NACK.
+PASS RGB interlock on NACK, lost ACK and corrupt registers. Direct OLED restart during U3 failure. Slow standby within drain.
+PASS HID loss and release retries, unplug with queued chord, simultaneous bank+key, stuck inputs, expander and OLED recovery, high-rate encoder.
+Virtual elapsed 1.03 hours. Seed 53509 {'key-init': 2, 'awake': 796, 'key': 392, 'oled-init': 1, 'scans': 893466, 'rgb': 321, 'checks': 10266, 'chunks': 194752, 'lit': 864, 'down-before': 321, 'down': 8959, 'down-after': 303, 'up': 8959, 'release-before': 327, 'release-after': 1, 'off': 697, 'rgb-lost': 367, 'readback': 337, 'after-color': 4, 'off-lost': 4, 'standby': 639, 'oled': 347}
+Offline checks finished. Review the model limits and open holds in Build/Review.md.

@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "at": "2026-12-22T05:10:41.083Z",
+  "rebuild": "clean",
+  "durationMs": 765,
+  "errors": [],
+  "warnings": [
+    {
+      "type": "footprints_stacked",
+      "message": "2 footprints share one position and overlap: the autoplacer ran out of room on this outline (or did not run). Give the board more area, or place them with circuit_place: J1, DS1."
+    }
+  ],
+  "counts": {
+    "components": 57,
+    "nets": 47,
+    "footprintsAdded": 57,
+    "footprintsPlaced": 57,
+    "viasAdded": 0,
+    "holesAdded": 8
+  },
+  "revision": 7,
+  "removedCopper": {
+    "tracks": 0,
+    "vias": 0
+  },
+  "copperLayers": {
+    "declared": 2,
+    "built": 2,
+    "match": true
+  }
+}

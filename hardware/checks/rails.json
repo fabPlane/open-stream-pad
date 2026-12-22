@@ -4,80 +4,6 @@
     "analysis": "Fabdesk IPC-2221 screening at 20 C rise assuming 35 um outer copper. A four-layer option assumes 15 um inner reference planes. Model only.",
     "power": [
       {
-        "net": "CHARGE",
-        "amps": 0.045,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              42.25,
-              27.625
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.0027374642891714674
-          },
-          {
-            "layer": "B.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              42.75,
-              28.125
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.0027374642891714674
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "DISPLAY5",
-        "amps": 0.09,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.22,
-            "at": [
-              49.75,
-              20.5
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.007121348664377042
-          },
-          {
-            "layer": "B.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              43,
-              34.125
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.007121348664377042
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "IO_PULL",
-        "amps": 0.01,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.22,
-            "at": [
-              91.375,
-              15.625
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.0003438473525121689
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
         "net": "KEY_3V",
         "amps": 0.04,
         "layers": [
@@ -85,8 +11,8 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              16.375,
-              13.5
+              31.5,
+              5
             ],
             "thicknessMm": 0.035,
             "fullCurrentWidthMm": 0.0023269832599940956
@@ -95,8 +21,8 @@
             "layer": "B.Cu",
             "minWidthMm": 0.25,
             "at": [
-              39.625,
-              32.5
+              93.75,
+              29.875
             ],
             "thicknessMm": 0.035,
             "fullCurrentWidthMm": 0.0023269832599940956
@@ -106,28 +32,28 @@
         "signalWidthWarning": null
       },
       {
-        "net": "OLED_LOGIC",
-        "amps": 0.03,
+        "net": "OLED_3V",
+        "amps": 0.05,
         "layers": [
           {
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              88.875,
-              25.125
+              50.375,
+              38.625
             ],
             "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.001564818482943666
+            "fullCurrentWidthMm": 0.003165645230732947
           },
           {
             "layer": "B.Cu",
-            "minWidthMm": 0.25,
+            "minWidthMm": 0.36,
             "at": [
-              74,
-              33.125
+              84.375,
+              8.75
             ],
             "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.001564818482943666
+            "fullCurrentWidthMm": 0.003165645230732947
           }
         ],
         "zones": 0,
@@ -141,8 +67,8 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              49.875,
-              8.625
+              30.125,
+              22.125
             ],
             "thicknessMm": 0.035,
             "fullCurrentWidthMm": 0.014406567714718897
@@ -151,21 +77,11 @@
             "layer": "B.Cu",
             "minWidthMm": 0.22,
             "at": [
-              34.75,
-              19.875
+              45.75,
+              21.25
             ],
             "thicknessMm": 0.035,
             "fullCurrentWidthMm": 0.014406567714718897
-          },
-          {
-            "layer": "In2.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              83.25,
-              6.375
-            ],
-            "thicknessMm": 0.015,
-            "fullCurrentWidthMm": 0.08744824484896534
           }
         ],
         "zones": 0,
@@ -179,95 +95,21 @@
             "layer": "F.Cu",
             "minWidthMm": 0.22,
             "at": [
-              21.25,
-              33.375
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.010589892253453949
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "VBAT",
-        "amps": 0.05,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.25,
-            "at": [
-              59.875,
-              21.75
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.003165645230732947
-          },
-          {
-            "layer": "B.Cu",
-            "minWidthMm": 0.25,
-            "at": [
-              85.625,
+              108.125,
               30
             ],
             "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.003165645230732947
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "VKEEP",
-        "amps": 0.045,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.3,
-            "at": [
-              32.625,
-              35.125
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.0027374642891714674
+            "fullCurrentWidthMm": 0.010589892253453949
           },
           {
             "layer": "B.Cu",
-            "minWidthMm": 0.22,
+            "minWidthMm": 0.25,
             "at": [
-              32.625,
-              19.125
+              27.5,
+              36
             ],
             "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.0027374642891714674
-          },
-          {
-            "layer": "In2.Cu",
-            "minWidthMm": 0.46,
-            "at": [
-              27.375,
-              30.25
-            ],
-            "thicknessMm": 0.015,
-            "fullCurrentWidthMm": 0.016616480216879764
-          }
-        ],
-        "zones": 0,
-        "signalWidthWarning": null
-      },
-      {
-        "net": "VRAW",
-        "amps": 0.05,
-        "layers": [
-          {
-            "layer": "F.Cu",
-            "minWidthMm": 0.22,
-            "at": [
-              52.5,
-              17.25
-            ],
-            "thicknessMm": 0.035,
-            "fullCurrentWidthMm": 0.003165645230732947
+            "fullCurrentWidthMm": 0.010589892253453949
           }
         ],
         "zones": 0,

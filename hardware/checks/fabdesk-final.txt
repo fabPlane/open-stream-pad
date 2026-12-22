@@ -1,0 +1,154 @@
+fabdesk 0.4.0
+[final1] ok DRC (board.kicad_pcb, severity=project, zones refilled, parity=checked): 0 errors, 0 warnings, 0 unconnected, 0 parity. Report: reports/drc.json
+Drill screen: within_limits (284 holes, 0 skipped items). Nominal via drills by type. Rings and gaps cover centered round and oval/slotted through drills and simple lands. This drill screen excludes copper clearances, return paths and exported CAM.
+  viaDrillMm: minimum 0.3500 mm across 159 at 122.000,33.750. No limit supplied.
+Electrical screen: 0 candidate pairs (0 channels), 4 candidate rails, 8 IC supply pads (netlist). Pin semantics from schematic netlist. Pairs include straight + arc lengths and end-to-end channels across 2-pin series passives. Decoupling uses per-IC local ground and bulk/core proximity limits (8/5 mm). Power sizing combines declared-current IPC-2221 estimates with signal-width supply screening.
+  U1.12 (3V3) V3V3: C17 3.73 mm (limit 5 mm)
+  U2.4 (VCC) V3V3: C3 2.69 mm (limit 5 mm)
+  U1.14 (VBUS) USB5: C31 3.75 mm (limit 8 mm)
+  U12.1 (VIN) V3V3: C28 3.72 mm (limit 8 mm)
+  KEY_3V 0.04 A: F.Cu min 0.22 mm, full-current estimate unknown mm, B.Cu min 0.25 mm, full-current estimate unknown mm
+  OLED_3V 0.05 A: F.Cu min 0.22 mm, full-current estimate unknown mm, B.Cu min 0.36 mm, full-current estimate unknown mm
+  USB5 0.15 A: F.Cu min 0.22 mm, full-current estimate unknown mm, B.Cu min 0.22 mm, full-current estimate unknown mm
+  V3V3 0.12 A: F.Cu min 0.22 mm, full-current estimate unknown mm, B.Cu min 0.25 mm, full
+[final2] ok Saved PCB a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b (DRC skipped)
+[MATING match] U4 F.Cu (expected F.Cu), 5 contacts, 0 outside tolerance or unknown
+[MATING match] SW1 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW2 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW3 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW4 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW5 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW6 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW7 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] SW18.L2 at (44.9000, 15.9000) mm on F.Cu: reaches BANK3_B
+[PIN match] SW18.L3 at (43.1000, 22.1000) mm on F.Cu: reaches BANK3_G
+[PIN match] SW18.L4 at (43.1000, 15.9000) mm on F.Cu: reaches BANK3_R
+[PIN match] U2.1 at (20.1000, 29.4250) mm on F.Cu: reaches GND
+[PIN match] U2.2 at (20.1000, 30.0750) mm on F.Cu: reaches GND
+[PIN match] U2.3 at (20.1000, 30.7250) mm on F.Cu: reaches GND
+[PIN match] U2.4 at (20.1000, 31.3750) mm on F.Cu: reaches V3V3
+[PIN match] U2.5 at (20.1000, 32.0250) mm on F.Cu: reaches RGB_SDA
+[PIN match] U2.6 at (20.1000, 32.6750) mm on F.Cu: reaches GND
+[final3] ok Saved PCB a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b (DRC skipped)
+[MATING match] SW8 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW9 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW10 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW11 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW12 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW13 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW14 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+[MATING match] SW15 F.Cu (expected F.Cu), 4 contacts, 0 outside tolerance or unknown
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] U1.6 at (94.4450, 15.8800) mm on F.Cu: reaches RGB_SCL
+[PIN match] U1.7 at (94.4450, 18.4200) mm on F.Cu: reaches BANK2
+[PIN match] U1.8 at (110.6100, 18.4200) mm on F.Cu: reaches BANK1
+[PIN match] U1.9 at (110.6100, 15.8800) mm on F.Cu: reaches RIGHT_B
+[PIN match] U1.10 at (110.6100, 13.3400) mm on F.Cu: reaches RIGHT_A
+[PIN match] U1.11 at (110.6100, 10.8000) mm on F.Cu: reaches RIGHT_SW
+[PIN match] U1.12 at (110.6100, 8.2600) mm on F.Cu: reaches V3V3
+[PIN match] U1.13 at (110.6100, 5.7200) mm on F.Cu: reaches GND
+[PIN match] U1.14 at (110.6100, 3.1800) mm on F.Cu:
+[final4] ok Saved PCB a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b (DRC skipped)
+[MATING match] U12 F.Cu (expected F.Cu), 6 contacts, 0 outside tolerance or unknown
+[MATING match] C31 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C5 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C28 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C29 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C30 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R1 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R2 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] U3.16 at (99.4000, 35.6250) mm on F.Cu: reaches KEY09
+[PIN match] U3.17 at (99.4000, 34.9750) mm on F.Cu: reaches KEY08
+[PIN match] U3.18 at (99.4000, 34.3250) mm on F.Cu: reaches KEY05
+[PIN match] U3.19 at (99.4000, 33.6750) mm on F.Cu: reaches KEY04
+[PIN match] U3.20 at (99.4000, 33.0250) mm on F.Cu: reaches KEY03
+[PIN match] U3.21 at (99.4000, 32.3750) mm on F.Cu: reaches GND
+[PIN match] U3.22 at (99.4000, 31.7250) mm on F.Cu: reaches RGB_SCL
+[PIN match] U3.23 at (99.4000, 31.0750) mm on F.Cu: reaches RGB_SDA
+[PIN match] U3.24 at (99.4000, 30.4250) mm on F.Cu: reaches KEY_
+[final5] ok Saved PCB a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b (DRC skipped)
+[MATING match] R3 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R4 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R6 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R7 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R28 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R29 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R8 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R9 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] SW4.3 at (99.2500, 48.5000) mm on F.Cu: reaches GND
+[PIN match] SW4.4 at (86.7500, 48.5000) mm on F.Cu: reaches GND
+[PIN match] SW5.1 at (122.2500, 53.5000) mm on F.Cu: reaches KEY05
+[PIN match] SW5.2 at (109.7500, 53.5000) mm on F.Cu: reaches KEY05
+[PIN match] SW5.3 at (122.2500, 48.5000) mm on F.Cu: reaches GND
+[PIN match] SW5.4 at (109.7500, 48.5000) mm on F.Cu: reaches GND
+[PIN match] SW6.1 at (30.2500, 74.5000) mm on F.Cu: reaches KEY06
+[PIN match] SW6.2 at (17.7500, 74.5000) mm on F.Cu: reaches KEY06
+[PIN match] SW6.3 at (30.2500, 69.5000) mm on F.Cu: reaches GND
+[PIN matc
+[final6] ok Saved PCB a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b (DRC skipped)
+[MATING match] R10 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R11 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R14 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C11 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C12 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C13 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R16 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R17 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] SW11.3 at (30.2500, 90.5000) mm on F.Cu: reaches GND
+[PIN match] SW11.4 at (17.7500, 90.5000) mm on F.Cu: reaches GND
+[PIN match] SW12.1 at (53.2500, 95.5000) mm on F.Cu: reaches KEY12
+[PIN match] SW12.2 at (40.7500, 95.5000) mm on F.Cu: reaches KEY12
+[PIN match] SW12.3 at (53.2500, 90.5000) mm on F.Cu: reaches GND
+[PIN match] SW12.4 at (40.7500, 90.5000) mm on F.Cu: reaches GND
+[PIN match] SW13.1 at (76.2500, 95.5000) mm on F.Cu: reaches KEY13
+[PIN match] SW13.2 at (63.7500, 95.5000) mm on F.Cu: reaches KEY13
+[PIN match] SW13.3 at (76.2500, 90.5000) mm on F.Cu: reaches GN
+[final7] ok Saved PCB a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b (DRC skipped)
+[MATING match] R18 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R19 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R20 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] R21 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C3 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C4 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C10 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+[MATING match] C17 F.Cu (expected F.Cu), 2 contacts, 0 outside tolerance or unknown
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] C28.1 at (105.7400, 26.9500) mm on F.Cu: reaches V3V3
+[PIN match] C28.2 at (107.4600, 26.9500) mm on F.Cu: reaches GND
+[PIN match] C29.1 at (112.6900, 30.0500) mm on F.Cu: reaches KEY_3V
+[PIN match] C29.2 at (114.6100, 30.0500) mm on F.Cu: reaches GND
+[PIN match] C30.1 at (108.0900, 34.7000) mm on F.Cu: reaches V3V3
+[PIN match] C30.2 at (109.8100, 34.7000) mm on F.Cu: reaches KEY_RAMP
+[PIN match] R1.1 at (118.1400, 34.0000) mm on F.Cu: reaches RIGHT_A
+[PIN match] R1.2 at (119.8600, 34.0000) mm on F.Cu: reaches KEY_3V
+[PIN match] R2.1 at (123.1400, 34.0000) mm on F.Cu: reache
+[final8] ok Saved PCB a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b (DRC skipped)
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] R11.1 at (49.1400, 41.5500) mm on F.Cu: reaches FB1
+[PIN match] R11.2 at (50.8600, 41.5500) mm on F.Cu: reaches GND
+[PIN match] R14.1 at (89.4900, 34.5500) mm on F.Cu: reaches PANEL_ON
+[PIN match] R14.2 at (91.2100, 34.5500) mm on F.Cu: reaches GND
+[PIN match] C11.1 at (44.8900, 37.3000) mm on F.Cu: reaches GND
+[PIN match] C11.2 at (46.6100, 37.3000) mm on F.Cu: reaches USB5
+[PIN match] C12.1 at (53.2900, 37.0000) mm on F.Cu: reaches OLED_3V
+[PIN match] C12.2 at (55.2100, 37.0000) mm on F.Cu: reaches GND
+[PIN match] C13.1 at (53.3900, 34.0000) mm on F.Cu: reaches OLED_3V
+[PIN match] C13.2 at (55.1100, 34.0000) mm on F.Cu: reaches FB1
+[PIN match] R16.1 at (38.1400, 31.0000) mm on F.Cu: reaches RGB_SDA
+[PIN match] R16.2 at (39.8600, 31.0000) mm on F.Cu: reaches KEY_3V
+[PIN match] R17.1 at (38.1400, 35.0000) mm on F.Cu: reaches RGB_SCL
+[PIN match] R17.2 at (39.8600, 35.0000) mm on F.Cu: reaches KEY_3V
+[PIN match] R18.1 at (15.8400, 34.9500) mm on F.Cu: reaches GND
+[PIN match] R18.2 at (17.5600, 34.9500) mm on F.Cu: reaches IREF
+[PIN match] R19.1 at (11.1400, 10.0000) mm on F.Cu: reaches BANK1
+[PIN match] R19.2 at (12.8600, 10.0000) mm on F.Cu: reaches KEY_3V
+[PIN match] R20.1 at (27.1400, 10.0000) mm on F.Cu: reaches BANK2
+[PIN match]
+[final9] ok Saved PCB a89a189cb4af4dd81e848253858b6ca305737874b849e745ac9505678d1a409b (DRC skipped)
+Saved PCB net assignments and pad centers only. Resistor values are labels. Verify routed copper, schematic parity and circuit behavior separately.
+[PIN match] C17.1 at (114.3400, 8.2500) mm on F.Cu: reaches V3V3
+[PIN match] C17.2 at (116.0600, 8.2500) mm on F.Cu: reaches GND
