@@ -3,7 +3,7 @@
 An open-source USB-C shortcut pad with 15 keys, three RGB mode buttons, one OLED and a push dial for volume. 
 See 3d models, videos and more details on [fabPlane](https://fabplane.com/team/open-stream-pad/)
 
-Edit the 45 shortcuts in a [browser](https://claude.ai/artifact/FGnbiLGNkh1FTLCgxxZKTJ) or in [banks.json](firmware/CIRCUITPY/banks.json).
+Edit the 45 shortcuts in a [browser](https://fabplane.com/team/open-stream-pad/#try) or in [banks.json](firmware/CIRCUITPY/banks.json).
 
 ![Value 07 computer rendering with round caps](renders/open-stream-pad.jpg)
 
