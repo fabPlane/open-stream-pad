@@ -1,6 +1,6 @@
 # Direct 03 first article
 
-**Pending physical tests.** Keep production on hold until a technician checks a real sample. Use the [record sheet](fit-and-test.pdf). Record the assembly lot, board ID, firmware hashes, cable, host, instruments and results. Keep the cover off for electrical testing. Do not connect a damaged assembly.
+Physical tests are still to be done. Have a technician check a real sample with this plan before production. Use the [record sheet](fit-and-test.pdf). Record the assembly lot, board ID, firmware hashes, cable, host, instruments and results. Keep the cover off for electrical testing. Do not connect a damaged assembly.
 
 ## 1. Inspect without power
 
@@ -19,7 +19,7 @@ Use a protected, current-monitored USB data connection. Keep the host clear of l
 | Suspend entry | R30 and held dial push alone draw an estimated 3.546 mA while D2 stays high | Time the host suspend indication, actual load and D2 drop. Repeat with the dial held and with the RGB bus unavailable. |
 | After D2 falls | About 0.067 mA from the modeled carrier | Measure the whole device against the applicable [USB suspend requirements](https://compliance.usb.org/index.asp?UpdateFile=Electrical), including the 2.5 mA target. |
 
-The initial transition exceeds the instantaneous design target in the held-dial model. A steady reading after shutdown cannot clear this issue. If the complete device fails, keep the board on hold. Do not shorten the OLED delays to obtain a lower reading.
+The initial transition exceeds the instantaneous design target in the held-dial model. A steady reading after shutdown cannot clear this issue. If the complete device fails, revise the design before production. Do not shorten the OLED delays to obtain a lower reading.
 
 ## 3. Capture the rails
 

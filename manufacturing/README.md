@@ -1,6 +1,6 @@
 # Direct 03 manufacturing files
 
-**Hold for factory review and powered tests. Do not order Direct 02.** The older dial footprint is wrong. Do not combine revisions, even if the resistor matches.
+Use these three files together as one Direct 03 set. The dial footprint was corrected after Direct 02, so files from the two revisions are not interchangeable even if the resistor matches. Factory review and powered tests come before a batch. See the [project status](../docs/status.md).
 
 | Exact input | Purpose |
 |---|---|
@@ -32,7 +32,7 @@ The [component check](../hardware/checks/catalog-check.csv) lists the catalog pa
 
 The USD 9.98 manual line is consistent with 605 joints at USD 0.0165 each. Per board, that would cover 60 Omron leads, 24 RGB leads, seven encoder joints and 30 OLED contacts. That arithmetic cannot confirm how the factory will process each part. The special fee of USD 4.95 names the display. [JLCPCB lists manual OLED flex soldering separately](https://jlcpcb.com/help/article/jlcpcb-supported-personalized-services) at USD 0.05 per contact. If charged in addition, 150 contacts would add USD 7.50. Do not count it twice.
 
-Review the [factory drawing and flex pin map](../docs/assembly-review.pdf) and [placement offsets](../hardware/checks/placement-check.csv). Require every joint, glass retention and rail removal with no loose parts. The eight underside contacts on the XIAO are intentionally isolated. All 14 castellated contacts have top paste. DS1 has 30 solder-mask openings and zero paste apertures. The soldering method and physical hold-down still require approval. [All release checks](../docs/status.md).
+Review the [factory drawing and flex pin map](../docs/assembly-review.pdf) and [placement offsets](../hardware/checks/placement-check.csv). Require every joint, glass retention and rail removal with no loose parts. The eight underside contacts on the XIAO are intentionally isolated. All 14 castellated contacts have top paste. DS1 has 30 solder-mask openings and zero paste apertures. The soldering method and physical hold-down still require approval. [Full checklist](../docs/status.md).
 
 ## Screen alignment
 

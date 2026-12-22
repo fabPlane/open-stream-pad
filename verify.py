@@ -123,5 +123,5 @@ def verify():
     assert [int(r['seed']) for r in days]==random.Random(0xDA0397).sample(range(10000,2147483647),120)
     assert all(int(r['down'])==int(r['up'])>0 and int(r['standby'])>0 for r in days)
     print('PASS 120 independently seeded simulated days with matched firmware and balanced HID presses and releases.')
-    print('File checks only. Direct 03 is on hold for assembly and powered tests. Do not order Direct 02.')
+    print('These checks cover the files. The assembly, fit and USB power checks for a real board are in docs/status.md.')
 if __name__=='__main__':verify()

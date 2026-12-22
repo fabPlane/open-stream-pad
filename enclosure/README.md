@@ -1,6 +1,6 @@
 # Enclosure D for Direct 03
 
-Print the fit samples before a full set. These parts have been modeled and sliced. A physical print and an assembled board still need to be tried together. [Read the order hold](../docs/status.md).
+Print the fit samples before a full set. These parts have been modeled and sliced. A physical print and an assembled board still need to be tried together. See the [project status](../docs/status.md).
 
 ![Case and board separated](../renders/assembly.jpg)
 

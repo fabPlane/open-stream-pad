@@ -4,7 +4,7 @@ Open this directory in [Fabdesk](https://github.com/fabPlane/fabdesk) or open th
 
 The final four-layer board is [board.kicad_pcb](board.kicad_pcb). The initial circuit build reported a layer mismatch before the two inner layers were created. That intermediate record is preserved in [checks](checks/initial-build-before-stack.json). The final routed project and manufacturing archive both contain four copper layers. [ERC](checks/erc.rpt) · [DRC](checks/drc.rpt) · [Copper spacing](checks/copper-gap.txt) · [Routed voltage estimates](checks/traces.txt) · [Ground plane estimate](checks/ground.txt).
 
-Use [manufacturing](../manufacturing/) for the exact quote inputs. The raw export is for comparison only. The checked drill files describe plated slots as routed lines. The manufacturing positions include the library rotation adjustments. Production is [on hold](../docs/status.md).
+Use [manufacturing](../manufacturing/) for the exact quote inputs. The raw export is for comparison only. The checked drill files describe plated slots as routed lines. The manufacturing positions include the library rotation adjustments. The remaining physical checks are in the [project status](../docs/status.md).
 
 ## Reproduce checks on a desktop
 

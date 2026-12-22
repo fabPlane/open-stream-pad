@@ -1,6 +1,6 @@
 # Assemble the case
 
-**Direct 03 prototype.** Start with a tested, completely soldered board. If the screen, controller, switches or encoder arrive loose, stop and resolve it with the assembler. The [factory drawing](assembly-review.pdf) identifies the intended positions. [Read the current hold](status.md).
+**Direct 03 prototype.** Start with a tested, completely soldered board. If the screen, controller, switches or encoder arrive loose, stop and resolve it with the assembler. The [factory drawing](assembly-review.pdf) identifies the intended positions. See the [project status](status.md).
 
 ## What to make and buy
 
