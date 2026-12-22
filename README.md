@@ -2,14 +2,14 @@
 
 An open-source USB-C shortcut pad with 15 keys, three RGB mode buttons, one OLED and a push dial for volume. Edit the 45 shortcuts in a [browser](https://claude.ai/artifact/FGnbiLGNkh1FTLCgxxZKTJ) or in [banks.json](firmware/CIRCUITPY/banks.json).
 
-![Direct 03 computer rendering with round caps](renders/open-stream-pad.jpg)
+![Value 07 computer rendering with round caps](renders/open-stream-pad.jpg)
 
-[Watch the simulation](renders/demo.mp4) · [See the board](renders/top.jpg) · [Open the circuit](docs/schematic.pdf) · [Check assembly](docs/assembly-review.pdf)
+[See the board](renders/top.jpg) · [See the display](renders/screen.jpg) · [Open the circuit](docs/schematic.pdf) · [Check assembly](docs/assembly-review.pdf) · [Watch the simulation](renders/demo.mp4)
 
 | Folder | What’s inside |
 |---|---|
 | [hardware](hardware/) | Fabdesk project, KiCad board, schematic and checks |
-| [manufacturing](manufacturing/) | The three Direct 03 files used for the five-board estimate |
+| [manufacturing](manufacturing/) | The three Value 07 factory files |
 | [enclosure](enclosure/) | Printable case, buttons, dial, test pieces and 3MF plates |
 | [firmware](firmware/) | USB keyboard firmware, display driver and editable shortcuts |
 | [docs](docs/) | Assembly steps, parts, costs and test plan |
@@ -17,7 +17,11 @@ An open-source USB-C shortcut pad with 15 keys, three RGB mode buttons, one OLED
 
 The controller sends keyboard and media commands. Assign matching shortcuts in your apps. For example, bind F13 to microphone mute in OBS. The OLED shows the last command. It cannot read the actual mic state.
 
-Direct 03 is the current prototype. The [project status](docs/status.md) lists the completed file checks and the physical checks still to do on a first board.
+## Factory-soldered or by hand
+
+Value 07 uses a common 0.96-inch OLED module with four pins. The factory can fit it with everything else, or you can [solder that one part yourself](docs/assembly.md#solder-the-display-yourself) with a normal iron.
+
+Value 07 is the current prototype. It has passed its file checks and simulations and has not been built yet. The [project status](docs/status.md) lists what a first board still has to show.
 
 From the full download, run `python verify.py` to check the board, parts, price arithmetic, firmware and case files offline.
 

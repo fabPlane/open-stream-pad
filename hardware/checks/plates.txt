@@ -1,8 +1,0 @@
-01-Tray 1 items 11798 facets 66.26 cm3 solids efafbbc265b9
-02-Round-cover 1 items 19200 facets 27.04 cm3 solids 49ed80ec5e04
-03-Round-keys 15 items 27660 facets 21.86 cm3 solids 108e0dcce262
-04-Dial 1 items 4424 facets 2.7 cm3 solids 389d9d5e7386
-05-Translucent-banks 3 items 5412 facets 2.01 cm3 solids 2cc3b5165e6c
-Alt-02-Square-cover 1 items 11644 facets 24.74 cm3 solids 8911b7d4d0c8
-Alt-03-Square-keys 15 items 12660 facets 25.74 cm3 solids 5d6cd6f0f1c5
-00-Check-fit 10 items 24980 facets 15.26 cm3 solids 4b66624e6357

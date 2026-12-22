@@ -95,275 +95,194 @@
       "pad": "DS1.1",
       "net": "GND",
       "position": {
-        "x": 59.85,
-        "y": 35.52,
+        "x": 66.19,
+        "y": 2.5,
         "side": "F.Cu",
         "toleranceMm": 0.015
       }
     },
     {
       "pad": "DS1.2",
-      "net": "FLY2_HI",
+      "net": "OLED_3V",
       "position": {
-        "x": 60.550000000000004,
-        "y": 35.52,
+        "x": 68.73,
+        "y": 2.5,
         "side": "F.Cu",
         "toleranceMm": 0.015
       }
     },
     {
       "pad": "DS1.3",
-      "net": "FLY2_LO",
+      "net": "SCL",
       "position": {
-        "x": 61.25,
-        "y": 35.52,
+        "x": 71.27,
+        "y": 2.5,
         "side": "F.Cu",
         "toleranceMm": 0.015
       }
     },
     {
       "pad": "DS1.4",
-      "net": "FLY1_HI",
-      "position": {
-        "x": 61.95,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.5",
-      "net": "FLY1_LO",
-      "position": {
-        "x": 62.65,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.6",
-      "net": "VBAT",
-      "position": {
-        "x": 63.35,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.8",
-      "net": "GND",
-      "position": {
-        "x": 64.75,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.9",
-      "net": "OLED_LOGIC",
-      "position": {
-        "x": 65.45,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.10",
-      "net": "GND",
-      "position": {
-        "x": 66.15,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.11",
-      "net": "OLED_LOGIC",
-      "position": {
-        "x": 66.85,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.12",
-      "net": "GND",
-      "position": {
-        "x": 67.55,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.13",
-      "net": "GND",
-      "position": {
-        "x": 68.25,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.14",
-      "net": "OLED_RST",
-      "position": {
-        "x": 68.95,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.15",
-      "net": "GND",
-      "position": {
-        "x": 69.65,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.16",
-      "net": "GND",
-      "position": {
-        "x": 70.35,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.17",
-      "net": "GND",
-      "position": {
-        "x": 71.05,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.18",
-      "net": "SCL",
-      "position": {
-        "x": 71.75,
-        "y": 35.52,
-        "side": "F.Cu",
-        "toleranceMm": 0.015
-      }
-    },
-    {
-      "pad": "DS1.19",
       "net": "SDA",
       "position": {
-        "x": 72.45,
-        "y": 35.52,
+        "x": 73.81,
+        "y": 2.5,
         "side": "F.Cu",
         "toleranceMm": 0.015
       }
     },
     {
-      "pad": "DS1.20",
-      "net": "SDA",
+      "pad": "U3.1",
+      "net": "KEY_IRQ",
       "position": {
-        "x": 73.15,
-        "y": 35.52,
+        "x": 93.6,
+        "y": 30.425,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.2",
+      "net": "GND",
+      "position": {
+        "x": 93.6,
+        "y": 31.075,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.3",
+      "net": "GND",
+      "position": {
+        "x": 93.6,
+        "y": 31.725,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.4",
+      "net": "BANK3",
+      "position": {
+        "x": 93.6,
+        "y": 32.375,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.5",
+      "net": "KEY01",
+      "position": {
+        "x": 93.6,
+        "y": 33.025,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.6",
+      "net": "KEY02",
+      "position": {
+        "x": 93.6,
+        "y": 33.675,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.7",
+      "net": "KEY06",
+      "position": {
+        "x": 93.6,
+        "y": 34.325,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.8",
+      "net": "KEY11",
+      "position": {
+        "x": 93.6,
+        "y": 34.975,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.9",
+      "net": "KEY12",
+      "position": {
+        "x": 93.6,
+        "y": 35.625,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.10",
+      "net": "KEY07",
+      "position": {
+        "x": 93.6,
+        "y": 36.275,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.11",
+      "net": "KEY13",
+      "position": {
+        "x": 93.6,
+        "y": 36.925,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.12",
+      "net": "GND",
+      "position": {
+        "x": 93.6,
+        "y": 37.575,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.13",
+      "net": "KEY14",
+      "position": {
+        "x": 99.4,
+        "y": 37.575,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.14",
+      "net": "KEY15",
+      "position": {
+        "x": 99.4,
+        "y": 36.925,
+        "side": "F.Cu",
+        "toleranceMm": 0.015
+      }
+    },
+    {
+      "pad": "U3.15",
+      "net": "KEY10",
+      "position": {
+        "x": 99.4,
+        "y": 36.275,
         "side": "F.Cu",
         "toleranceMm": 0.015
       }
     }
   ],
   "mating": [
-    {
-      "ref": "SW5",
-      "side": "F.Cu",
-      "toleranceMm": 0.01,
-      "pads": [
-        {
-          "pad": "1",
-          "x": 122.25,
-          "y": 53.5
-        },
-        {
-          "pad": "2",
-          "x": 109.75,
-          "y": 53.5
-        },
-        {
-          "pad": "3",
-          "x": 122.25,
-          "y": 48.5
-        },
-        {
-          "pad": "4",
-          "x": 109.75,
-          "y": 48.5
-        }
-      ]
-    },
-    {
-      "ref": "SW6",
-      "side": "F.Cu",
-      "toleranceMm": 0.01,
-      "pads": [
-        {
-          "pad": "1",
-          "x": 30.25,
-          "y": 74.5
-        },
-        {
-          "pad": "2",
-          "x": 17.75,
-          "y": 74.5
-        },
-        {
-          "pad": "3",
-          "x": 30.25,
-          "y": 69.5
-        },
-        {
-          "pad": "4",
-          "x": 17.75,
-          "y": 69.5
-        }
-      ]
-    },
-    {
-      "ref": "SW7",
-      "side": "F.Cu",
-      "toleranceMm": 0.01,
-      "pads": [
-        {
-          "pad": "1",
-          "x": 53.25,
-          "y": 74.5
-        },
-        {
-          "pad": "2",
-          "x": 40.75,
-          "y": 74.5
-        },
-        {
-          "pad": "3",
-          "x": 53.25,
-          "y": 69.5
-        },
-        {
-          "pad": "4",
-          "x": 40.75,
-          "y": 69.5
-        }
-      ]
-    },
     {
       "ref": "SW8",
       "side": "F.Cu",
@@ -495,6 +414,87 @@
         {
           "pad": "4",
           "x": 40.75,
+          "y": 90.5
+        }
+      ]
+    },
+    {
+      "ref": "SW13",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 76.25,
+          "y": 95.5
+        },
+        {
+          "pad": "2",
+          "x": 63.75,
+          "y": 95.5
+        },
+        {
+          "pad": "3",
+          "x": 76.25,
+          "y": 90.5
+        },
+        {
+          "pad": "4",
+          "x": 63.75,
+          "y": 90.5
+        }
+      ]
+    },
+    {
+      "ref": "SW14",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 99.25,
+          "y": 95.5
+        },
+        {
+          "pad": "2",
+          "x": 86.75,
+          "y": 95.5
+        },
+        {
+          "pad": "3",
+          "x": 99.25,
+          "y": 90.5
+        },
+        {
+          "pad": "4",
+          "x": 86.75,
+          "y": 90.5
+        }
+      ]
+    },
+    {
+      "ref": "SW15",
+      "side": "F.Cu",
+      "toleranceMm": 0.01,
+      "pads": [
+        {
+          "pad": "1",
+          "x": 122.25,
+          "y": 95.5
+        },
+        {
+          "pad": "2",
+          "x": 109.75,
+          "y": 95.5
+        },
+        {
+          "pad": "3",
+          "x": 122.25,
+          "y": 90.5
+        },
+        {
+          "pad": "4",
+          "x": 109.75,
           "y": 90.5
         }
       ]

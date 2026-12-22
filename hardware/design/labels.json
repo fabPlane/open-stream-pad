@@ -1,0 +1,16 @@
+{
+  "action": "place",
+  "heightsMm": [
+    1.0,
+    0.9,
+    0.8
+  ],
+  "strokeMm": 0.15,
+  "minHeightMm": 0.8,
+  "minStrokeMm": 0.15,
+  "clearancesMm": {
+    "copper": 0.15
+  },
+  "mode": "all",
+  "texts": "keep"
+}

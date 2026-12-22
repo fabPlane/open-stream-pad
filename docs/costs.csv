@@ -1,13 +1,13 @@
-Direct 03 estimate for 5 boards 2026-12-22 Bangkok,USD,Scope
-PCB fabrication,54.65,"4 layers, ENIG, 1.6 mm and production review"
+Value 07 estimate for 5 boards 2026-12-22 Bangkok,USD,Scope
+"PCBs, OSP finish and production review",12.95,"2 layers, 1.6 mm"
 Assembly setup and stencil,34.02,Top-side standard assembly
-Components,145.39,"30 lines, includes 203 extra units"
-Feeders,40.30,
-SMT and placement review,3.33,
-Hand solder and manual assembly,13.59,"Includes USD 9.98 manual assembly, individual joints unconfirmed"
-Handling and packing,6.13,
-OLED fee,4.95,Special part C18723026 pending factory acceptance
-Displayed total,302.36,PCB plus PCBA
+Components,114.37,17 lines including spare units
+Feeder loading,18.60,12 loaded lines at 1.55
+SMT and placement review,3.00,
+Hand solder labor and manual assembly,15.59,Assumes 40 extra display joints at 0.05
+Packaging,0.52,
+Display special component fee,0.65,Assumed 0.13 each
+Estimated subtotal,199.70,Not a JLCPCB quote for this board
 Rail removal,3.31,Listed separately
-Estimated total with rail removal,305.67,"Excludes shipping, tax, possible factory surcharges, enclosure, programming and functional tests"
-Estimated per board,61.13,No inventory reserved
+Estimate including rail removal,203.01,
+Per assembled board,40.60,"Before freight, tax, case, programming and tests"

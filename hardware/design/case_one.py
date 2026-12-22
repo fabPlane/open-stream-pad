@@ -1,4 +1,4 @@
-"""Open Stream Pad Direct 03, enclosure D, printable parts in mm. Z=0 is the top copper. Positive Y is toward USB."""
+"""Open Stream Pad Value 07, enclosure E, printable parts in mm. Z=0 is the top copper. Positive Y is toward USB."""
 from pathlib import Path
 import manifold3d as mf, numpy as np, trimesh as tr,math,json
 import layout as pcb
@@ -12,6 +12,16 @@ ks=list(map(pt,pcb.keys))
 ds=list(map(pt,pcb.dials))
 hs=list(map(pt,pcb.holes))
 ls=list(map(pt,pcb.lamps))
+# HS96L03W2C03 display module, data sheet page 6, in case coordinates. The pin row is the datum.
+PINS_Y=53-pcb.display[1]
+MOD_TOP=PINS_Y+1.44                    # upper edge of the 27.30 x 27.80 mm module board
+MOD_Y=MOD_TOP-13.90
+GLASS_Y=MOD_TOP-4.87-8.45              # 24.74 x 16.90 mm glass
+AREA_Y=MOD_TOP-11.87                   # 21.74 x 10.86 mm active area
+# J1 has a 2.50 mm body. Module board 1.20, glass 1.40, light leaves about 0.70 mm below the glass top.
+MOD_Z,PCB_Z,GLASS_Z,LIGHT_Z=2.50,3.70,5.10,4.40
+WELL_Z=5.90                            # 0.80 mm above nominal glass, 0.30 mm above the tallest stack
+props=list(map(pt,pcb.posts))
 def cyl(x,y,r,a,b,n=64):return M.cylinder(b-a,r,quality=n).translate((x,y,a))
 def box(x,y,w,h,a,b):return M.cube([w,h,b-a]).translate([x-w/2,y-h/2,a])
 def rr(x,y,w,h,r,a,b):
@@ -25,7 +35,7 @@ def save(s,name,flip=False):
     assert len(s.decompose())==1 and s.volume()>0,(name,s.status())
     if flip:s=s.rotate([180,0,0])
     s=s.translate([-i for i in s.bounding_box()[:3]])
-    path=root.parent/'enclosure/stl'/(name+'.stl')
+    path=root/'Print'/(name+'.stl')
     m=tm(s)
     m.export(path)
     test=tr.load_mesh(path)
@@ -117,22 +127,37 @@ def tray():
         shell+=M.batch_hull([cyl(x,y,3.80,-7.75,-7.55),cyl(x,y,1.86,-5.60,-5.57)])
         shell+=M.batch_hull([cyl(x,y,1.86,-5.64,-1.92),
                              cyl(x,y,1.60,-1.62,-1.6)])
+    # Two posts pass through the board and stop 0.30 mm under the display module, so a push on
+    # the glass is carried by the tray instead of the four header pins.
+    for x,y in props:
+        shell+=M.batch_hull([cyl(x,y,3.80,-7.75,-7.55),cyl(x,y,2.70,-5.60,-5.57)])
+        shell+=cyl(x,y,2.70,-5.64,-2.30)
+        shell+=M.batch_hull([cyl(x,y,1.60,-2.40,1.50),cyl(x,y,1.45,1.58,1.60)])
+        # Small contact pad, offset towards the operator. It misses the flex that wraps the module edge.
+        shell+=cyl(x,y-.55,1.00,1.40,2.20)
     return shell-cable_cut()
 def lid_register():
     lip=rr(0,0,140.5,106.5,1.8,6.55,8.03)-rr(0,0,137.9,103.9,.7,6,9)
     return lip-box(32.5,53.0,21.8,5,5,9)
+def sight(z,grow=0):
+    """Clear opening at height z. 28 degrees to the sides, 29 to the rear, 40 to the operator."""
+    t=lambda a:max(0,z-LIGHT_Z)*math.tan(math.radians(a))
+    w=21.74+2*(.55+grow+t(28.5))
+    hi=AREA_Y+5.43+.55+grow+t(29.5);lo=AREA_Y-5.43-.55-grow-t(40.5)
+    return w,hi-lo,(hi+lo)/2
 def display_window(plate):
-    # A single printed light well. Avoid a separate insert that can fall onto the glass.
-    # 2.60 mm lower edge above top copper. The flare opens towards the operator (-Y).
-    outer=M.batch_hull([rr(0,39.88,28.0,18.16,2.35,2.60,2.66),
-                        rr(0,38.85,35.9,28.60,4.8,7.8,8.12)])
-    inner=M.batch_hull([rr(0,39.88,24.2,14.16,.72,2.15,2.60),
-                        rr(0,38.60,33.4,27.8,3.55,10,10.5)])
-    return (plate+outer)-inner
+    # A single printed light well above the module glass. The flare opens towards the operator (-Y).
+    def ring(z,r,grow,a,b):
+        w,h,y=sight(z,grow)
+        return rr(0,y,w,h,r,a,b)
+    outer=M.batch_hull([ring(WELL_Z,1.6,1.25,WELL_Z,WELL_Z+.04),ring(7.8,2.2,1.6,7.8,8.12)])
+    inner=M.batch_hull([ring(WELL_Z-.4,.6,0,WELL_Z-.44,WELL_Z-.4),ring(10.4,1.0,0,10.4,10.44)])
+    # Pocket for the header pin tips, whichever way round the 1 x 4 header is fitted.
+    return (plate+outer)-inner-rr(0,PINS_Y,11.0,2.75,.6,7,9.10)
 
 def display_sample():
     # Intended for an off-board optical mock-up. Flat outer face lies on the print bed.
-    return display_window(rr(0,38.6,41,34,4,7.8,10))
+    return display_window(rr(0,39.6,41,31.6,4,7.8,10))
 
 def cover(oled=True,circles=True):
     plate=M.batch_hull([rr(0,0,147,113,6.5,7.8,7.84),rr(0,0,148,114,7,8.28,9.28),rr(0,0,146.6,112.6,6.3,9.98,10)])
@@ -187,36 +212,41 @@ def assemble():
             clear(cap_bank,box(x,y,7.6,7.5,0,4.9))
         for u,v in hs:clear(bank_cap().translate([x,y,0]),cyl(u,v,3,10,12))
     print('Three translucent RGB caps clear faceplate bore by 0.83 mm per side. Checked to 0.35 mm press.')
-    board=box(0,0,140,106,-1.6,0)
+    board=box(0,0,140,106,-1.6,0)-union(cyl(x,y,pcb.post_hole/2,-2,1) for x,y in props)
     clear(trayM,board)
     clear(trayM,box(32.5,61,16,16,-2.1,7.16))
-    clear(lid,box(0,40.2125,21.74,11.175,0,15))
-    clear(lid,box(0,38.7,24.74,16.6,0,1.7))
+    clear(lid,box(0,AREA_Y,21.74,10.86,0,15))
+    # Nominal module, then the tallest stack: 0.30 mm solder lift, +10 percent board, +0.10 glass.
+    def module(lift=0,grow=0):
+        return union([box(0,MOD_Y,27.3+grow,27.8+grow,MOD_Z,PCB_Z+lift),
+                      box(0,GLASS_Y,24.74+grow,16.9+grow,PCB_Z-.1,GLASS_Z+lift)])
+    pins=[box(x,PINS_Y,1.9,1.9,0,8.60+.30) for x in (-3.81,-1.27,1.27,3.81)]
+    tails=[box(x,PINS_Y,1.9,1.9,-6.20,0) for x in (-3.81,-1.27,1.27,3.81)]
     clear(lid,box(32.5,42.2,17.8,21,0,6.0))
     # Sight cones include a conservative 0.25 mm registration budget in X and Y.
-    # From a nominal low emitting plane at 1.25 mm to Z=10.0.
     for plate in (lid,alt,display_sample()):
-        clear(plate,box(0,38.70,25.24,17.1,0,1.70))
-        clear(plate,box(0,24.10,22.3,16.4,0,1.10))
+        clear(plate,module(.50,.5))
+        for pin in pins:clear(plate,pin)
         for angx,angy in ((0,-40),(0,29),(28,0),(-28,0),(-20,-31),(20,-31)):
             def plane(z):
-                return box((z-1.25)*math.tan(math.radians(angx)),
-                           40.2125+(z-1.25)*math.tan(math.radians(angy)),
-                           21.74+.50,11.175+.50,z,z+.002)
-            clear(plate,M.batch_hull([plane(1.25),plane(10.2)]))
+                return box((z-LIGHT_Z)*math.tan(math.radians(angx)),
+                           AREA_Y+(z-LIGHT_Z)*math.tan(math.radians(angy)),
+                           21.74+.50,10.86+.50,z,z+.002)
+            clear(plate,M.batch_hull([plane(LIGHT_Z),plane(10.2)]))
+    clear(trayM,module(0,.5))
+    for pin in tails:clear(trayM,pin)
+    for x,y in props:
+        # The board hole leaves 0.50 mm around each post. The post top meets the module board, not its cutout or holes.
+        clear(trayM,cyl(x,y,3,-1.6,0)-cyl(x,y,pcb.post_hole/2,-2,1))
+        assert MOD_Y-13.9<y-1.6 and 7.25<abs(x)-1.6 and math.dist((abs(x),y),(11.65,MOD_TOP-25.8))>1.25+1.0
     for plate in (lid,alt):
-        # Check 6.3 mm capacitors with placement and height allowance, including base.
-        for xcap,ycap in ((32.23,34.15),(7.5,34.15),(36,6.25)):
-            clear(plate,box(*pt((xcap,ycap)),7.4,7.4,0,6.2))
         # Upper envelope for nearby passives, SOTs and logic, outside switch and module areas.
         clear(plate,box(0,24.75,40,55,0,2.05))
         clear(plate,trayM)
         clear(plate,board)
         clear(plate,box(32.5,61,16,16,-2.1,7.16))
-        clear(plate,box(32.5,42.2,17.8,21,0,6.0))
-    print('C18, C19 and C26 clear both lids in a 7.4 x 7.4 x 6.2 mm envelope per capacitor.')
     print('Full active area visible in CAD at 40 deg towards operator, 29 rear, 28 either side, plus compound views.')
-    print('Well Z2.60, 0.90 mm nominal clearance above Z1.70 glass envelope, no contact with flat tail.')
+    print('Well Z%.2f. Display module glass at Z%.2f nominal, %.2f for the tallest stack. Header tips clear to Z8.90.'%(WELL_Z,GLASS_Z,GLASS_Z+.5))
     for x,y in ks:
         a=cap.translate([x,y,0])
         for delta in (0,-.5):

@@ -1,0 +1,22 @@
+Internal pull-up bus model. Seeed 3V3 +/-5 percent, U4 at its corners, module pull-ups none, 10k and 4.7k, +/-5 uA per line.
+R28/R29 removed would put the high level up to 0.240 V above the display supply.
+R28/R29 included. OLED high 2.676..3.150 V. 192 corners.
+Worst high margin 0.200 V. Minimum distance below the display supply 0.042 V.
+Controller sinks up to 1.34 mA for a low. Worst low margin 0.171 V with the weakest nRF52840 output.
+OLED limit 44.1 pF for 300 ns 30-70 percent (both domains). At 42 pF, maximum 286 ns. Time from 0 to VIH 605 ns.
+Key/LED bus limit 95.2 pF at 300 ns. At 75 pF, maximum 236 ns.
+Check actual bus capacitance, overshoot, ACK level, timing and startup at DS1 and U2/U3.
+LP5009 and nRF low threshold screen uses 0.4 V. Verify margin under real pulsed current.
+U12 enabled. Encoder contact current 1.54..2.06 mA (including internal rotary pull-ups at maximum).
+KEY_3V. Typical rise 1.60 ms, turn-on 3.80 ms, loaded fall 0.47 ms. Discharge through QOD to 0.2 V 1.64 ms.
+Test U12 switch and TCA9555 power reset at the rail. 20 ms settle and at least 120 ms restart delay in firmware.
+Per-board USB budget excluding XIAO core, charger, flash, indicator and USB circuitry.
+Keys, held contacts and serial bus low 11.69 mA. Display up to 35.15 mA. RGB capped average 12.33 mA, peak 24.56 mA.
+Active average 65.17 mA, peak 77.40 mA. Remaining for the XIAO within 100 mA 22.60 mA at peak.
+USB 2.0 sections 7.1.7.6, 7.2.3 + Suspend Current ECN. The limit is 2.5 mA averaged over 1 s, after 10 ms entry.
+While the display drains the board draws 0.530 mA. After D3 falls 0.016 mA. No permanent load on USB 5 V.
+Normal entry. Board 0.73 mA averaged over the first 1 s. Later seconds 0.016 mA.
+With a 40 ms bus timeout at entry. Board 3.34 mA averaged over the first 1 s. Later seconds 0.016 mA.
+XIAO module estimate 1.8 to 4.0 mA, not measured. Whole pad asleep 1.8 to 4.0 mA after the first second.
+HOLD. The 2.5 mA limit is likely to be exceeded because of the XIAO module, not the carrier. Measure the whole board.
+Bench gates include plug-in charge, RGB pulses, full panel, XIAO current and timing throughout suspend. No USB compliance result.

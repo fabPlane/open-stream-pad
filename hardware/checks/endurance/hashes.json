@@ -1,10 +1,10 @@
 {
  "firmware/banks.json": "af1d10d64f84097e23ba9228f6aa6e6bbafbb9bd600ab3a83385bcccd2a3811a",
- "firmware/code.py": "cb8a5ba8381cc21903d380e5d8e0d88b7c33d64bdb53858d26cf81683ee0d05d",
+ "firmware/code.py": "f5ac08b4fc2963b40f750ebb4601f8e1e1a33f041e3f6c685fd956809cbe43da",
  "firmware/colors.json": "99f6b4cb27a7c4cf8db072ee54278e33977e8f5d307eeaa63f77e3bad32a2450",
  "firmware/controls.py": "0c533e08a204f803af41603c94947b9833341f7957e82888dfb9b567460fc690",
- "firmware/rgb.py": "341968fb4ae51c95a55de726c57dfc362b495c78d4d40037b7acc73723710a45",
- "firmware/screen.py": "0b68c8ed3a9bad08a6cf8041dd7be448f605562aae6921cf0f7c2a6bd6661c33",
- "design/fault_tests.py": "e3007f0ca17d9fb4073a8c1e8cf3bd521f5d2d91145fe608b5824b145fa57626",
- "design/simulate.py": "10222248a280e170d37816c7faefb9d74e8f15602458d5a06abd6b85ebd3fe65"
+ "firmware/rgb.py": "27d1b70ef5dfd6d1e88bbe95f35dc04e029cce0fb4c0ad3d1272153ae00102bb",
+ "firmware/screen.py": "f95bbd496a44b0ecff2997d8fc066bac2265d4bd364dde68fde74b2d71b7c8bb",
+ "design/fault_tests.py": "b21e089da6fd7cf0ffc2daa5c8b15e2c200e931418af2f169697c45e212b690b",
+ "design/simulate.py": "f55d4f0c373feefc2e346e234b2f2da4672d5d988f6f0f7c0a52a9a5fb00c07c"
 }

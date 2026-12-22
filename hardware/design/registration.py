@@ -6,7 +6,7 @@ the accuracy of any printer or the tolerance of the six routed FR-4 cutouts.
 from itertools import product
 from math import hypot, sqrt
 import csv
-from fit_verify import M,project,read,box,shift,holes,clear,cyl,src,positions
+from fit_verify import M,project,read,box,shift,holes,clear,cyl,src,positions,props,display,header
 import manifold3d as mf
 
 def union(items):
@@ -16,7 +16,7 @@ def registration():
     tray=read('01-Tray',-10,False)
     covers=[read(k,10) for k in ('02-Direct-round','Alt-OLED-square')]
     assert sorted(holes)==list(product((-65,65),(-48,0,48)))
-    assert all(h['diameterMm']==3.3 for h in src['board']['holes'])
+    assert sorted(h['diameterMm'] for h in src['board']['holes'])==[3.3]*6+[4.2]*2
     assert all(positions[f'SW{i+1}']==(-46+23*(i%5),2-21*(i//5)) for i in range(15))
     assert [positions['SW'+str(n)] for n in (16,17,18)]==[(-58,34),(-42,34),(-26,34)]
     print('6 mount centers, X 130 mm, Y 96 mm with a mid-point at 48 mm. Nominal PCB holes 3.30 mm.')
@@ -45,11 +45,11 @@ def registration():
     # 0.05 mm per flat on a 5.50 mm nut. No rotation of the hex is assumed.
     shafts=union(cyl(x,y,1.55,-8.36,10.1) for x,y in holes)
     nuts=union(cyl(x,y,5.60/sqrt(3),-7.70,-5.201,6) for x,y in holes)
-    pcb=box(0,0,140.60,106.60,-1.599,-.001)
+    pcb=box(0,0,140.60,106.60,-1.599,-.001)-union(cyl(x,y,d/2,-3,1) for x,y,d in props)
     module=box(32.5,42.26,18.38,21.56,.001,5.05)
     cable=box(32.5,62,17.22,16.4,-2.39,7.51)
     shaft=cyl(54,33,3.58,4.35,11.75)
-    glass=box(0,38.7,25.64,17.50,.02,1.70)
+    glass=display(0,.2)+header()
     keep=module+cable+shaft+glass
     lids=[]
     for a in covers:

@@ -14,7 +14,7 @@ def trial(index,start,duration,locked,delay,offset,bounce=False):
     edge=start*1000
     last=edge+duration*1000
     detector=[]
-    regs=bytearray(23)
+    regs=bytearray(20)
     sent=[]
     awake=[]
     def held(button):
@@ -31,7 +31,9 @@ def trial(index,start,duration,locked,delay,offset,bounce=False):
             if self.n in (2,3):return self.out
             return self.n==10 or not held(0 if self.n==7 else 1)
         @value.setter
-        def value(self,x):self.out=x
+        def value(self,x):
+            if self.n==3 and x and not self.out:awake.append(us)  # display supply turned on
+            self.out=x
     class Bus:
         def __init__(self,scl,sda,frequency):self.locked=False
         def try_lock(self):
@@ -49,7 +51,6 @@ def trial(index,start,duration,locked,delay,offset,bounce=False):
                 buf[:]=bytes((254 if held(2) else 255,255))
         def writeto(self,a,data):
             if a==0x14:regs[data[0]:data[0]+len(data)-1]=data[1:]
-            elif data==b'\x00\xaf':awake.append(us)
     def sleep(seconds):
         nonlocal us
         us+=round(seconds*1e6)

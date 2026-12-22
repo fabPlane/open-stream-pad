@@ -9,7 +9,7 @@ from cam_network import drills,surfaces,pins,holes
 
 def retained():
     is_via=np.array([center not in pins for center in holes])
-    assert is_via.sum()==219 and len(is_via)==310
+    assert is_via.sum()==159 and len(is_via)==254
     # 0.35 mm via drills. Test a hypothetical +0.13 mm diameter change
     # on every plated hole, even the small vias, for comparison only.
     enlarged=s.buffer(drills,.065,quad_segs=32)
@@ -33,7 +33,7 @@ def retained():
             seen.append(tuple(counts))
         print('%s. XY per axis %.5f, copper edge %+.3f mm.'%(name,axis,etch))
         print('Minimum hole-to-edge distance, mm. Component %.4f, via %.4f.'%(min(component_rings),min(via_rings)))
-        print('Maximum via ring breaks per layer, F/In1/In2/B.',*[max(col) for col in zip(*seen)])
+        print('Maximum via ring breaks per layer, F/B.',*[max(col) for col in zip(*seen)])
         if axis==.075 and etch<0:
             assert max(map(max,seen))>0
             print('LIMIT. Simultaneous 0.075 mm errors on both axes move a drill 0.106 mm radially.')

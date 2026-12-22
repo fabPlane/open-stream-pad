@@ -1,9 +1,0 @@
-97 part envelopes agree with Fabdesk. No body overlaps or case clashes in either lid at nominal and +/-0.28 XY.
-interior rests  nearest via copper 1.427  solder or locator envelope 1.219.
-screw seats  nearest via copper 13.872  solder or locator envelope 5.253.
-91 solder joints and 30 locator pins clear the ribbed tray down to 3.40 mm lead protrusion. Six 8 mm foot pockets.
-Cap height 11.92 width 20.00. Centered free lift to retainer 1.157 mm.
-Cap height 11.92 width 19.82. Centered free lift to retainer 1.159 mm.
-Cap height 12.10 width 15.00. Centered free lift to retainer 1.110 mm.
-Both cap sets checked at all 18 stations. Tested +/-4 degrees at +0.25 Z with radial offset 0.55 main / 0.45 bank.
-Simulated fit only. Measure actual flatness, socket fit, caps, solder tails and feet before installing.

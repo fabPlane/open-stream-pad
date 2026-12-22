@@ -56,11 +56,13 @@ def readout(cam,report=True):
  # Remove via hits only. These drills are named by diameter and also checked in CAM.
  through=[h for h in rows if h.plated and h.width>.55]
  dowels=[h for h in rows if not h.plated]
- assert len(through)==60+24+7 and len(dowels)==30,(len(through),len(dowels))
+ assert len(through)==60+24+7+4 and len(dowels)==30,(len(through),len(dowels))
  def pop(items,x,y,width):
   h,=[v for v in items if abs(v.x-x)<.002 and abs(v.y-y)<.002]
   items.remove(h)
   assert abs(h.width-width)<.002 and h.height==h.width,(x,y,h,width)
+ # Display header J1 and module DS1, 2.54 mm pitch.
+ for i in range(4):pop(through,66.19+2.54*i,2.5,1.0)
  # Omron terminal drawing top view. Locating bosses are separate non-plated holes.
  for y in (51,72,93):
   for x in (24,47,70,93,116):
@@ -92,7 +94,7 @@ def readout(cam,report=True):
    ('Five lead solids fit undersize and independent XY location bounds',pinmargin(.08,.075)>0)]
  if report:
   print('Excellon check on',cam.name)
-  print('60 main key holes, 30 NPTH locators and 24 bank button holes checked.')
+  print('60 main key holes, 30 NPTH locators, 24 bank button holes and 4 display header holes checked.')
   print('ENC1 tabs at',[(h.x,h.y)for h in slots],'width x length',[(round(h.width,3),round(h.height,3))for h in slots])
   print('Rectangular corner margin nominal %.4f mm, drill stress %.5f mm' %(margins(0,0),margins(.08,.075)))
   print('Lead diameter %.3f mm. Nominal corner margin %.4f mm, drill stress %.5f mm' %(leads[0].width,pinmargin(0,0),pinmargin(.08,.075)))
