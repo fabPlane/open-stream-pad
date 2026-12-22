@@ -20,7 +20,7 @@ The Seeed XIAO nRF52840 runs CircuitPython and appears as a USB keyboard and med
 
 ## Edit
 
-Save a layout on the [website](https://open-stream-pad.voxly-8518.chatgpt.site/) or edit [banks.json](CIRCUITPY/banks.json). Keep three arrays of 15 entries in row order. The action is the label. The send field is a supported HID command. Copy the file to CIRCUITPY, eject and restart. Bind the same shortcuts in OBS, your editor or another app. Avoid duplicate global shortcuts.
+Save a layout on the [website](https://fabplane.github.io/open-stream-pad/) or edit [banks.json](CIRCUITPY/banks.json). Keep three arrays of 15 entries in row order. The action is the label. The send field is a supported HID command. Copy the file to CIRCUITPY, eject and restart. Bind the same shortcuts in OBS, your editor or another app. Avoid duplicate global shortcuts.
 
 Supported names are F1 through F24, Shift F1 through Shift F24, Numpad 0 through Numpad 9, Prev Track, Next Track, Play/Pause, Volume Up, Volume Down, Mute and Stop. Labels use up to ten uppercase letters, digits, spaces, hyphens or slashes. [colors.json](CIRCUITPY/colors.json) contains three RGB triples from 0 to 255. Use at least one nonzero channel per mode. Firmware bounds the total duty.
 
